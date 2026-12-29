@@ -1,0 +1,52 @@
+version: 2
+
+models:
+  - name: stg_pedestrian_counts
+    description: Deduplicated, typed hourly counts. Grain is one sensor, one local hour.
+    tests:
+      - unique_combination:
+          arguments:
+            combination_of_columns: [location_id, reading_hour_local]
+    columns:
+      - name: location_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_sensor_locations')
+                field: location_id
+              config: {severity: warn}
+      - name: hour_of_day
+        tests:
+          - not_null
+          - value_between:
+              arguments: {min_value: 0, max_value: 23}
+      - name: reading_hour_local
+        description: Start of the hour in Melbourne local time.
+        tests: [not_null]
+      - name: pedestrian_count
+        description: Pedestrians counted in the hour, both directions.
+        tests: [not_null, non_negative]
+      - name: direction_1_count
+        tests: [non_negative]
+      - name: direction_2_count
+        tests: [non_negative]
+
+  - name: stg_sensor_locations
+    description: Typed sensor metadata with the status code spelled out.
+    columns:
+      - name: location_id
+        tests: [unique, not_null]
+      - name: sensor_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Active', 'Inactive', 'Removed', 'Unknown']
+      - name: latitude
+        tests:
+          - value_between:
+              arguments: {min_value: -38.5, max_value: -37.5}
+      - name: longitude
+        tests:
+          - value_between:
+              arguments: {min_value: 144.5, max_value: 145.5}

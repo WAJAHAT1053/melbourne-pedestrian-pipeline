@@ -1,0 +1,48 @@
+version: 2
+
+sources:
+  - name: city_of_melbourne
+    description: >
+      Raw data landed by `pipeline/ingest.py` from the City of Melbourne Open Data portal
+      (Opendatasoft Explore API v2.1), stored as month-partitioned Parquet.
+    freshness:
+      warn_after: {count: 2, period: day}
+      error_after: {count: 7, period: day}
+    loaded_at_field: _loaded_at
+    tables:
+      - name: pedestrian_counts
+        description: >
+          Hourly pedestrian counts per sensor, dataset
+          `pedestrian-counting-system-monthly-counts-per-hour`. One row per sensor, date and hour.
+        meta:
+          external_location: "read_parquet('{{ env_var('PIPELINE_DATA_DIR', 'data') }}/raw/pedestrian_counts/*/*.parquet', hive_partitioning = true)"
+        columns:
+          - name: id
+            description: Record id assigned by the portal.
+          - name: location_id
+            description: Sensor location id; joins to sensor_locations.
+            tests: [not_null]
+          - name: sensing_date
+            description: Local (Melbourne) date of the reading.
+            tests: [not_null]
+          - name: hourday
+            description: Local hour of day, 0 to 23.
+          - name: direction_1
+            description: Count of pedestrians walking in the sensor's direction 1.
+          - name: direction_2
+            description: Count of pedestrians walking in the sensor's direction 2.
+          - name: pedestriancount
+            description: Total of both directions.
+          - name: sensor_name
+            description: Short sensor code.
+          - name: _loaded_at
+            description: When the ingest job landed this row (UTC).
+
+      - name: sensor_locations
+        description: Sensor metadata, dataset `pedestrian-counting-system-sensor-locations`. Replaced in full on every run.
+        freshness: null
+        meta:
+          external_location: "read_parquet('{{ env_var('PIPELINE_DATA_DIR', 'data') }}/raw/sensor_locations.parquet')"
+        columns:
+          - name: location_id
+            tests: [not_null, unique]

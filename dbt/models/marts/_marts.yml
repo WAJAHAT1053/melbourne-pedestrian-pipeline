@@ -1,0 +1,103 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: Calendar with one row per day that has any reading.
+    columns:
+      - name: date_day
+        tests: [unique, not_null]
+
+  - name: dim_sensor
+    description: One row per sensor, with metadata and whether it is still reporting.
+    columns:
+      - name: location_id
+        tests: [unique, not_null]
+      - name: is_reporting
+        description: True when the sensor has a reading within 2 days of the latest date in the dataset.
+
+  - name: fct_pedestrian_hourly
+    description: >
+      Core fact table. Grain is one sensor, one local hour. Built incrementally: each run
+      deletes and re-inserts the last `lookback_days` days.
+    tests:
+      - unique_combination:
+          arguments:
+            combination_of_columns: [location_id, reading_hour_local]
+    columns:
+      - name: location_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_sensor')
+                field: location_id
+      - name: sensing_date
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+      - name: pedestrian_count
+        tests: [not_null, non_negative]
+
+  - name: fct_daily_sensor_footfall
+    description: Daily footfall per sensor, with peak hour and how many of the 24 hours reported.
+    tests:
+      - unique_combination:
+          arguments:
+            combination_of_columns: [location_id, sensing_date]
+    columns:
+      - name: hours_reported
+        tests:
+          - value_between:
+              arguments: {min_value: 1, max_value: 24}
+      - name: daily_footfall
+        tests: [non_negative]
+      - name: is_complete_day
+        description: True when all 24 hourly readings are present.
+
+  - name: mart_city_daily
+    description: City-wide daily footfall from complete sensor-days, with a 7-day average and week-on-week change.
+    columns:
+      - name: sensing_date
+        tests: [unique, not_null]
+      - name: total_footfall
+        tests: [not_null, non_negative]
+      - name: pct_change_vs_last_week
+        description: Change against the same weekday one week earlier, in percent.
+
+  - name: mart_hourly_profile
+    description: Average city-wide footfall for each weekday and hour over the last `recent_days` days.
+    tests:
+      - unique_combination:
+          arguments:
+            combination_of_columns: [iso_day_of_week, hour_of_day]
+    columns:
+      - name: hour_of_day
+        tests:
+          - value_between:
+              arguments: {min_value: 0, max_value: 23}
+
+  - name: mart_sensor_leaderboard
+    description: Sensors ranked by average daily footfall over the last `recent_days` days, with change against the window before.
+    columns:
+      - name: location_id
+        tests: [unique, not_null]
+
+  - name: mart_sensor_health
+    description: Reporting status and data completeness of each sensor over the last `recent_days` days.
+    columns:
+      - name: location_id
+        tests: [unique, not_null]
+      - name: health_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Healthy', 'Degraded', 'Offline']
+      - name: completeness_pct
+        tests:
+          - value_between:
+              arguments: {min_value: 0, max_value: 100}
+
+  - name: mart_daily_anomalies
+    description: Sensor-days at least 3 standard deviations away from that sensor's usual footfall for the same weekday (previous 8 weeks).

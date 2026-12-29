@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melbourne CBD Footfall</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+.viz-root {
+  color-scheme: light;
+  --page: #f6f6f4; --surface-1: #ffffff; --surface-2: #f1f1ef; --border: #e2e2de;
+  --text-primary: #191919; --text-secondary: #666666; --text-muted: #8a8a8a;
+  --series-1: #257de0; --series-1-soft: #b6d5f8;
+  --good: #0aac23; --warning: #fbb315; --critical: #dc3c3d;
+  --seq: 214, 79%, 51%;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --page: #111111; --surface-1: #191919; --surface-2: #222222; --border: #2e2e2e;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --text-muted: #7a7a7a;
+    --series-1: #338ced; --series-1-soft: #1757ac;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.viz-root { background: var(--page); color: var(--text-primary); min-height: 100vh; padding: 24px; }
+.wrap { max-width: 1200px; margin: 0 auto; }
+header h1 { font-size: 24px; margin: 0 0 4px; }
+header p { margin: 0; color: var(--text-secondary); }
+.banner { background: var(--warning); color: #191919; padding: 8px 12px; border-radius: 8px; margin: 12px 0; font-weight: 600; }
+.grid { display: grid; gap: 16px; margin-top: 16px; }
+.kpis { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.two { grid-template-columns: 1.4fr 1fr; }
+@media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 16px; position: relative; }
+.card h2 { font-size: 15px; margin: 0 0 2px; }
+.card .sub { color: var(--text-secondary); font-size: 12px; margin: 0 0 12px; }
+.kpi .label { color: var(--text-secondary); font-size: 12px; }
+.kpi .value { font-size: 28px; font-weight: 650; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.kpi .note { color: var(--text-muted); font-size: 12px; }
+svg text { fill: var(--text-secondary); font-size: 11px; }
+.axis line, .axis path { stroke: var(--border); }
+.tip { position: absolute; pointer-events: none; background: var(--surface-2); border: 1px solid var(--border);
+       border-radius: 8px; padding: 6px 9px; font-size: 12px; white-space: nowrap; display: none; z-index: 1000; }
+.legend { display: flex; gap: 16px; font-size: 12px; color: var(--text-secondary); margin-bottom: 6px; }
+.legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+th { color: var(--text-secondary); font-weight: 600; }
+td.num, th.num { text-align: right; }
+.status { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+#map { height: 380px; border-radius: 8px; }
+details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px; margin-top: 8px; }
+.scroll { max-height: 340px; overflow: auto; }
+footer { color: var(--text-muted); font-size: 12px; margin: 24px 0 8px; }
+footer a { color: var(--series-1); }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <header>
+    <h1>Melbourne CBD pedestrian footfall</h1>
+    <p id="subtitle"></p>
+    <div id="banner"></div>
+  </header>
+
+  <section class="grid kpis" id="kpis"></section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>City-wide daily footfall</h2>
+      <p class="sub">Sum of all sensors with a complete day of readings</p>
+      <div class="legend"><span><i style="background:var(--series-1-soft)"></i>Daily total</span><span><i style="background:var(--series-1)"></i>7-day average</span></div>
+      <div id="trend"></div>
+      <details><summary>Show as table</summary><div class="scroll" id="trend-table"></div></details>
+    </div>
+  </section>
+
+  <section class="grid two">
+    <div class="card">
+      <h2>When the city walks</h2>
+      <p class="sub">Average city-wide pedestrians per hour, last 28 days</p>
+      <div id="heatmap"></div>
+    </div>
+    <div class="card">
+      <h2>Busiest locations</h2>
+      <p class="sub">Average daily footfall, last 28 days, and change against the 28 days before</p>
+      <div id="bars"></div>
+    </div>
+  </section>
+
+  <section class="grid two">
+    <div class="card">
+      <h2>Sensor network</h2>
+      <p class="sub">Circle size is average daily footfall. Colour and label show sensor health.</p>
+      <div id="map"></div>
+    </div>
+    <div class="card">
+      <h2>Sensor health</h2>
+      <p class="sub">Offline: no reading for over 2 days. Degraded: under 90% of hours reported, or over 25% zero hours.</p>
+      <div class="scroll" id="health"></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Unusual days</h2>
+      <p class="sub">Sensor-days at least 3 standard deviations from that sensor's usual footfall for the same weekday (previous 8 weeks)</p>
+      <div id="anomalies"></div>
+    </div>
+  </section>
+
+  <footer id="footer"></footer>
+</div>
+<div class="tip" id="tip"></div>
+</div>
+
+<script>
+const DATA = /*__DATA__*/{};
+const fmt = n => n == null ? "–" : Math.round(n).toLocaleString("en-AU");
+const pct = n => n == null ? "–" : (n > 0 ? "+" : "") + n.toFixed(1) + "%";
+const css = v => getComputedStyle(document.querySelector(".viz-root")).getPropertyValue(v).trim();
+const tip = document.getElementById("tip");
+function showTip(html, ev) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const x = Math.min(ev.clientX + 14, window.innerWidth - tip.offsetWidth - 8);
+  tip.style.left = x + window.scrollX + "px"; tip.style.top = ev.clientY + window.scrollY + 14 + "px";
+}
+const hideTip = () => tip.style.display = "none";
+const el = (tag, attrs = {}) => { const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+const STATUS = { Healthy: ["--good", "✓"], Degraded: ["--warning", "!"], Offline: ["--critical", "✕"] };
+const statusHtml = s => `<span class="status"><span class="dot" style="background:var(${STATUS[s][0]})"></span>${STATUS[s][1]} ${s}</span>`;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+const meta = DATA.meta;
+document.getElementById("subtitle").textContent =
+  `City of Melbourne Pedestrian Counting System · ${meta.sensors} sensors · data to ${meta.last_date} · refreshed ${meta.built_at}`;
+if (meta.sample) document.getElementById("banner").innerHTML =
+  '<div class="banner">SAMPLE DATA: this build uses synthetic test data, not real pedestrian counts.</div>';
+
+// KPI tiles
+(function () {
+  const d = DATA.city_daily, last = d[d.length - 1] || {};
+  const healthy = DATA.health.filter(h => h.health_status === "Healthy").length;
+  const busiest = DATA.leaderboard[0];
+  const tiles = [
+    ["Footfall on " + (last.day_name || "") + " " + (last.date || ""), fmt(last.total_footfall), pct(last.pct_change_vs_last_week) + " vs same day last week"],
+    ["7-day average", fmt(last.footfall_7d_avg), "pedestrians per day"],
+    ["Busiest location", busiest ? esc(busiest.name) : "–", busiest ? fmt(busiest.avg_daily_footfall) + " a day" : ""],
+    ["Healthy sensors", `${healthy} / ${DATA.health.length}`, "reporting fully in the last 28 days"],
+    ["Pedestrians counted", fmt(meta.total_pedestrians), `${meta.first_date} to ${meta.last_date}`],
+  ];
+  document.getElementById("kpis").innerHTML = tiles.map(([l, v, n]) =>
+    `<div class="card kpi"><div class="label">${l}</div><div class="value" style="font-size:${v.length > 14 ? 18 : 28}px">${v}</div><div class="note">${n}</div></div>`).join("");
+})();
+
+// Line chart: daily total + 7-day average, with crosshair tooltip
+(function () {
+  const d = DATA.city_daily, box = document.getElementById("trend");
+  const W = box.clientWidth || 900, H = 260, m = { l: 56, r: 12, t: 8, b: 26 };
+  const svg = el("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Daily city-wide footfall line chart" });
+  if (!d.length) { box.textContent = "No data yet."; return; }
+  const max = Math.max(...d.map(r => r.total_footfall)) * 1.08;
+  const x = i => m.l + (i / Math.max(1, d.length - 1)) * (W - m.l - m.r);
+  const y = v => H - m.b - (v / max) * (H - m.t - m.b);
+  for (let k = 0; k <= 4; k++) {
+    const v = max * k / 4, yy = y(v);
+    svg.append(el("line", { x1: m.l, x2: W - m.r, y1: yy, y2: yy, stroke: css("--border") }));
+    const t = el("text", { x: m.l - 8, y: yy + 4, "text-anchor": "end" }); t.textContent = v >= 1e6 ? (v / 1e6).toFixed(1) + "M" : Math.round(v / 1e3) + "k"; svg.append(t);
+  }
+  const step = Math.ceil(d.length / 8);
+  d.forEach((r, i) => { if (i % step === 0) { const t = el("text", { x: x(i), y: H - 6, "text-anchor": "middle" }); t.textContent = r.date.slice(5); svg.append(t); } });
+  const path = key => d.map((r, i) => r[key] == null ? "" : `${i && d[i - 1][key] != null ? "L" : "M"}${x(i).toFixed(1)},${y(r[key]).toFixed(1)}`).join("");
+  svg.append(el("path", { d: path("total_footfall"), fill: "none", stroke: css("--series-1-soft"), "stroke-width": 2 }));
+  svg.append(el("path", { d: path("footfall_7d_avg"), fill: "none", stroke: css("--series-1"), "stroke-width": 2 }));
+  const cross = el("line", { y1: m.t, y2: H - m.b, stroke: css("--text-muted"), "stroke-dasharray": "3 3", visibility: "hidden" });
+  const dot = el("circle", { r: 4.5, fill: css("--series-1"), stroke: css("--surface-1"), "stroke-width": 2, visibility: "hidden" });
+  svg.append(cross, dot);
+  const hit = el("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent" });
+  hit.addEventListener("mousemove", ev => {
+    const rect = svg.getBoundingClientRect(), px = (ev.clientX - rect.left) * (W / rect.width);
+    const i = Math.max(0, Math.min(d.length - 1, Math.round((px - m.l) / (W - m.l - m.r) * (d.length - 1)))), r = d[i];
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("visibility", "visible");
+    dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(r.total_footfall)); dot.setAttribute("visibility", "visible");
+    showTip(`<b>${r.day_name} ${r.date}</b><br>Daily total: ${fmt(r.total_footfall)}<br>7-day avg: ${fmt(r.footfall_7d_avg)}<br>vs last week: ${pct(r.pct_change_vs_last_week)}<br>Sensors: ${r.sensors_reporting}`, ev);
+  });
+  hit.addEventListener("mouseleave", () => { hideTip(); cross.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); });
+  svg.append(hit); box.append(svg);
+  document.getElementById("trend-table").innerHTML = "<table><tr><th>Date</th><th>Day</th><th class=num>Total</th><th class=num>7-day avg</th><th class=num>vs last week</th><th class=num>Sensors</th></tr>" +
+    d.slice().reverse().map(r => `<tr><td>${r.date}</td><td>${r.day_name}</td><td class=num>${fmt(r.total_footfall)}</td><td class=num>${fmt(r.footfall_7d_avg)}</td><td class=num>${pct(r.pct_change_vs_last_week)}</td><td class=num>${r.sensors_reporting}</td></tr>`).join("") + "</table>";
+})();
+
+// Heatmap: weekday x hour, single-hue sequential
+(function () {
+  const d = DATA.hourly_profile, box = document.getElementById("heatmap");
+  const W = box.clientWidth || 600, cw = (W - 40) / 24, ch = 26, H = ch * 7 + 24;
+  const svg = el("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Heatmap of footfall by weekday and hour" });
+  const max = Math.max(...d.map(r => r.value), 1);
+  const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+  days.forEach((n, i) => { const t = el("text", { x: 0, y: i * ch + ch / 2 + 4 }); t.textContent = n; svg.append(t); });
+  for (let h = 0; h < 24; h += 3) { const t = el("text", { x: 40 + h * cw + cw / 2, y: H - 6, "text-anchor": "middle" }); t.textContent = h; svg.append(t); }
+  d.forEach(r => {
+    const a = 0.08 + 0.92 * (r.value / max);
+    const c = el("rect", { x: 40 + r.hour * cw + 1, y: (r.dow - 1) * ch + 1, width: cw - 2, height: ch - 2, rx: 3, fill: css("--series-1"), "fill-opacity": a.toFixed(3) });
+    c.addEventListener("mousemove", ev => showTip(`<b>${r.day_short} ${String(r.hour).padStart(2, "0")}:00</b><br>${fmt(r.value)} pedestrians per hour on average`, ev));
+    c.addEventListener("mouseleave", hideTip);
+    svg.append(c);
+  });
+  box.append(svg);
+})();
+
+// Horizontal bars: top 10 locations
+(function () {
+  const d = DATA.leaderboard.slice(0, 10), box = document.getElementById("bars");
+  const W = box.clientWidth || 500, rh = 26, H = d.length * rh + 4, lab = Math.min(200, W * 0.42), right = 110;
+  const svg = el("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Busiest sensor locations" });
+  const max = Math.max(...d.map(r => r.avg_daily_footfall), 1);
+  d.forEach((r, i) => {
+    const y = i * rh, w = (r.avg_daily_footfall / max) * (W - lab - right);
+    const t = el("text", { x: 0, y: y + rh / 2 + 4 }); t.textContent = r.name.length > 30 ? r.name.slice(0, 29) + "…" : r.name; svg.append(t);
+    const b = el("rect", { x: lab, y: y + 5, width: Math.max(2, w), height: rh - 10, rx: 4, fill: css("--series-1") });
+    b.addEventListener("mousemove", ev => showTip(`<b>${esc(r.name)}</b><br>${fmt(r.avg_daily_footfall)} a day<br>${pct(r.pct_change)} vs prior 28 days`, ev));
+    b.addEventListener("mouseleave", hideTip); svg.append(b);
+    const v = el("text", { x: lab + w + 6, y: y + rh / 2 + 4 }); v.textContent = `${fmt(r.avg_daily_footfall)}  (${pct(r.pct_change)})`; svg.append(v);
+  });
+  box.append(svg);
+})();
+
+// Health table
+document.getElementById("health").innerHTML = "<table><tr><th>Sensor</th><th>Health</th><th class=num>Complete</th><th class=num>Zero hrs</th><th>Last reading</th></tr>" +
+  DATA.health.map(h => `<tr><td>${esc(h.name)}</td><td>${statusHtml(h.health_status)}</td><td class=num>${h.completeness_pct ?? 0}%</td><td class=num>${h.zero_hours_pct ?? "–"}${h.zero_hours_pct == null ? "" : "%"}</td><td>${h.last_reading_date ?? "never"}</td></tr>`).join("") + "</table>";
+
+// Anomalies table
+document.getElementById("anomalies").innerHTML = DATA.anomalies.length
+  ? "<table><tr><th>Date</th><th>Sensor</th><th>Type</th><th class=num>Footfall</th><th class=num>Usual</th><th class=num>z-score</th></tr>" +
+    DATA.anomalies.map(a => `<tr><td>${a.date}</td><td>${esc(a.name)}</td><td>${a.anomaly_type === "Spike" ? "▲ Spike" : "▼ Drop"}</td><td class=num>${fmt(a.daily_footfall)}</td><td class=num>${fmt(a.baseline_mean)}</td><td class=num>${a.z_score}</td></tr>`).join("") + "</table>"
+  : '<p class="sub">No unusual days in the last 28 days.</p>';
+
+document.getElementById("footer").innerHTML =
+  `Source: City of Melbourne Open Data, Pedestrian Counting System. ${fmt(meta.hourly_rows)} hourly readings modelled. ` +
+  `Pipeline: Python ingest → DuckDB → dbt → this page, rebuilt daily by GitHub Actions. <a href="docs/">Data model docs</a>`;
+</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(function () {
+  if (typeof L === "undefined") { document.getElementById("map").textContent = "Map needs an internet connection."; return; }
+  const pts = DATA.health.filter(h => h.lat != null);
+  const map = L.map("map", { scrollWheelZoom: false }).setView([-37.8136, 144.9631], 14);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap contributors" }).addTo(map);
+  const avg = Object.fromEntries(DATA.leaderboard.map(r => [r.location_id, r.avg_daily_footfall]));
+  const maxAvg = Math.max(...Object.values(avg), 1);
+  pts.forEach(h => {
+    const v = avg[h.location_id] || 0;
+    L.circleMarker([h.lat, h.lon], {
+      radius: 5 + 14 * Math.sqrt(v / maxAvg), color: css("--surface-1"), weight: 2,
+      fillColor: css(STATUS[h.health_status][0]), fillOpacity: 0.85,
+    }).addTo(map).bindPopup(`<b>${esc(h.name)}</b><br>${STATUS[h.health_status][1]} ${h.health_status}<br>${fmt(v)} pedestrians a day`);
+  });
+  if (pts.length) map.fitBounds(pts.map(h => [h.lat, h.lon]), { padding: [20, 20] });
+})();
+</script>
+</body>
+</html>

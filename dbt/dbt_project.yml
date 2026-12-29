@@ -1,0 +1,29 @@
+name: melbourne_pedestrians
+version: "1.0.0"
+config-version: 2
+profile: melbourne_pedestrians
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  # Days of history re-processed by incremental models, to absorb late or corrected readings.
+  lookback_days: 7
+  # Window used by the "recent" marts (leaderboard, health, hourly profile).
+  recent_days: 28
+
+models:
+  melbourne_pedestrians:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts
+
+flags:
+  send_anonymous_usage_stats: false

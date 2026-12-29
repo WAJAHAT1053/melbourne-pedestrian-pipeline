@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      DBT_PROFILES_DIR: dbt
+      PIPELINE_DATA_DIR: data/sample
+      DUCKDB_PATH: sample.duckdb
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Unit tests (ingest logic)
+        run: python -m pytest -q
+      - name: Build sample data through the real ingest code
+        run: python -m scripts.make_sample_data
+      - name: dbt build (models + data tests) on sample data
+        run: dbt build --project-dir dbt
+      - name: Dashboard builds
+        run: python -m pipeline.build_dashboard --out site --exports ""
