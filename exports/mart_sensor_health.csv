@@ -1,0 +1,137 @@
+location_id,sensor_description,sensor_status,last_reading_date,days_since_last_reading,hours_reported_recent,completeness_pct,zero_hours_pct,health_status
+5,Princes Bridge,Active,2026-12-28,0,648,96.4,0.0,Healthy
+9,Southern Cross Station,Active,2026-12-28,0,646,96.1,0.0,Healthy
+11,Docklands Waterfront City Building Side,Active,2026-12-28,0,637,94.8,0.0,Healthy
+14,Sandridge Bridge,Active,2026-12-28,0,642,95.5,0.0,Healthy
+35,Southbank Promenade,Active,2026-12-28,0,648,96.4,0.0,Healthy
+44,Tin Alley-Swanston St (West),Active,2026-12-28,0,621,92.4,0.0,Healthy
+52,Elizabeth St-Lonsdale St (South),Active,2026-12-28,0,642,95.5,0.0,Healthy
+54,Lincoln-Swanston (West),Active,2026-12-28,0,587,87.4,0.0,Degraded
+85,Macaulay Rd (North),Active,2026-12-28,0,597,88.8,0.0,Degraded
+96,Fitzroy Garden Visitor Centre Internal,Active,,,0,0.0,,Offline
+132,I-Hub Corner of King Street and Latrobe Street (317-335 King),Active,2026-12-28,0,648,96.4,0.0,Healthy
+155,narrm ngarrgu Library - Level 3 Children's Library Door 2,Active,,,0,0.0,,Offline
+160,"City Baths, 420 Swanston Street - Main Entry",Active,,,0,0.0,,Offline
+165,475 Spencer Street,Active,2026-12-28,0,632,94.0,0.0,Healthy
+17,Collins Place (South),Active,2026-12-28,0,647,96.3,0.0,Healthy
+31,Lygon St (West),Active,2026-12-28,0,643,95.7,0.0,Healthy
+62,La Trobe St (North),Active,2026-12-28,0,648,96.4,0.0,Healthy
+75,Spring St- Flinders st (West),Active,2026-12-28,0,614,91.4,0.0,Healthy
+79,Flinders St (South),Active,2026-12-28,0,648,96.4,0.0,Healthy
+83,510 Elizabeth Street,Active,,,0,0.0,,Offline
+91,Library at The Dock-North side,Active,,,0,0.0,,Offline
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,Active,2026-12-28,0,648,96.4,0.0,Healthy
+154,narrm ngarrgu Library - Level 3 Children's Library Door 1,Active,,,0,0.0,,Offline
+180,"Pumping Station No.2, 330 Macaulay Road",Active,2026-12-28,0,574,85.4,0.0,Degraded
+30,Lonsdale St (South),Active,2026-12-28,0,648,96.4,0.0,Healthy
+37,Lygon St (East),Active,2026-12-27,1,470,69.9,0.0,Degraded
+67,Flinders Ln -Degraves St (South),Active,2026-12-28,0,648,96.4,0.0,Healthy
+81,Boyd Community - Front door,Active,,,0,0.0,,Offline
+92,Library at The Dock-South side,Active,,,0,0.0,,Offline
+104,Kathleen Syme Library Main,Active,,,0,0.0,,Offline
+118,114 Flinders Street Car Park Crossing,Active,2026-12-28,0,556,82.7,0.0,Degraded
+134,I-Hub Southern Cross Station - Bourke Street Entrance - North,Active,2026-12-28,0,249,37.1,0.0,Degraded
+143,"Mounted on Toilet - Spencer Street, Batman Park",Active,2026-12-28,0,648,96.4,0.0,Healthy
+162,iHub 489 Elizabeth Street,Active,2026-12-28,0,648,96.4,0.0,Healthy
+166,484 Spencer Street,Active,2026-12-28,0,613,91.2,0.0,Healthy
+179,61-67 Power Street Southbank,Active,2026-12-28,0,643,95.7,0.0,Healthy
+182,163 King Street,Active,2026-12-28,0,648,96.4,0.0,Healthy
+184,124 Elizabeth Street,Active,2026-12-28,0,648,96.4,0.0,Healthy
+3,Melbourne Central,Active,2026-12-28,0,648,96.4,0.0,Healthy
+12,New Quay,Active,2026-12-28,0,608,90.5,0.0,Healthy
+20,Chinatown-Lt Bourke St (South),Active,2026-12-28,0,641,95.4,0.0,Healthy
+41,Flinders La-Swanston St (West),Active,2026-12-28,0,648,96.4,0.0,Healthy
+43,Monash Rd-Swanston St (West),Active,2026-12-28,0,482,71.7,0.0,Degraded
+51,QVM-Franklin St (North),Active,2026-12-28,0,648,96.4,0.0,Healthy
+53,Collins Street (North),Active,2026-12-28,0,648,96.4,0.0,Healthy
+56,Lonsdale St - Elizabeth St (North),Active,2026-12-28,0,646,96.1,0.0,Healthy
+68,Flinders Ln -Degraves St (North),Active,2026-12-28,0,632,94.0,0.0,Healthy
+69,Flinders Ln -Degraves St (Crossing),Active,2026-12-28,0,635,94.5,0.0,Healthy
+72,Flinders St- ACMI,Active,2026-12-28,0,647,96.3,0.0,Healthy
+82,512 Elizabeth Street,Active,,,0,0.0,,Offline
+89,City Library,Active,,,0,0.0,,Offline
+105,Kathleen Syme Library Lib,Active,,,0,0.0,,Offline
+116,Fitzroy Garden Visitor Centre Cafe Verandah,Active,,,0,0.0,,Offline
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",Active,2026-12-28,0,588,87.5,0.0,Degraded
+142,Hamer Hall Entrance (COM Pole 1584),Active,2026-12-28,0,646,96.1,0.0,Healthy
+146,narrm ngarrgu Library - Level 1 - Lift 3,Active,,,0,0.0,,Offline
+161,Birrarung Marr - COM - Pole 1109,Active,2026-12-28,0,641,95.4,0.0,Healthy
+188,RMIT Building 51 - 80-92 Victoria Street,Active,2026-12-28,0,441,65.6,0.0,Degraded
+4,Town Hall (West),Active,2026-12-28,0,648,96.4,0.0,Healthy
+6,Flinders Underpass - Myki Barriers,Active,2026-12-28,0,645,96.0,0.0,Healthy
+24,Spencer St-Collins St (North),Active,2026-12-28,0,648,96.4,0.0,Healthy
+36,Queen St (West),Active,2026-12-28,0,631,93.9,0.0,Healthy
+45,Little Collins St-Swanston St (East),Active,2026-12-28,0,648,96.4,0.0,Healthy
+58,Bourke St - Spencer St (North),Active,2026-12-28,0,611,90.9,0.0,Healthy
+94,Fitzroy Garden- The Conservatory,Active,,,0,0.0,,Offline
+109,La Trobe St- William St (South),Active,2026-12-28,0,648,96.4,0.0,Healthy
+138,"COM Pole 1671 - Enterprize Park, Queens Bridge",Active,2026-12-28,0,409,60.9,0.0,Degraded
+151,narrm ngarrgu Library - Level 2 - Collections Stairs A,Active,,,0,0.0,,Offline
+164,I-Hub 526 La Trobe Street (Footpath),Active,2026-12-28,0,624,92.9,0.0,Healthy
+185,197 Elizabeth Street,Active,2026-12-28,0,648,96.4,0.0,Healthy
+23,Spencer St-Collins St (South),Active,2026-12-28,0,648,96.4,0.0,Healthy
+40,Lonsdale St-Spring St (West),Active,2026-12-28,0,614,91.4,0.0,Healthy
+76,Macaulay Rd- Bellair St,Active,2026-12-28,0,585,87.1,0.0,Degraded
+147,narrm ngarrgu Library - Level 1 - Meeting Room Lift 1,Active,,,0,0.0,,Offline
+152,narrm ngarrgu Library - Level 2 - Study Area Lifts 1,Active,,,0,0.0,,Offline
+18,Collins Place (North),Active,2026-12-28,0,632,94.0,0.0,Healthy
+47,Melbourne Central-Elizabeth St (East),Active,2026-12-28,0,648,96.4,0.0,Healthy
+50,Faraday St-Lygon St (West),Active,2026-12-28,0,600,89.3,0.0,Degraded
+93,East Melbourne Library,Active,,,0,0.0,,Offline
+108,William St - Little Lonsdale St (West),Active,2026-07-08,173,0,0.0,,Offline
+117,114 Flinders Street Car Park Footpath,Active,2026-12-28,0,648,96.4,0.0,Healthy
+139,COM Pole 1647 - Sandridge Bridge Signal Box,Active,2026-12-28,0,635,94.5,0.0,Healthy
+150,narrm ngarrgu Library - Level 1 Main Stairs B,Active,,,0,0.0,,Offline
+159,516 Elizabeth Street,Active,,,0,0.0,,Offline
+181,368 Elizabeth Street,Active,2026-12-28,0,648,96.4,0.0,Healthy
+10,Victoria Point,Active,2026-12-28,0,622,92.6,0.0,Healthy
+39,Alfred Place,Active,2026-12-28,0,581,86.5,0.0,Degraded
+103,Kensington Town Hall,Active,,,0,0.0,,Offline
+107,Royal Mint 280 William St,Active,2026-12-28,0,648,96.4,0.0,Healthy
+124,Birrarung Marr East - Batman Ave Bridge Entry,Active,2026-12-28,0,411,61.2,0.0,Degraded
+137,"COM Pole 2353 - Towards the city, NAB Building",Active,2026-12-28,0,570,84.8,0.0,Degraded
+158,514 Elizabeth Street,Active,,,0,0.0,,Offline
+2,Bourke Street Mall (South),Active,2026-12-28,0,647,96.3,0.0,Healthy
+29,St Kilda Rd-Alexandra Gardens,Active,2026-12-28,0,648,96.4,0.0,Healthy
+42,Grattan St-Swanston St (West),Active,2026-12-28,0,640,95.2,0.0,Healthy
+49,QVM-Therry St (South),Active,2026-12-28,0,648,96.4,0.0,Healthy
+63,231 Bourke St,Active,2026-12-28,0,648,96.4,0.0,Healthy
+70,Errol Street (East),Active,2026-12-28,0,638,94.9,0.0,Healthy
+71,Westwood Place,Active,2026-12-28,0,644,95.8,0.0,Healthy
+130,I-Hub 892 Bourke Street,Active,2026-12-28,0,543,80.8,0.0,Degraded
+131,I-Hub Corner of King Street and Flinders Street (2-6 King),Active,2026-12-28,0,648,96.4,0.0,Healthy
+145,narrm ngarrgu Library - Level 1 - Lift 2,Active,,,0,0.0,,Offline
+167,I-Hub 526 La Trobe Street (Crossing),Active,2026-12-28,0,615,91.5,0.0,Healthy
+28,Sensor 28,,2025-11-20,403,0,0.0,,Offline
+19,Chinatown-Swanston St (North),Active,2026-12-28,0,647,96.3,0.0,Healthy
+27,QV Market-Peel St,Active,2026-12-28,0,648,96.4,0.0,Healthy
+46,Pelham St (South),Active,2026-12-28,0,546,81.3,0.0,Degraded
+48,QVM-Queen St (East),Active,2026-12-28,0,637,94.8,0.0,Healthy
+86,Queensberry St - Errol St (South),Active,2026-12-28,0,607,90.3,0.0,Healthy
+90,Boyd Community Hub- Library,Active,,,0,0.0,,Offline
+123,Birrarung Marr East - Batman Ave Bridge Entry,Active,2026-12-28,0,526,78.3,0.0,Degraded
+133,I-Hub Southern Cross Station - Lonsdale Street Entrance - South,Active,2026-12-28,0,648,96.4,0.0,Healthy
+140,COM Pole 2837 - Boyd Park,Active,2026-12-28,0,458,68.2,0.0,Degraded
+1,Bourke Street Mall (North),Active,2026-12-28,0,648,96.4,0.0,Healthy
+59,Building 80 RMIT,Active,2026-12-28,0,648,96.4,0.0,Healthy
+61,RMIT Building 14,Active,2026-12-28,0,637,94.8,0.0,Healthy
+66,"QV2 Apartments, 300 Swanston Street",Active,2026-12-28,0,648,96.4,0.0,Healthy
+77,Harbour Esplanade (West) - Pedestrian path,Active,2026-12-28,0,647,96.3,0.0,Healthy
+80,Boyd Community - Rear door,Active,,,0,0.0,,Offline
+84,Elizabeth St - Flinders St (East) - New footpath,Active,2026-12-28,0,648,96.4,0.0,Healthy
+87,Errol St (West),Active,2026-12-28,0,630,93.8,0.0,Healthy
+95,Fitzroy Garden Visitor Centre External,Active,,,0,0.0,,Offline
+102,North Melbourne Library,Active,,,0,0.0,,Offline
+141,Awning of Nationwide Parking 474 Flinders Street,Active,2026-12-28,0,648,96.4,0.0,Healthy
+148,narrm ngarrgu Library - Level 1 - Meeting Room Lift 2,Active,,,0,0.0,,Offline
+149,narrm ngarrgu Library - Level 1 Main Stairs A,Active,,,0,0.0,,Offline
+153,narrm ngarrgu Library - Level 2 - Study Area Lifts 2,Active,,,0,0.0,,Offline
+209,Flinders Underpass - Walkway,Active,2026-12-28,0,648,96.4,0.0,Healthy
+8,Webb Bridge,Active,2026-12-28,0,605,90.0,0.0,Healthy
+21,155-161 Russell Street,Active,2026-12-28,0,648,96.4,0.0,Healthy
+25,Melbourne Convention Exhibition Centre,Active,2026-12-28,0,648,96.4,0.0,Healthy
+99,Town Hall Visitor Centre,Active,,,0,0.0,,Offline
+106,Kathleen Syme Library Cafe,Active,,,0,0.0,,Offline
+144,narrm ngarrgu Library - Level 1 - Lift 1,Active,,,0,0.0,,Offline
+187,RMIT Building 22 - 330 Swanston Street,Active,2026-12-28,0,643,95.7,0.0,Healthy
+78,Sensor 78,,2026-02-13,318,0,0.0,,Offline
