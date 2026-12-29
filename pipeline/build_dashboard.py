@@ -161,8 +161,8 @@ def write_findings(con: duckdb.DuckDBPyConnection, data: dict, path: Path) -> No
         if riser and faller else "",
         f"- **Sensor health:** {health[0]} healthy, {health[1]} degraded and {health[2]} offline out of {health[3]}.",
         f"- **Data quality:** {incomplete[0]:,} of {incomplete[1]:,} sensor-days "
-        f"({100 * incomplete[0] / max(incomplete[1], 1):.1f}%) were missing hours and were left out of city totals.",
-        f"- **Unusual days:** {anomalies} sensor-days flagged as spikes or drops (|z| >= 3 against the same weekday).",
+        f"({100 * incomplete[0] / max(incomplete[1], 1):.1f}%) were missing daytime hours and were left out of city totals.",
+        f"- **Unusual days:** {anomalies} sensor-days flagged as spikes or drops (at least 3 standard deviations and 50% away from the same weekday).",
     ]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(line for line in lines if line is not None) + "\n")

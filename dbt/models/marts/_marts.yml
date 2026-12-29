@@ -54,10 +54,12 @@ models:
       - name: daily_footfall
         tests: [non_negative]
       - name: is_complete_day
-        description: True when all 24 hourly readings are present.
+        description: >
+          True when all 12 daytime hours (08:00 to 19:59) have a reading. The feed omits hours with
+          no pedestrians, so missing overnight hours are treated as zero rather than as gaps.
 
   - name: mart_city_daily
-    description: City-wide daily footfall from complete sensor-days, with a 7-day average and week-on-week change.
+    description: City-wide daily footfall from complete sensor-days (full daytime coverage), with a 7-day average and week-on-week change.
     columns:
       - name: sensing_date
         tests: [unique, not_null]
@@ -85,7 +87,9 @@ models:
         tests: [unique, not_null]
 
   - name: mart_sensor_health
-    description: Reporting status and data completeness of each sensor over the last `recent_days` days.
+    description: >
+      Reporting status and daytime data completeness of each sensor that has reported in the loaded
+      window, over the last `recent_days` days.
     columns:
       - name: location_id
         tests: [unique, not_null]
@@ -100,4 +104,6 @@ models:
               arguments: {min_value: 0, max_value: 100}
 
   - name: mart_daily_anomalies
-    description: Sensor-days at least 3 standard deviations away from that sensor's usual footfall for the same weekday (previous 8 weeks).
+    description: >
+      Sensor-days at least 3 standard deviations and at least 50% away from that sensor's usual footfall
+      for the same weekday (previous 8 weeks), on sensors that usually see 500 or more people a day.

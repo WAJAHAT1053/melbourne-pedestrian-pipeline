@@ -1,4 +1,4 @@
--- City-wide daily footfall. Only complete sensor-days (24 hourly readings) count toward the
+-- City-wide daily footfall. Only complete sensor-days (every daytime hour reported) count toward the
 -- total, so a sensor outage shows up as fewer sensors rather than a fake dip in footfall.
 with daily as (
     select

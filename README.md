@@ -4,8 +4,8 @@ An end-to-end, automated data pipeline over the **City of Melbourne Pedestrian C
 hourly counts from sensors across the CBD are pulled every morning, landed incrementally,
 modelled and tested with **dbt** on **DuckDB**, and published as a live dashboard.
 
-**Live dashboard:** `https://<your-github-username>.github.io/melbourne-pedestrian-pipeline/`
-**Data model docs:** `https://<your-github-username>.github.io/melbourne-pedestrian-pipeline/docs/`
+**Live dashboard:** `https://WAJAHAT1053.github.io/melbourne-pedestrian-pipeline/`
+**Data model docs:** `https://WAJAHAT1053.github.io/melbourne-pedestrian-pipeline/docs/`
 **Latest findings:** [docs/FINDINGS.md](docs/FINDINGS.md) (regenerated on every run)
 
 It answers questions a city, a retailer or an events team would ask:
@@ -47,6 +47,13 @@ flowchart LR
    to a temp file and swapped in atomically, so a failed run cannot corrupt the lake.
 4. Append a row to [`data/load_log.csv`](data/load_log.csv): window, rows fetched, inserted, updated.
 
+Two things learned from the real feed and built into the models:
+
+- **The city keeps a rolling window of about two years.** A backfill from 2024 returns data from late December 2024 onwards.
+- **Hours with nobody counted are left out of the feed** rather than published as zero: explicit zeros are
+  almost absent and overnight hours have the fewest rows. So a missing overnight hour is treated as zero, and
+  a sensor-day only counts as complete when every daytime hour (08:00 to 19:59) has a reading.
+
 Downstream, `fct_pedestrian_hourly` is a dbt **incremental** model (`delete+insert`) that reprocesses
 only the same look-back window, with the warehouse cached between Actions runs.
 
@@ -58,12 +65,12 @@ only the same look-back window, with the warehouse cached between Actions runs.
 | `stg_sensor_locations` | sensor | Metadata with status codes spelled out |
 | `dim_sensor`, `dim_date` | sensor, day | Conformed dimensions; `is_reporting` flag |
 | `fct_pedestrian_hourly` | sensor × hour | Core fact, incremental |
-| `fct_daily_sensor_footfall` | sensor × day | Daily total, peak hour, completeness |
+| `fct_daily_sensor_footfall` | sensor × day | Daily total, peak hour, daytime completeness |
 | `mart_city_daily` | day | City-wide total from complete sensor-days, 7-day average, week-on-week change |
 | `mart_hourly_profile` | weekday × hour | Typical week heatmap (last 28 days) |
 | `mart_sensor_leaderboard` | sensor | Busiest locations and their 28-day change |
 | `mart_sensor_health` | sensor | Healthy / Degraded / Offline, completeness, zero-count hours |
-| `mart_daily_anomalies` | sensor × day | Spikes and drops, z-score against the same weekday over 8 weeks |
+| `mart_daily_anomalies` | sensor × day | Spikes and drops: z-score of 3+ and a 50%+ change against the same weekday over 8 weeks |
 
 ## Data quality
 
@@ -80,7 +87,7 @@ only the same look-back window, with the warehouse cached between Actions runs.
 ## Run it yourself
 
 ```bash
-git clone https://github.com/<your-github-username>/melbourne-pedestrian-pipeline
+git clone https://github.com/WAJAHAT1053/melbourne-pedestrian-pipeline
 cd melbourne-pedestrian-pipeline
 python -m venv .venv && source .venv/bin/activate
 make install
@@ -96,7 +103,8 @@ Useful targets: `make backfill SINCE=2024-01-01`, `make test`, `make transform`.
 
 1. Push this repo to GitHub.
 2. **Settings → Pages → Source: GitHub Actions.**
-3. **Actions → Daily pipeline → Run workflow** once, with `since` set to `2024-01-01`, to backfill.
+3. **Actions → Daily pipeline → Run workflow** once, with `since` set to `2024-01-01`, to backfill
+   (the source only keeps about two years, so this loads everything available).
 4. From then on it runs every morning by itself and commits the new data, exports and findings.
 
 ## Repository layout

@@ -10,7 +10,7 @@ Use the **Web** connector so the report picks up each daily commit:
 
 1. Power BI Desktop → **Get data → Web**.
 2. Paste the raw URL of each file, for example
-   `https://raw.githubusercontent.com/<your-github-username>/melbourne-pedestrian-pipeline/main/exports/fct_daily_sensor_footfall.csv`
+   `https://raw.githubusercontent.com/WAJAHAT1053/melbourne-pedestrian-pipeline/main/exports/fct_daily_sensor_footfall.csv`
 3. Load these tables: `fct_daily_sensor_footfall`, `dim_sensor`, `dim_date`, `mart_hourly_profile`,
    `mart_sensor_health`, `mart_daily_anomalies`.
 

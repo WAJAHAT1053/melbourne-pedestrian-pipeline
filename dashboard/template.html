@@ -72,7 +72,7 @@ footer a { color: var(--series-1); }
   <section class="grid">
     <div class="card">
       <h2>City-wide daily footfall</h2>
-      <p class="sub">Sum of all sensors with a complete day of readings</p>
+      <p class="sub">Sum of all sensors with every daytime hour reported</p>
       <div class="legend"><span><i style="background:var(--series-1-soft)"></i>Daily total</span><span><i style="background:var(--series-1)"></i>7-day average</span></div>
       <div id="trend"></div>
       <details><summary>Show as table</summary><div class="scroll" id="trend-table"></div></details>
@@ -100,7 +100,7 @@ footer a { color: var(--series-1); }
     </div>
     <div class="card">
       <h2>Sensor health</h2>
-      <p class="sub">Offline: no reading for over 2 days. Degraded: under 90% of hours reported, or over 25% zero hours.</p>
+      <p class="sub">Offline: no reading for over 2 days. Degraded: under 90% of daytime hours reported, or over 25% zero hours.</p>
       <div class="scroll" id="health"></div>
     </div>
   </section>
@@ -108,7 +108,7 @@ footer a { color: var(--series-1); }
   <section class="grid">
     <div class="card">
       <h2>Unusual days</h2>
-      <p class="sub">Sensor-days at least 3 standard deviations from that sensor's usual footfall for the same weekday (previous 8 weeks)</p>
+      <p class="sub">Sensor-days at least 3 standard deviations and 50% away from that sensor's usual footfall for the same weekday (previous 8 weeks)</p>
       <div id="anomalies"></div>
     </div>
   </section>
