@@ -1,4 +1,33 @@
 location_id,sensor_description,sensor_name,sensor_status,location_type,installation_date,latitude,longitude,first_reading_date,last_reading_date,hourly_readings,is_reporting
+18,Collins Place (North),Col12_T,Active,Outdoor,2009-03-30,-37.81344862,144.97305353,2024-12-29,2026-12-28,16468,true
+47,Melbourne Central-Elizabeth St (East),Eli250_T,Active,Outdoor,2017-08-24,-37.81258467,144.9625775,2024-12-29,2026-12-28,17485,true
+50,Faraday St-Lygon St (West),Lyg309_T,Active,Outdoor,2017-11-30,-37.79808192,144.96721013,2024-12-29,2026-12-28,16997,true
+93,East Melbourne Library,EastLib_T,Active,Indoor,2013-02-02,-37.81498411,144.98638807,,,0,false
+108,William St - Little Lonsdale St (West),261Will_T,Active,Outdoor,2022-10-08,-37.81295822,144.95678789,2024-12-29,2026-07-08,13359,false
+117,114 Flinders Street Car Park Footpath,Fli114F_T,Active,Outdoor,2022-12-06,-37.81629332,144.97090877,2024-12-29,2026-12-28,17362,true
+139,COM Pole 1647 - Sandridge Bridge Signal Box,Signal1647_T,Active,Outdoor,2023-11-20,-37.81959923,144.9632832,2024-12-29,2026-12-28,16797,true
+150,narrm ngarrgu Library - Level 1 Main Stairs B,narrLibL1MB_T,Active,Indoor,2023-10-23,-37.80791198,144.95820087,,,0,false
+159,516 Elizabeth Street,Eli516_T,Active,Indoor,2024-01-29,-37.80651646,144.96007934,,,0,false
+181,368 Elizabeth Street,Eli368_T,Active,Outdoor,2025-03-26,-37.81009465,144.96143149,2025-03-26,2026-12-28,15372,true
+10,Victoria Point,BouHbr_T,Active,Outdoor,2009-04-23,-37.81876474,144.94710545,2024-12-29,2026-12-28,16894,true
+39,Alfred Place,AlfPl_T,Active,Outdoor,2019-12-04,-37.81379749,144.96995745,2024-12-29,2026-12-28,15725,true
+103,Kensington Town Hall,KenTown_T,Active,Indoor,2018-02-02,-37.7893527,144.9286055,,,0,false
+107,Royal Mint 280 William St,280Will_T,Active,Outdoor,2022-10-08,-37.81246271,144.95690188,2024-12-29,2026-12-28,17433,true
+124,Birrarung Marr East - Batman Ave Bridge Entry,BirBridge_T,Active,Outdoor,2023-06-02,-37.81757416,144.97329934,2024-12-29,2026-12-28,8122,true
+137,"COM Pole 2353 - Towards the city, NAB Building",BouHbr2353_T,Active,Outdoor,2023-11-03,-37.81894815,144.94612292,2024-12-29,2026-12-28,14631,true
+158,514 Elizabeth Street,Eli514_T,Active,Indoor,2024-01-29,-37.80657467,144.96007044,,,0,false
+2,Bourke Street Mall (South),Bou283_T,Active,Outdoor,2009-03-30,-37.81380668,144.96516718,2024-12-29,2026-12-28,17465,true
+29,St Kilda Rd-Alexandra Gardens,AG_T,Active,Outdoor,2013-10-11,-37.8199817,144.96872865,2024-12-29,2026-12-28,17352,true
+42,Grattan St-Swanston St (West),UM1_T,Active,Outdoor,,-37.80008566,144.96386412,2024-12-29,2026-12-28,16549,true
+49,QVM-Therry St (South),Eli501_T,Active,Outdoor,,-37.80730068,144.95956055,2024-12-29,2026-12-28,17477,true
+63,231 Bourke St,Bou231_T,Active,Outdoor,2020-01-07,-37.81333081,144.96675571,2024-12-29,2026-12-28,17453,true
+70,Errol Street (East),Errol20_T,Active,Outdoor,2020-10-12,-37.80456984,144.94946228,2024-12-29,2026-12-28,16955,true
+71,Westwood Place,WestWP_T,Active,Outdoor,2020-10-16,-37.81235775,144.97136962,2024-12-29,2026-12-28,16898,true
+130,I-Hub 892 Bourke Street,Bou892T,Active,Outdoor,2023-09-25,-37.8204637,144.94126826,2024-12-29,2026-12-28,14819,true
+131,I-Hub Corner of King Street and Flinders Street (2-6 King),King2_T,Active,Outdoor,2023-09-25,-37.82009057,144.95758725,2024-12-29,2026-12-28,16275,true
+145,narrm ngarrgu Library - Level 1 - Lift 2,narrLibL1L2_T,Active,Indoor,2023-10-23,-37.80763871,144.95850722,,,0,false
+167,I-Hub 526 La Trobe Street (Crossing),Lat526_T,Active,Outdoor,2024-08-14,-37.81304149,144.95155955,2024-12-29,2026-12-28,16960,true
+28,Sensor 28,,,,,,,2024-12-29,2025-11-20,7626,false
 5,Princes Bridge,PriNW_T,Active,Outdoor,2009-03-26,-37.81874249,144.96787656,2024-12-29,2026-12-28,17488,true
 9,Southern Cross Station,Col700_T,Active,Outdoor,2009-03-23,-37.81982992,144.95102555,2024-12-29,2026-12-28,17452,true
 11,Docklands Waterfront City Building Side,WatCit_T,Active,Outdoor,2009-01-20,-37.81566651,144.93974366,2024-12-29,2026-12-28,17010,true
@@ -37,6 +66,38 @@ location_id,sensor_description,sensor_name,sensor_status,location_type,installat
 179,61-67 Power Street Southbank,Pow61_T,Active,Outdoor,2024-12-19,-37.82392385,144.96299677,2024-12-29,2026-12-28,17351,true
 182,163 King Street,King163_T,Active,Outdoor,2025-04-11,-37.81627451,144.95550503,2025-04-12,2026-12-28,14990,true
 184,124 Elizabeth Street,Eli124_T,Active,Outdoor,2025-06-28,-37.81512416,144.96371988,2025-06-28,2026-12-28,13137,true
+19,Chinatown-Swanston St (North),LtB210_T,Active,Outdoor,2013-09-02,-37.81237202,144.96550671,2024-12-29,2026-12-28,17078,true
+27,QV Market-Peel St,Vic_T,Active,Outdoor,2013-08-16,-37.80606888,144.95644692,2024-12-29,2026-12-28,17334,true
+46,Pelham St (South),Pel147_T,Active,Outdoor,2017-07-10,-37.80240719,144.9615673,2024-12-29,2026-12-28,13994,true
+48,QVM-Queen St (East),QVMQ_T,Active,Outdoor,,-37.80631581,144.95866697,2024-12-29,2026-12-28,13355,true
+86,Queensberry St - Errol St (South),574Qub_T,Active,Outdoor,2021-12-21,-37.80309992,144.94908064,2024-12-29,2026-12-28,16050,true
+90,Boyd Community Hub- Library,BoCoL_T,Active,Indoor,2015-08-11,-37.82556207,144.96115421,,,0,false
+123,Birrarung Marr East - Batman Ave Bridge Entry,BirBridge_T,Active,Outdoor,2023-06-02,-37.81753741,144.97329734,2024-12-29,2026-12-28,12194,true
+133,I-Hub Southern Cross Station - Lonsdale Street Entrance - South,Spen229_T,Active,Outdoor,2023-09-25,-37.81531435,144.95227769,2024-12-29,2026-12-28,17100,true
+140,COM Pole 2837 - Boyd Park,Boyd2837_T,Active,Outdoor,2023-11-02,-37.82590962,144.96185972,2024-12-29,2026-12-28,10222,true
+1,Bourke Street Mall (North),Bou292_T,Active,Outdoor,2009-03-24,-37.81349441,144.96515323,2024-12-29,2026-12-28,11922,true
+59,Building 80 RMIT,RMIT_T,Active,Outdoor,2019-02-13,-37.80825648,144.96304859,2024-12-29,2026-12-28,17492,true
+61,RMIT Building 14,RMIT14_T,Active,Outdoor,2019-06-28,-37.80767455,144.96309114,2024-12-29,2026-12-28,17474,true
+66,"QV2 Apartments, 300 Swanston Street",QVN_T,Active,Outdoor,2020-04-06,-37.81057846,144.96444294,2024-12-29,2026-12-28,17440,true
+77,Harbour Esplanade (West) - Pedestrian path,HarEsP_T,Active,Outdoor,2021-03-25,-37.81441438,144.94433026,2024-12-29,2026-12-28,17163,true
+80,Boyd Community - Rear door,BoCoR_T,Active,Indoor,2021-03-30,-37.8254567,144.96131206,,,0,false
+84,Elizabeth St - Flinders St (East) - New footpath,ElFi_T,Active,Outdoor,2021-12-03,-37.81798049,144.96503383,2024-12-29,2026-12-28,17493,true
+87,Errol St (West),Errol23_T,Active,Outdoor,2022-05-20,-37.80454949,144.94921863,2024-12-29,2026-12-28,16972,true
+95,Fitzroy Garden Visitor Centre External,FitGarExtVisExt_T,Active,Indoor,2015-03-02,-37.81488315,144.97926569,,,0,false
+102,North Melbourne Library,NtMelLib_T,Active,Indoor,2018-02-02,-37.80340543,144.94977011,,,0,false
+141,Awning of Nationwide Parking 474 Flinders Street,474Fl_T,Active,Outdoor,2023-11-10,-37.81997273,144.95834911,2024-12-29,2026-12-28,17022,true
+148,narrm ngarrgu Library - Level 1 - Meeting Room Lift 2,narrLibMRL2_T,Active,Indoor,2023-10-23,-37.80772224,144.95823515,,,0,false
+149,narrm ngarrgu Library - Level 1 Main Stairs A,narrLibL1MA_T,Active,Indoor,2023-10-23,-37.80781158,144.9582219,,,0,false
+153,narrm ngarrgu Library - Level 2 - Study Area Lifts 2,narrLibL2S2_T,Active,Indoor,2023-10-23,-37.80780367,144.95829765,,,0,false
+209,Flinders Underpass - Walkway,FliS_T,Active,Outdoor,2009-03-25,-37.81909037,144.96549709,2024-12-29,2026-12-28,17494,true
+8,Webb Bridge,WebBN_T,Active,Outdoor,2009-03-24,-37.82293543,144.9471751,2024-12-29,2026-12-28,15652,true
+21,155-161 Russell Street,Bourke155_T,Active,Outdoor,2013-09-02,-37.81267313,144.96788288,2024-12-29,2026-12-28,17486,true
+25,Melbourne Convention Exhibition Centre,MCEC_T,Active,Outdoor,2013-08-28,-37.82401776,144.95604426,2024-12-29,2026-12-28,17410,true
+99,Town Hall Visitor Centre,TownVis_T,Active,Indoor,2020-02-02,-37.81462143,144.96623279,,,0,false
+106,Kathleen Syme Library Cafe,KatLib3_T,Active,Indoor,2018-02-02,-37.79859459,144.96510921,,,0,false
+144,narrm ngarrgu Library - Level 1 - Lift 1,narrLibL1L1_T,Active,Indoor,2023-10-23,-37.80760657,144.95862847,,,0,false
+187,RMIT Building 22 - 330 Swanston Street,Swa330_T,Active,Outdoor,2025-10-18,-37.80942561,144.96395473,2025-10-18,2026-12-28,10360,true
+78,Sensor 78,,,,,,,2024-12-29,2026-02-13,9513,false
 3,Melbourne Central,Swa295_T,Active,Outdoor,2009-03-25,-37.81101524,144.96429485,2024-12-29,2026-12-28,17481,true
 12,New Quay,NewQ_T,Active,Outdoor,2009-01-21,-37.81457988,144.94292398,2024-12-29,2026-12-28,16420,true
 20,Chinatown-Lt Bourke St (South),LtB170_T,Active,Outdoor,2013-09-06,-37.81172914,144.9682466,2024-12-29,2026-12-28,17424,true
@@ -74,64 +135,3 @@ location_id,sensor_description,sensor_name,sensor_status,location_type,installat
 76,Macaulay Rd- Bellair St,KenMac_T,Active,Outdoor,2021-02-20,-37.79453803,144.93036194,2024-12-29,2026-12-28,15831,true
 147,narrm ngarrgu Library - Level 1 - Meeting Room Lift 1,narrLibMRL1_T,Active,Indoor,2023-10-23,-37.80769805,144.95832131,,,0,false
 152,narrm ngarrgu Library - Level 2 - Study Area Lifts 1,narrLibL2S1_T,Active,Indoor,2023-10-23,-37.80776728,144.95843977,,,0,false
-18,Collins Place (North),Col12_T,Active,Outdoor,2009-03-30,-37.81344862,144.97305353,2024-12-29,2026-12-28,16468,true
-47,Melbourne Central-Elizabeth St (East),Eli250_T,Active,Outdoor,2017-08-24,-37.81258467,144.9625775,2024-12-29,2026-12-28,17485,true
-50,Faraday St-Lygon St (West),Lyg309_T,Active,Outdoor,2017-11-30,-37.79808192,144.96721013,2024-12-29,2026-12-28,16997,true
-93,East Melbourne Library,EastLib_T,Active,Indoor,2013-02-02,-37.81498411,144.98638807,,,0,false
-108,William St - Little Lonsdale St (West),261Will_T,Active,Outdoor,2022-10-08,-37.81295822,144.95678789,2024-12-29,2026-07-08,13359,false
-117,114 Flinders Street Car Park Footpath,Fli114F_T,Active,Outdoor,2022-12-06,-37.81629332,144.97090877,2024-12-29,2026-12-28,17362,true
-139,COM Pole 1647 - Sandridge Bridge Signal Box,Signal1647_T,Active,Outdoor,2023-11-20,-37.81959923,144.9632832,2024-12-29,2026-12-28,16797,true
-150,narrm ngarrgu Library - Level 1 Main Stairs B,narrLibL1MB_T,Active,Indoor,2023-10-23,-37.80791198,144.95820087,,,0,false
-159,516 Elizabeth Street,Eli516_T,Active,Indoor,2024-01-29,-37.80651646,144.96007934,,,0,false
-181,368 Elizabeth Street,Eli368_T,Active,Outdoor,2025-03-26,-37.81009465,144.96143149,2025-03-26,2026-12-28,15372,true
-10,Victoria Point,BouHbr_T,Active,Outdoor,2009-04-23,-37.81876474,144.94710545,2024-12-29,2026-12-28,16894,true
-39,Alfred Place,AlfPl_T,Active,Outdoor,2019-12-04,-37.81379749,144.96995745,2024-12-29,2026-12-28,15725,true
-103,Kensington Town Hall,KenTown_T,Active,Indoor,2018-02-02,-37.7893527,144.9286055,,,0,false
-107,Royal Mint 280 William St,280Will_T,Active,Outdoor,2022-10-08,-37.81246271,144.95690188,2024-12-29,2026-12-28,17433,true
-124,Birrarung Marr East - Batman Ave Bridge Entry,BirBridge_T,Active,Outdoor,2023-06-02,-37.81757416,144.97329934,2024-12-29,2026-12-28,8122,true
-137,"COM Pole 2353 - Towards the city, NAB Building",BouHbr2353_T,Active,Outdoor,2023-11-03,-37.81894815,144.94612292,2024-12-29,2026-12-28,14631,true
-158,514 Elizabeth Street,Eli514_T,Active,Indoor,2024-01-29,-37.80657467,144.96007044,,,0,false
-2,Bourke Street Mall (South),Bou283_T,Active,Outdoor,2009-03-30,-37.81380668,144.96516718,2024-12-29,2026-12-28,17465,true
-29,St Kilda Rd-Alexandra Gardens,AG_T,Active,Outdoor,2013-10-11,-37.8199817,144.96872865,2024-12-29,2026-12-28,17352,true
-42,Grattan St-Swanston St (West),UM1_T,Active,Outdoor,,-37.80008566,144.96386412,2024-12-29,2026-12-28,16549,true
-49,QVM-Therry St (South),Eli501_T,Active,Outdoor,,-37.80730068,144.95956055,2024-12-29,2026-12-28,17477,true
-63,231 Bourke St,Bou231_T,Active,Outdoor,2020-01-07,-37.81333081,144.96675571,2024-12-29,2026-12-28,17453,true
-70,Errol Street (East),Errol20_T,Active,Outdoor,2020-10-12,-37.80456984,144.94946228,2024-12-29,2026-12-28,16955,true
-71,Westwood Place,WestWP_T,Active,Outdoor,2020-10-16,-37.81235775,144.97136962,2024-12-29,2026-12-28,16898,true
-130,I-Hub 892 Bourke Street,Bou892T,Active,Outdoor,2023-09-25,-37.8204637,144.94126826,2024-12-29,2026-12-28,14819,true
-131,I-Hub Corner of King Street and Flinders Street (2-6 King),King2_T,Active,Outdoor,2023-09-25,-37.82009057,144.95758725,2024-12-29,2026-12-28,16275,true
-145,narrm ngarrgu Library - Level 1 - Lift 2,narrLibL1L2_T,Active,Indoor,2023-10-23,-37.80763871,144.95850722,,,0,false
-167,I-Hub 526 La Trobe Street (Crossing),Lat526_T,Active,Outdoor,2024-08-14,-37.81304149,144.95155955,2024-12-29,2026-12-28,16960,true
-28,Sensor 28,,,,,,,2024-12-29,2025-11-20,7626,false
-19,Chinatown-Swanston St (North),LtB210_T,Active,Outdoor,2013-09-02,-37.81237202,144.96550671,2024-12-29,2026-12-28,17078,true
-27,QV Market-Peel St,Vic_T,Active,Outdoor,2013-08-16,-37.80606888,144.95644692,2024-12-29,2026-12-28,17334,true
-46,Pelham St (South),Pel147_T,Active,Outdoor,2017-07-10,-37.80240719,144.9615673,2024-12-29,2026-12-28,13994,true
-48,QVM-Queen St (East),QVMQ_T,Active,Outdoor,,-37.80631581,144.95866697,2024-12-29,2026-12-28,13355,true
-86,Queensberry St - Errol St (South),574Qub_T,Active,Outdoor,2021-12-21,-37.80309992,144.94908064,2024-12-29,2026-12-28,16050,true
-90,Boyd Community Hub- Library,BoCoL_T,Active,Indoor,2015-08-11,-37.82556207,144.96115421,,,0,false
-123,Birrarung Marr East - Batman Ave Bridge Entry,BirBridge_T,Active,Outdoor,2023-06-02,-37.81753741,144.97329734,2024-12-29,2026-12-28,12194,true
-133,I-Hub Southern Cross Station - Lonsdale Street Entrance - South,Spen229_T,Active,Outdoor,2023-09-25,-37.81531435,144.95227769,2024-12-29,2026-12-28,17100,true
-140,COM Pole 2837 - Boyd Park,Boyd2837_T,Active,Outdoor,2023-11-02,-37.82590962,144.96185972,2024-12-29,2026-12-28,10222,true
-1,Bourke Street Mall (North),Bou292_T,Active,Outdoor,2009-03-24,-37.81349441,144.96515323,2024-12-29,2026-12-28,11922,true
-59,Building 80 RMIT,RMIT_T,Active,Outdoor,2019-02-13,-37.80825648,144.96304859,2024-12-29,2026-12-28,17492,true
-61,RMIT Building 14,RMIT14_T,Active,Outdoor,2019-06-28,-37.80767455,144.96309114,2024-12-29,2026-12-28,17474,true
-66,"QV2 Apartments, 300 Swanston Street",QVN_T,Active,Outdoor,2020-04-06,-37.81057846,144.96444294,2024-12-29,2026-12-28,17440,true
-77,Harbour Esplanade (West) - Pedestrian path,HarEsP_T,Active,Outdoor,2021-03-25,-37.81441438,144.94433026,2024-12-29,2026-12-28,17163,true
-80,Boyd Community - Rear door,BoCoR_T,Active,Indoor,2021-03-30,-37.8254567,144.96131206,,,0,false
-84,Elizabeth St - Flinders St (East) - New footpath,ElFi_T,Active,Outdoor,2021-12-03,-37.81798049,144.96503383,2024-12-29,2026-12-28,17493,true
-87,Errol St (West),Errol23_T,Active,Outdoor,2022-05-20,-37.80454949,144.94921863,2024-12-29,2026-12-28,16972,true
-95,Fitzroy Garden Visitor Centre External,FitGarExtVisExt_T,Active,Indoor,2015-03-02,-37.81488315,144.97926569,,,0,false
-102,North Melbourne Library,NtMelLib_T,Active,Indoor,2018-02-02,-37.80340543,144.94977011,,,0,false
-141,Awning of Nationwide Parking 474 Flinders Street,474Fl_T,Active,Outdoor,2023-11-10,-37.81997273,144.95834911,2024-12-29,2026-12-28,17022,true
-148,narrm ngarrgu Library - Level 1 - Meeting Room Lift 2,narrLibMRL2_T,Active,Indoor,2023-10-23,-37.80772224,144.95823515,,,0,false
-149,narrm ngarrgu Library - Level 1 Main Stairs A,narrLibL1MA_T,Active,Indoor,2023-10-23,-37.80781158,144.9582219,,,0,false
-153,narrm ngarrgu Library - Level 2 - Study Area Lifts 2,narrLibL2S2_T,Active,Indoor,2023-10-23,-37.80780367,144.95829765,,,0,false
-209,Flinders Underpass - Walkway,FliS_T,Active,Outdoor,2009-03-25,-37.81909037,144.96549709,2024-12-29,2026-12-28,17494,true
-8,Webb Bridge,WebBN_T,Active,Outdoor,2009-03-24,-37.82293543,144.9471751,2024-12-29,2026-12-28,15652,true
-21,155-161 Russell Street,Bourke155_T,Active,Outdoor,2013-09-02,-37.81267313,144.96788288,2024-12-29,2026-12-28,17486,true
-25,Melbourne Convention Exhibition Centre,MCEC_T,Active,Outdoor,2013-08-28,-37.82401776,144.95604426,2024-12-29,2026-12-28,17410,true
-99,Town Hall Visitor Centre,TownVis_T,Active,Indoor,2020-02-02,-37.81462143,144.96623279,,,0,false
-106,Kathleen Syme Library Cafe,KatLib3_T,Active,Indoor,2018-02-02,-37.79859459,144.96510921,,,0,false
-144,narrm ngarrgu Library - Level 1 - Lift 1,narrLibL1L1_T,Active,Indoor,2023-10-23,-37.80760657,144.95862847,,,0,false
-187,RMIT Building 22 - 330 Swanston Street,Swa330_T,Active,Outdoor,2025-10-18,-37.80942561,144.96395473,2025-10-18,2026-12-28,10360,true
-78,Sensor 78,,,,,,,2024-12-29,2026-02-13,9513,false
