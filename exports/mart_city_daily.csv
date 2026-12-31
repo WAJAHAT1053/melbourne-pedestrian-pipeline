@@ -729,3 +729,4 @@ sensing_date,day_name,is_weekend,total_footfall,sensors_reporting,avg_footfall_p
 2026-12-26,Saturday,true,869201,94,9247.0,816071.0,1105808,-21.4
 2026-12-27,Sunday,true,872153,94,9278.0,803546.0,959830,-9.1
 2026-12-28,Monday,false,709604,94,7549.0,784802.0,840815,-15.6
+2026-12-29,Tuesday,false,638868,95,6725.0,774244.0,712773,-10.4

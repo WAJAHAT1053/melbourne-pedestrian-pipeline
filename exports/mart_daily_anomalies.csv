@@ -1,4 +1,169 @@
 location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score,pct_vs_baseline,anomaly_type
+44,Tin Alley-Swanston St (West),2026-08-01,1863,1096.0,3.4,69.9,Spike
+49,QVM-Therry St (South),2026-02-11,2777,7495.0,-3.49,-62.9,Drop
+49,QVM-Therry St (South),2026-09-23,3684,10171.0,-3.96,-63.8,Drop
+49,QVM-Therry St (South),2026-12-09,12153,7634.0,3.6,59.2,Spike
+49,QVM-Therry St (South),2026-12-16,14484,8184.0,3.1,77.0,Spike
+51,QVM-Franklin St (North),2026-09-29,2490,1550.0,5.31,60.7,Spike
+54,Lincoln-Swanston (West),2025-08-17,6008,3230.0,3.17,86.0,Spike
+54,Lincoln-Swanston (West),2026-03-08,3724,2149.0,4.82,73.3,Spike
+54,Lincoln-Swanston (West),2026-08-16,4604,2569.0,3.55,79.2,Spike
+54,Lincoln-Swanston (West),2026-10-25,1139,3229.0,-6.96,-64.7,Drop
+58,Bourke St - Spencer St (North),2026-02-27,21077,13800.0,3.51,52.7,Spike
+62,La Trobe St (North),2026-03-06,11816,6748.0,3.85,75.1,Spike
+72,Flinders St- ACMI,2025-09-26,11702,7718.0,3.01,51.6,Spike
+72,Flinders St- ACMI,2025-10-24,13737,8360.0,3.14,64.3,Spike
+72,Flinders St- ACMI,2025-11-14,16184,9314.0,3.0,73.8,Spike
+72,Flinders St- ACMI,2026-09-11,13176,6399.0,6.76,105.9,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-07-04,23210,4009.0,15.19,479.0,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-10-17,9777,3799.0,10.05,157.4,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-02-27,9090,4710.0,5.78,93.0,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-07-03,12934,4391.0,18.67,194.6,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-10-16,10061,4570.0,8.13,120.2,Spike
+79,Flinders St (South),2026-03-07,24184,15569.0,5.6,55.3,Spike
+85,Macaulay Rd (North),2026-12-25,578,2813.0,-7.85,-79.5,Drop
+86,Queensberry St - Errol St (South),2025-12-26,659,1697.0,-7.79,-61.2,Drop
+86,Queensberry St - Errol St (South),2026-12-25,528,1537.0,-3.33,-65.6,Drop
+107,Royal Mint 280 William St,2025-04-25,1827,4635.0,-3.11,-60.6,Drop
+107,Royal Mint 280 William St,2025-12-26,2318,4837.0,-4.26,-52.1,Drop
+118,114 Flinders Street Car Park Crossing,2025-11-25,889,527.0,3.56,68.7,Spike
+118,114 Flinders Street Car Park Crossing,2026-01-20,1186,639.0,3.14,85.6,Spike
+118,114 Flinders Street Car Park Crossing,2026-11-03,200,567.0,-3.15,-64.7,Drop
+181,368 Elizabeth Street,2026-10-25,11235,24897.0,-16.62,-54.9,Drop
+187,RMIT Building 22 - 330 Swanston Street,2026-08-09,14550,3639.0,27.65,299.8,Spike
+187,RMIT Building 22 - 330 Swanston Street,2026-10-25,1072,4491.0,-5.98,-76.1,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-02-05,6563,1223.0,9.69,436.6,Spike
+188,RMIT Building 51 - 80-92 Victoria Street,2026-04-09,1195,4759.0,-4.87,-74.9,Drop
+42,Grattan St-Swanston St (West),2026-10-25,533,1944.0,-5.61,-72.6,Drop
+43,Monash Rd-Swanston St (West),2025-02-25,6892,2626.0,4.48,162.4,Spike
+43,Monash Rd-Swanston St (West),2025-04-22,1946,7660.0,-11.82,-74.6,Drop
+43,Monash Rd-Swanston St (West),2025-07-29,7443,3321.0,13.99,124.1,Spike
+43,Monash Rd-Swanston St (West),2025-09-30,3286,6679.0,-4.99,-50.8,Drop
+43,Monash Rd-Swanston St (West),2026-03-03,9073,2922.0,6.62,210.5,Spike
+43,Monash Rd-Swanston St (West),2026-07-28,6647,3111.0,4.76,113.6,Spike
+46,Pelham St (South),2025-03-04,3687,1611.0,5.47,128.9,Spike
+46,Pelham St (South),2025-04-22,1065,3184.0,-3.84,-66.5,Drop
+46,Pelham St (South),2025-12-30,603,1765.0,-3.08,-65.8,Drop
+46,Pelham St (South),2026-03-03,3382,1456.0,5.97,132.3,Spike
+46,Pelham St (South),2026-07-28,2609,1352.0,4.04,92.9,Spike
+46,Pelham St (South),2026-12-22,805,2325.0,-4.47,-65.4,Drop
+48,QVM-Queen St (East),2025-07-09,13231,6250.0,3.84,111.7,Spike
+48,QVM-Queen St (East),2026-07-08,11477,6244.0,3.52,83.8,Spike
+48,QVM-Queen St (East),2026-11-25,7285,4360.0,9.91,67.1,Spike
+48,QVM-Queen St (East),2026-12-09,10468,5058.0,3.58,106.9,Spike
+48,QVM-Queen St (East),2026-12-26,3704,7411.0,-5.2,-50.0,Drop
+50,Faraday St-Lygon St (West),2025-12-23,8078,4778.0,6.33,69.1,Spike
+69,Flinders Ln -Degraves St (Crossing),2025-11-08,1888,5677.0,-6.88,-66.7,Drop
+78,Sensor 78,2026-01-27,906,2023.0,-3.51,-55.2,Drop
+109,La Trobe St- William St (South),2025-04-25,2121,5483.0,-3.75,-61.3,Drop
+109,La Trobe St- William St (South),2025-12-26,2038,5057.0,-3.71,-59.7,Drop
+109,La Trobe St- William St (South),2026-12-25,1939,4769.0,-4.56,-59.3,Drop
+123,Birrarung Marr East - Batman Ave Bridge Entry,2025-08-22,1174,691.0,3.4,70.0,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2025-09-26,3081,878.0,9.98,251.0,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2025-11-28,3352,995.0,13.42,236.9,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-05-22,2139,674.0,12.03,217.2,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-09-11,1996,579.0,13.43,244.8,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-09-25,4146,802.0,6.71,416.9,Spike
+134,I-Hub Southern Cross Station - Bourke Street Entrance - North,2026-09-24,18961,11295.0,8.98,67.9,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-03-13,10251,3800.0,4.9,169.8,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-07-24,5067,2059.0,6.34,146.1,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-10-23,4895,2269.0,3.65,115.7,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-03-12,11260,3603.0,5.58,212.5,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-07-30,5695,968.0,16.34,488.3,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-28,885,559.0,3.4,58.3,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-03-29,2137,628.0,11.31,240.4,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-07-05,6161,701.0,22.11,779.5,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-10-11,1489,702.0,4.21,112.0,Spike
+140,COM Pole 2837 - Boyd Park,2026-10-25,697,2648.0,-5.82,-73.7,Drop
+143,"Mounted on Toilet - Spencer Street, Batman Park",2025-03-13,9280,5881.0,4.92,57.8,Spike
+162,iHub 489 Elizabeth Street,2026-10-25,5414,16160.0,-20.71,-66.5,Drop
+2,Bourke Street Mall (South),2025-12-23,39824,18135.0,6.51,119.6,Spike
+4,Town Hall (West),2026-10-25,17108,35177.0,-5.81,-51.4,Drop
+5,Princes Bridge,2025-02-11,6120,28427.0,-4.91,-78.5,Drop
+5,Princes Bridge,2025-11-18,8138,23141.0,-4.38,-64.8,Drop
+5,Princes Bridge,2025-12-23,45935,21898.0,3.59,109.8,Spike
+5,Princes Bridge,2026-02-24,5524,23875.0,-3.33,-76.9,Drop
+5,Princes Bridge,2026-04-28,7002,24006.0,-6.39,-70.8,Drop
+9,Southern Cross Station,2025-11-04,8420,19792.0,-8.47,-57.5,Drop
+9,Southern Cross Station,2025-12-23,5688,19044.0,-3.03,-70.1,Drop
+9,Southern Cross Station,2026-11-03,5797,20203.0,-11.36,-71.3,Drop
+12,New Quay,2025-05-28,1837,5466.0,-4.4,-66.4,Drop
+12,New Quay,2025-12-17,8439,4868.0,3.12,73.4,Spike
+12,New Quay,2025-12-31,17046,5576.0,9.62,205.7,Spike
+12,New Quay,2026-05-27,1838,3752.0,-3.13,-51.0,Drop
+12,New Quay,2026-11-11,7713,3858.0,8.46,99.9,Spike
+12,New Quay,2025-10-18,19609,5013.0,10.81,291.2,Spike
+12,New Quay,2026-02-28,11068,5689.0,4.12,94.6,Spike
+12,New Quay,2026-09-26,1642,5284.0,-3.86,-68.9,Drop
+12,New Quay,2026-10-17,15565,4524.0,5.97,244.1,Spike
+18,Collins Place (North),2025-08-10,2034,1292.0,3.15,57.4,Spike
+18,Collins Place (North),2025-08-31,3152,1521.0,4.85,107.3,Spike
+18,Collins Place (North),2026-07-05,1982,1201.0,3.22,65.0,Spike
+18,Collins Place (North),2026-10-11,2551,1402.0,11.71,81.9,Spike
+18,Collins Place (North),2026-10-25,364,1592.0,-3.02,-77.1,Drop
+29,St Kilda Rd-Alexandra Gardens,2025-03-07,25951,11832.0,3.65,119.3,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-07-04,15719,6897.0,4.04,127.9,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-11-14,16461,7062.0,3.51,133.1,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-03-06,27422,10479.0,5.54,161.7,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-09-25,10519,6320.0,3.69,66.4,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-12-04,12062,6866.0,3.55,75.7,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-12-25,16836,8454.0,3.43,99.1,Spike
+44,Tin Alley-Swanston St (West),2025-02-25,3674,1325.0,4.53,177.3,Spike
+44,Tin Alley-Swanston St (West),2025-04-22,1066,3209.0,-8.27,-66.8,Drop
+44,Tin Alley-Swanston St (West),2025-07-29,3274,1575.0,8.3,107.9,Spike
+44,Tin Alley-Swanston St (West),2026-03-03,4127,1429.0,4.96,188.7,Spike
+44,Tin Alley-Swanston St (West),2026-07-28,2952,1680.0,3.65,75.7,Spike
+44,Tin Alley-Swanston St (West),2026-11-03,1229,2606.0,-3.81,-52.8,Drop
+44,Tin Alley-Swanston St (West),2026-12-22,498,1740.0,-3.17,-71.4,Drop
+47,Melbourne Central-Elizabeth St (East),2026-01-14,4819,22945.0,-3.69,-79.0,Drop
+47,Melbourne Central-Elizabeth St (East),2025-11-08,12262,25881.0,-5.06,-52.6,Drop
+51,QVM-Franklin St (North),2026-09-23,2857,1901.0,7.44,50.3,Spike
+51,QVM-Franklin St (North),2026-12-16,3527,2227.0,3.67,58.4,Spike
+59,Building 80 RMIT,2025-03-03,32013,8429.0,11.55,279.8,Spike
+59,Building 80 RMIT,2025-07-21,33829,14290.0,5.09,136.7,Spike
+59,Building 80 RMIT,2025-11-03,10464,25064.0,-3.95,-58.3,Drop
+59,Building 80 RMIT,2026-02-09,18990,12182.0,4.85,55.9,Spike
+59,Building 80 RMIT,2026-02-23,25140,13464.0,3.71,86.7,Spike
+59,Building 80 RMIT,2026-03-02,37768,15426.0,4.69,144.8,Spike
+59,Building 80 RMIT,2026-07-20,34609,17045.0,3.34,103.0,Spike
+59,Building 80 RMIT,2026-11-02,12309,26366.0,-4.49,-53.3,Drop
+61,RMIT Building 14,2025-02-10,17962,8179.0,4.57,119.6,Spike
+61,RMIT Building 14,2025-06-09,5229,14769.0,-3.53,-64.6,Drop
+61,RMIT Building 14,2025-11-03,6604,13554.0,-6.32,-51.3,Drop
+61,RMIT Building 14,2026-02-09,12751,7632.0,5.42,67.1,Spike
+61,RMIT Building 14,2026-02-23,17544,8534.0,3.85,105.6,Spike
+165,475 Spencer Street,2026-12-02,1581,1051.0,4.14,50.4,Spike
+165,475 Spencer Street,2025-09-06,1755,982.0,5.18,78.6,Spike
+165,475 Spencer Street,2026-05-16,1818,1064.0,3.72,70.9,Spike
+165,475 Spencer Street,2026-09-12,1483,954.0,4.17,55.4,Spike
+54,Lincoln-Swanston (West),2026-03-06,7502,3307.0,5.5,126.9,Spike
+54,Lincoln-Swanston (West),2026-08-07,6023,3641.0,5.03,65.4,Spike
+58,Bourke St - Spencer St (North),2026-10-25,5519,11320.0,-6.06,-51.2,Drop
+62,La Trobe St (North),2025-08-10,10559,6177.0,6.26,71.0,Spike
+62,La Trobe St (North),2026-03-08,10170,6576.0,4.52,54.7,Spike
+68,Flinders Ln -Degraves St (North),2026-01-07,4066,8553.0,-5.42,-52.5,Drop
+68,Flinders Ln -Degraves St (North),2025-11-08,3561,7820.0,-4.66,-54.5,Drop
+68,Flinders Ln -Degraves St (North),2026-12-05,13219,8414.0,4.4,57.1,Spike
+70,Errol Street (East),2025-12-25,781,4144.0,-14.26,-81.2,Drop
+71,Westwood Place,2025-07-23,1039,577.0,5.35,80.0,Spike
+71,Westwood Place,2025-12-31,269,748.0,-4.7,-64.0,Drop
+72,Flinders St- ACMI,2025-03-09,12251,6382.0,3.38,92.0,Spike
+72,Flinders St- ACMI,2025-11-16,9009,5387.0,3.4,67.2,Spike
+72,Flinders St- ACMI,2026-03-08,15220,5689.0,5.34,167.5,Spike
+72,Flinders St- ACMI,2026-10-25,1218,5167.0,-3.29,-76.4,Drop
+77,Harbour Esplanade (West) - Pedestrian path,2025-04-06,10822,4035.0,5.73,168.2,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-07-06,27578,3893.0,22.02,608.4,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-10-19,14192,4096.0,6.64,246.5,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-02-22,2128,4568.0,-3.8,-53.4,Drop
+77,Harbour Esplanade (West) - Pedestrian path,2026-03-29,12297,4265.0,6.27,188.3,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-06-21,10117,5032.0,4.98,101.1,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-07-05,19560,5954.0,6.96,228.5,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-10-18,12733,5834.0,4.03,118.3,Spike
+78,Sensor 78,2025-07-07,1900,988.0,4.17,92.3,Spike
+78,Sensor 78,2025-11-03,619,1392.0,-4.11,-55.5,Drop
+86,Queensberry St - Errol St (South),2026-10-25,384,1180.0,-19.32,-67.5,Drop
+107,Royal Mint 280 William St,2025-03-23,5324,2553.0,6.23,108.5,Spike
+107,Royal Mint 280 William St,2026-10-25,818,2953.0,-9.59,-72.3,Drop
 72,Flinders St- ACMI,2025-03-10,12828,6849.0,3.69,87.3,Spike
 75,Spring St- Flinders st (West),2025-11-12,2995,1617.0,6.34,85.3,Spike
 75,Spring St- Flinders st (West),2026-06-17,3031,1438.0,8.24,110.7,Spike
@@ -40,190 +205,56 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 143,"Mounted on Toilet - Spencer Street, Batman Park",2025-10-10,12920,6475.0,7.6,99.5,Spike
 143,"Mounted on Toilet - Spencer Street, Batman Park",2026-02-27,13855,8324.0,3.31,66.4,Spike
 143,"Mounted on Toilet - Spencer Street, Batman Park",2026-03-06,23485,8895.0,5.65,164.0,Spike
-143,"Mounted on Toilet - Spencer Street, Batman Park",2026-10-09,16445,7842.0,5.97,109.7,Spike
-167,I-Hub 526 La Trobe Street (Crossing),2026-03-26,535,1092.0,-3.02,-51.0,Drop
-167,I-Hub 526 La Trobe Street (Crossing),2026-09-24,2123,1175.0,4.64,80.6,Spike
-184,124 Elizabeth Street,2025-12-23,36750,23512.0,3.87,56.3,Spike
-188,RMIT Building 51 - 80-92 Victoria Street,2026-02-11,4015,1311.0,5.82,206.3,Spike
-188,RMIT Building 51 - 80-92 Victoria Street,2026-04-08,1262,4889.0,-3.94,-74.2,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-09-02,1764,4269.0,-4.12,-58.7,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-12-23,711,2066.0,-3.38,-65.6,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-09-26,375,789.0,-7.02,-52.5,Drop
-143,"Mounted on Toilet - Spencer Street, Batman Park",2026-12-11,13710,7380.0,3.62,85.8,Spike
-161,Birrarung Marr - COM - Pole 1109,2025-08-20,4625,2752.0,5.27,68.1,Spike
-161,Birrarung Marr - COM - Pole 1109,2025-10-15,7184,3643.0,6.13,97.2,Spike
-161,Birrarung Marr - COM - Pole 1109,2025-11-12,19399,4427.0,10.19,338.2,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-01-21,29630,6176.0,5.62,379.7,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-05-13,6006,3225.0,3.61,86.2,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-06-17,22924,3381.0,17.58,578.0,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-09-23,4868,2601.0,4.69,87.2,Spike
-161,Birrarung Marr - COM - Pole 1109,2025-09-27,36982,7416.0,8.49,398.7,Spike
-161,Birrarung Marr - COM - Pole 1109,2025-12-27,20454,4996.0,9.59,309.4,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-03-07,42775,8140.0,5.82,425.5,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-09-26,33262,9949.0,4.22,234.3,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-12-19,14025,5094.0,3.52,175.3,Spike
-162,iHub 489 Elizabeth Street,2025-10-07,18279,10650.0,6.39,71.6,Spike
-164,I-Hub 526 La Trobe Street (Footpath),2025-12-31,6192,3140.0,6.12,97.2,Spike
-164,I-Hub 526 La Trobe Street (Footpath),2025-03-01,4476,2516.0,4.24,77.9,Spike
-164,I-Hub 526 La Trobe Street (Footpath),2025-07-05,4260,2600.0,3.22,63.8,Spike
-164,I-Hub 526 La Trobe Street (Footpath),2025-11-01,4224,2761.0,3.81,53.0,Spike
-164,I-Hub 526 La Trobe Street (Footpath),2026-10-17,5159,2931.0,4.86,76.0,Spike
-166,484 Spencer Street,2025-12-25,527,1398.0,-8.05,-62.3,Drop
-167,I-Hub 526 La Trobe Street (Crossing),2025-10-17,2837,1806.0,3.75,57.1,Spike
-167,I-Hub 526 La Trobe Street (Crossing),2026-07-17,1061,552.0,3.82,92.3,Spike
-180,"Pumping Station No.2, 330 Macaulay Road",2026-08-30,1871,1135.0,3.33,64.8,Spike
-180,"Pumping Station No.2, 330 Macaulay Road",2026-10-25,464,1594.0,-4.39,-70.9,Drop
-182,163 King Street,2026-01-01,12069,8040.0,6.48,50.1,Spike
-184,124 Elizabeth Street,2026-10-25,9857,20036.0,-6.7,-50.8,Drop
-209,Flinders Underpass - Walkway,2026-12-05,28295,17892.0,3.91,58.1,Spike
-2,Bourke Street Mall (South),2025-08-08,20541,13519.0,5.68,51.9,Spike
-2,Bourke Street Mall (South),2026-01-09,11181,26118.0,-4.04,-57.2,Drop
-5,Princes Bridge,2026-12-11,40473,25240.0,3.06,60.4,Spike
-9,Southern Cross Station,2025-04-18,2490,13968.0,-11.88,-82.2,Drop
-9,Southern Cross Station,2025-09-26,2230,12430.0,-19.13,-82.1,Drop
-9,Southern Cross Station,2025-12-26,2442,13318.0,-5.22,-81.7,Drop
-9,Southern Cross Station,2026-04-03,3272,13237.0,-5.74,-75.3,Drop
-9,Southern Cross Station,2026-09-25,2393,11919.0,-14.44,-79.9,Drop
-9,Southern Cross Station,2026-12-25,1197,12168.0,-8.88,-90.2,Drop
-11,Docklands Waterfront City Building Side,2026-03-02,1073,2924.0,-3.06,-63.3,Drop
-11,Docklands Waterfront City Building Side,2026-06-01,944,2658.0,-3.35,-64.5,Drop
-11,Docklands Waterfront City Building Side,2026-08-10,902,2168.0,-4.26,-58.4,Drop
-18,Collins Place (North),2025-12-25,1005,8650.0,-21.37,-88.4,Drop
-18,Collins Place (North),2026-12-24,2125,8034.0,-25.28,-73.5,Drop
-29,St Kilda Rd-Alexandra Gardens,2025-02-11,18116,9505.0,3.74,90.6,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-04-08,24278,8613.0,4.04,181.9,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-07-01,15513,6036.0,3.05,157.0,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-09-16,200,4402.0,-3.84,-95.5,Drop
-29,St Kilda Rd-Alexandra Gardens,2025-11-18,18978,5262.0,5.9,260.7,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-04-28,16537,6741.0,3.41,145.3,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-06-30,2241,4495.0,-3.18,-50.1,Drop
-29,St Kilda Rd-Alexandra Gardens,2026-11-17,11641,6105.0,5.9,90.7,Spike
-35,Southbank Promenade,2025-07-02,10343,23337.0,-3.07,-55.7,Drop
-35,Southbank Promenade,2025-12-31,57585,37070.0,3.99,55.3,Spike
-35,Southbank Promenade,2025-05-17,18594,42435.0,-3.99,-56.2,Drop
-35,Southbank Promenade,2025-11-08,10573,36745.0,-4.32,-71.2,Drop
-39,Alfred Place,2025-11-03,1128,2325.0,-5.68,-51.5,Drop
-39,Alfred Place,2026-06-08,577,2288.0,-5.08,-74.8,Drop
-44,Tin Alley-Swanston St (West),2025-02-28,2577,1223.0,3.55,110.8,Spike
-44,Tin Alley-Swanston St (West),2025-04-18,905,2701.0,-3.23,-66.5,Drop
-44,Tin Alley-Swanston St (West),2025-08-01,2862,1683.0,7.61,70.1,Spike
-44,Tin Alley-Swanston St (West),2025-09-26,1047,2592.0,-5.92,-59.6,Drop
-44,Tin Alley-Swanston St (West),2026-07-31,3076,1688.0,4.97,82.2,Spike
-44,Tin Alley-Swanston St (West),2026-09-25,1348,2932.0,-8.21,-54.0,Drop
-45,Little Collins St-Swanston St (East),2025-12-22,28470,15537.0,7.44,83.2,Spike
-53,Collins Street (North),2026-12-25,6762,16979.0,-3.84,-60.2,Drop
-58,Bourke St - Spencer St (North),2025-11-01,22616,13987.0,5.05,61.7,Spike
-58,Bourke St - Spencer St (North),2026-02-28,18444,11625.0,3.87,58.7,Spike
-62,La Trobe St (North),2026-02-25,9387,6131.0,3.33,53.1,Spike
-165,475 Spencer Street,2026-12-02,1581,1051.0,4.14,50.4,Spike
-165,475 Spencer Street,2025-09-06,1755,982.0,5.18,78.6,Spike
-165,475 Spencer Street,2026-05-16,1818,1064.0,3.72,70.9,Spike
-165,475 Spencer Street,2026-09-12,1483,954.0,4.17,55.4,Spike
-67,Flinders Ln -Degraves St (South),2025-10-26,1703,8773.0,-5.45,-80.6,Drop
-67,Flinders Ln -Degraves St (South),2026-10-25,3360,9698.0,-6.25,-65.4,Drop
-68,Flinders Ln -Degraves St (North),2025-10-26,1105,5797.0,-7.42,-80.9,Drop
-68,Flinders Ln -Degraves St (North),2026-10-25,2023,6829.0,-6.66,-70.4,Drop
-72,Flinders St- ACMI,2025-11-12,14445,7452.0,6.79,93.8,Spike
-72,Flinders St- ACMI,2026-10-28,9990,6321.0,3.09,58.1,Spike
-72,Flinders St- ACMI,2026-03-07,13292,7906.0,3.13,68.1,Spike
-72,Flinders St- ACMI,2026-04-25,15764,8736.0,3.68,80.4,Spike
-72,Flinders St- ACMI,2026-11-21,12544,8057.0,4.45,55.7,Spike
-75,Spring St- Flinders st (West),2025-07-07,1803,1151.0,4.48,56.7,Spike
-75,Spring St- Flinders st (West),2025-11-03,603,1361.0,-6.23,-55.7,Drop
-75,Spring St- Flinders st (West),2026-01-26,2418,1352.0,4.18,78.9,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-06-25,1715,3917.0,-3.14,-56.2,Drop
-77,Harbour Esplanade (West) - Pedestrian path,2025-12-17,8763,4894.0,3.32,79.1,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-12-31,21379,5530.0,10.76,286.6,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-11-11,9464,4582.0,6.47,106.6,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-05-24,9151,5598.0,3.16,63.5,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-07-05,33609,5414.0,10.92,520.7,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-10-18,19325,4483.0,12.44,331.0,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-02-28,11496,5076.0,4.76,126.5,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-07-04,19604,5090.0,7.12,285.2,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-10-17,14632,4851.0,6.46,201.6,Spike
-86,Queensberry St - Errol St (South),2025-10-18,3512,1624.0,7.55,116.2,Spike
-86,Queensberry St - Errol St (South),2026-09-26,785,1604.0,-6.78,-51.1,Drop
-86,Queensberry St - Errol St (South),2026-10-17,3379,1439.0,5.83,134.9,Spike
-86,Queensberry St - Errol St (South),2026-12-26,618,1474.0,-5.95,-58.1,Drop
-107,Royal Mint 280 William St,2026-02-18,6326,3768.0,3.16,67.9,Spike
-107,Royal Mint 280 William St,2026-12-23,2294,4599.0,-4.31,-50.1,Drop
-107,Royal Mint 280 William St,2025-11-08,1468,3898.0,-4.41,-62.3,Drop
-130,I-Hub 892 Bourke Street,2025-11-03,662,1345.0,-6.51,-50.8,Drop
-131,I-Hub Corner of King Street and Flinders Street (2-6 King),2025-12-28,5526,3678.0,3.53,50.2,Spike
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-11-05,4010,2455.0,3.39,63.4,Spike
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-12-23,1108,2442.0,-4.66,-54.6,Drop
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-11-08,424,1559.0,-3.33,-72.8,Drop
-6,Flinders Underpass - Myki Barriers,2025-11-04,5683,12070.0,-10.1,-52.9,Drop
-6,Flinders Underpass - Myki Barriers,2026-11-03,5682,11651.0,-15.01,-51.2,Drop
-8,Webb Bridge,2025-12-25,2517,6654.0,-6.91,-62.2,Drop
-10,Victoria Point,2025-04-25,908,2562.0,-3.48,-64.6,Drop
-10,Victoria Point,2025-07-04,5140,2304.0,7.35,123.1,Spike
-10,Victoria Point,2025-10-31,4730,2269.0,5.73,108.5,Spike
-10,Victoria Point,2026-02-27,4118,2024.0,4.73,103.5,Spike
-10,Victoria Point,2026-07-03,4523,2238.0,13.3,102.1,Spike
-10,Victoria Point,2026-11-27,3760,2213.0,4.99,69.9,Spike
-10,Victoria Point,2026-12-04,5001,2460.0,4.34,103.3,Spike
-12,New Quay,2026-03-02,1667,4826.0,-4.92,-65.5,Drop
-12,New Quay,2026-06-01,1188,2961.0,-3.21,-59.9,Drop
-12,New Quay,2026-08-10,1027,2659.0,-5.35,-61.4,Drop
-17,Collins Place (South),2025-12-25,2516,13594.0,-15.49,-81.5,Drop
-17,Collins Place (South),2026-12-24,4387,14812.0,-15.76,-70.4,Drop
-28,Sensor 28,2025-04-17,31494,19977.0,6.49,57.7,Spike
-36,Queen St (West),2025-12-25,2954,6983.0,-8.56,-57.7,Drop
-36,Queen St (West),2026-12-24,3213,7602.0,-7.21,-57.7,Drop
-42,Grattan St-Swanston St (West),2025-02-28,7492,2989.0,5.16,150.7,Spike
-42,Grattan St-Swanston St (West),2025-03-07,9590,3728.0,3.53,157.3,Spike
-42,Grattan St-Swanston St (West),2025-04-18,1784,8974.0,-3.32,-80.1,Drop
-42,Grattan St-Swanston St (West),2025-09-26,1750,6965.0,-6.13,-74.9,Drop
-42,Grattan St-Swanston St (West),2026-03-06,8840,3061.0,5.11,188.8,Spike
-42,Grattan St-Swanston St (West),2026-07-31,7281,3623.0,4.66,101.0,Spike
-42,Grattan St-Swanston St (West),2026-09-25,1987,6483.0,-6.22,-69.3,Drop
-43,Monash Rd-Swanston St (West),2025-02-27,6272,2511.0,5.36,149.8,Spike
-43,Monash Rd-Swanston St (West),2025-03-06,8107,3161.0,3.76,156.4,Spike
-43,Monash Rd-Swanston St (West),2025-04-24,2772,7258.0,-5.72,-61.8,Drop
-43,Monash Rd-Swanston St (West),2025-07-31,6987,3628.0,5.46,92.6,Spike
-43,Monash Rd-Swanston St (West),2025-08-07,8257,4029.0,3.15,105.0,Spike
-43,Monash Rd-Swanston St (West),2025-10-02,2596,7210.0,-6.86,-64.0,Drop
-43,Monash Rd-Swanston St (West),2026-02-26,5790,2600.0,3.21,122.7,Spike
-43,Monash Rd-Swanston St (West),2026-03-05,8442,2970.0,3.63,184.2,Spike
-43,Monash Rd-Swanston St (West),2026-07-30,6983,3150.0,4.87,121.7,Spike
-43,Monash Rd-Swanston St (West),2026-10-01,1822,6974.0,-11.27,-73.9,Drop
-46,Pelham St (South),2025-03-06,3297,1615.0,5.54,104.2,Spike
-46,Pelham St (South),2025-04-17,813,2977.0,-3.14,-72.7,Drop
-46,Pelham St (South),2025-12-25,480,2156.0,-3.34,-77.7,Drop
-46,Pelham St (South),2026-03-05,3676,1647.0,6.69,123.2,Spike
-46,Pelham St (South),2026-10-01,1140,3182.0,-14.32,-64.2,Drop
-46,Pelham St (South),2026-12-24,700,2341.0,-3.53,-70.1,Drop
-50,Faraday St-Lygon St (West),2025-12-25,838,5289.0,-6.94,-84.2,Drop
-59,Building 80 RMIT,2025-02-26,12962,8385.0,7.33,54.6,Spike
-59,Building 80 RMIT,2025-03-05,30082,9013.0,12.36,233.8,Spike
-59,Building 80 RMIT,2025-04-23,7212,25035.0,-3.35,-71.2,Drop
-59,Building 80 RMIT,2025-06-25,9990,20875.0,-3.4,-52.1,Drop
-59,Building 80 RMIT,2025-07-23,33969,15477.0,3.96,119.5,Spike
-59,Building 80 RMIT,2026-02-25,28712,13677.0,4.27,109.9,Spike
-59,Building 80 RMIT,2026-03-04,44321,15914.0,4.62,178.5,Spike
-59,Building 80 RMIT,2026-07-22,34048,19824.0,3.66,71.7,Spike
-59,Building 80 RMIT,2026-12-23,9025,18449.0,-3.51,-51.1,Drop
-59,Building 80 RMIT,2025-11-08,5689,14883.0,-5.86,-61.8,Drop
-61,RMIT Building 14,2025-04-23,11631,23931.0,-3.46,-51.4,Drop
-61,RMIT Building 14,2026-02-18,13213,8369.0,3.1,57.9,Spike
-61,RMIT Building 14,2026-02-25,16545,9093.0,3.31,82.0,Spike
-61,RMIT Building 14,2026-03-04,20372,10248.0,3.05,98.8,Spike
-61,RMIT Building 14,2025-06-07,5029,10892.0,-4.1,-53.8,Drop
-131,I-Hub Corner of King Street and Flinders Street (2-6 King),2025-12-31,6277,3910.0,3.59,60.5,Spike
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-19,20122,11066.0,4.67,81.8,Spike
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-09-24,21169,11016.0,10.96,92.2,Spike
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-10-12,1529,1011.0,3.5,51.2,Spike
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-12-28,2831,1259.0,4.6,124.8,Spike
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-10-25,301,1486.0,-5.67,-79.7,Drop
-142,Hamer Hall Entrance (COM Pole 1584),2025-07-18,8925,5592.0,3.75,59.6,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2025-07-25,10417,6176.0,3.22,68.7,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-01-02,22072,11877.0,4.15,85.8,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-09-11,16834,11104.0,7.23,51.6,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-09-25,20130,11978.0,3.9,68.1,Spike
-165,475 Spencer Street,2025-05-22,1997,1279.0,5.77,56.2,Spike
-165,475 Spencer Street,2025-11-20,2033,1190.0,7.5,70.8,Spike
-184,124 Elizabeth Street,2025-12-22,36329,21367.0,5.84,70.0,Spike
+61,RMIT Building 14,2025-11-08,3346,9903.0,-5.42,-66.2,Drop
+61,RMIT Building 14,2026-02-28,11703,7719.0,3.3,51.6,Spike
+63,231 Bourke St,2026-10-17,6069,14401.0,-4.14,-57.9,Drop
+76,Macaulay Rd- Bellair St,2025-11-08,723,1570.0,-7.21,-53.9,Drop
+76,Macaulay Rd- Bellair St,2026-12-26,660,1581.0,-3.14,-58.2,Drop
+78,Sensor 78,2025-07-03,1790,1138.0,4.29,57.3,Spike
+78,Sensor 78,2025-10-16,2277,1456.0,3.94,56.3,Spike
+78,Sensor 78,2026-01-01,4000,1786.0,6.27,124.0,Spike
+87,Errol St (West),2025-12-25,698,3121.0,-11.15,-77.6,Drop
+108,William St - Little Lonsdale St (West),2025-12-24,5536,16267.0,-15.94,-66.0,Drop
+109,La Trobe St- William St (South),2026-03-08,3540,2019.0,5.78,75.4,Spike
+109,La Trobe St- William St (South),2026-10-25,897,2507.0,-9.52,-64.2,Drop
+123,Birrarung Marr East - Batman Ave Bridge Entry,2025-03-09,3510,1103.0,3.88,218.2,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-01-18,2193,623.0,6.58,252.2,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-03-08,6399,963.0,6.56,564.7,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-09-20,1001,630.0,3.2,58.9,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-10-11,6343,713.0,36.28,790.1,Spike
+134,I-Hub Southern Cross Station - Bourke Street Entrance - North,2026-12-29,1453,12219.0,-10.46,-88.1,Drop
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-16,15430,10231.0,6.69,50.8,Spike
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-23,17964,10842.0,3.55,65.7,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-06-03,960,2375.0,-4.31,-59.6,Drop
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-10-28,4532,2304.0,4.71,96.7,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-01-13,7678,3235.0,3.66,137.3,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-06-16,1747,1151.0,4.38,51.8,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-06-30,371,1204.0,-3.3,-69.2,Drop
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-12-29,3862,1869.0,3.66,106.6,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-07-04,2146,985.0,6.33,117.8,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-09-26,327,981.0,-9.36,-66.7,Drop
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-10-10,1661,893.0,3.23,86.0,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-10-17,2172,994.0,3.28,118.4,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-26,530,2161.0,-5.67,-75.5,Drop
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-07-03,6082,1831.0,24.88,232.2,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-09-25,622,1798.0,-12.32,-65.4,Drop
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-12-25,395,2031.0,-3.79,-80.5,Drop
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-04-25,2561,1642.0,3.19,56.0,Spike
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-12-05,2962,1554.0,3.25,90.7,Spike
+141,Awning of Nationwide Parking 474 Flinders Street,2026-12-04,7392,4800.0,4.83,54.0,Spike
+161,Birrarung Marr - COM - Pole 1109,2025-08-25,5257,2749.0,6.56,91.3,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-01-12,10960,3118.0,11.07,251.5,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-01-19,27714,4053.0,8.23,583.8,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-03-09,40542,8584.0,3.28,372.3,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-06-08,17482,2502.0,24.98,598.7,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-09-21,4107,2349.0,3.8,74.8,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-09-28,6312,2546.0,4.84,147.9,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-12-14,5386,3110.0,3.54,73.2,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-12-28,8856,3596.0,4.15,146.3,Spike
+209,Flinders Underpass - Walkway,2025-12-22,27051,15545.0,4.92,74.0,Spike
+166,484 Spencer Street,2026-10-25,430,1342.0,-10.89,-68.0,Drop
+180,"Pumping Station No.2, 330 Macaulay Road",2025-12-25,471,1275.0,-9.1,-63.1,Drop
+182,163 King Street,2026-10-25,3372,6990.0,-6.77,-51.8,Drop
 8,Webb Bridge,2025-05-17,2104,4985.0,-3.83,-57.8,Drop
 8,Webb Bridge,2025-11-08,1746,5106.0,-4.33,-65.8,Drop
 8,Webb Bridge,2026-12-26,10037,5165.0,4.61,94.3,Spike
@@ -270,367 +301,79 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 46,Pelham St (South),2026-09-26,593,1247.0,-5.11,-52.4,Drop
 48,QVM-Queen St (East),2025-10-07,12593,5481.0,14.71,129.8,Spike
 48,QVM-Queen St (East),2025-12-23,9642,5494.0,6.75,75.5,Spike
-10,Victoria Point,2026-06-08,847,2230.0,-10.42,-62.0,Drop
-10,Victoria Point,2026-12-28,952,2082.0,-3.45,-54.3,Drop
-12,New Quay,2025-07-04,7492,3845.0,3.32,94.9,Spike
-12,New Quay,2025-10-17,9942,3620.0,9.53,174.6,Spike
-12,New Quay,2026-07-03,4650,2987.0,3.35,55.7,Spike
-12,New Quay,2026-10-16,9454,3436.0,5.62,175.1,Spike
-19,Chinatown-Swanston St (North),2026-10-25,5054,12939.0,-7.42,-60.9,Drop
-20,Chinatown-Lt Bourke St (South),2026-02-22,15114,9550.0,5.17,58.3,Spike
-24,Spencer St-Collins St (North),2026-03-08,21742,13788.0,3.21,57.7,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-04-09,26781,8673.0,4.71,208.8,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-09-17,212,4977.0,-3.67,-95.7,Drop
-29,St Kilda Rd-Alexandra Gardens,2025-11-19,21931,6090.0,5.89,260.1,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-02-25,20527,9006.0,3.66,127.9,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-04-29,15917,6860.0,6.15,132.0,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-11-18,11415,6112.0,4.69,86.8,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-03-08,54350,12096.0,20.41,349.3,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-05-17,4480,11499.0,-3.57,-61.0,Drop
-29,St Kilda Rd-Alexandra Gardens,2025-08-30,4690,9999.0,-4.29,-53.1,Drop
-29,St Kilda Rd-Alexandra Gardens,2025-11-08,2365,9897.0,-6.47,-76.1,Drop
-29,St Kilda Rd-Alexandra Gardens,2026-03-07,58664,13527.0,11.1,333.7,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-11-14,19289,8868.0,3.74,117.5,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-11-21,27889,9864.0,3.91,182.7,Spike
-31,Lygon St (West),2026-09-24,6599,4164.0,10.15,58.5,Spike
-35,Southbank Promenade,2025-12-23,52194,31912.0,3.56,63.6,Spike
-40,Lonsdale St-Spring St (West),2025-12-25,1531,6577.0,-8.74,-76.7,Drop
-40,Lonsdale St-Spring St (West),2026-12-24,2733,6842.0,-8.25,-60.1,Drop
-41,Flinders La-Swanston St (West),2025-05-15,8756,45677.0,-6.03,-80.8,Drop
-41,Flinders La-Swanston St (West),2025-10-23,11715,45403.0,-7.27,-74.2,Drop
-42,Grattan St-Swanston St (West),2025-02-24,9761,2447.0,6.67,298.9,Spike
-42,Grattan St-Swanston St (West),2025-03-03,13805,3547.0,3.84,289.2,Spike
-42,Grattan St-Swanston St (West),2025-09-29,3323,7241.0,-3.89,-54.1,Drop
-42,Grattan St-Swanston St (West),2026-01-26,920,2487.0,-5.19,-63.0,Drop
-42,Grattan St-Swanston St (West),2026-02-23,8155,2452.0,7.21,232.6,Spike
-42,Grattan St-Swanston St (West),2026-07-20,5608,3181.0,3.7,76.3,Spike
-42,Grattan St-Swanston St (West),2026-07-27,8693,3346.0,5.18,159.8,Spike
-54,Lincoln-Swanston (West),2025-02-20,4076,2649.0,5.43,53.9,Spike
-54,Lincoln-Swanston (West),2025-02-27,5662,2852.0,4.76,98.5,Spike
-54,Lincoln-Swanston (West),2025-03-06,7196,3204.0,3.52,124.6,Spike
-54,Lincoln-Swanston (West),2025-07-31,6696,4144.0,3.81,61.6,Spike
-54,Lincoln-Swanston (West),2026-03-05,7180,3559.0,3.55,101.7,Spike
-54,Lincoln-Swanston (West),2026-07-30,5838,3236.0,3.87,80.4,Spike
-54,Lincoln-Swanston (West),2026-10-01,1636,5459.0,-15.0,-70.0,Drop
-62,La Trobe St (North),2026-03-03,10730,6083.0,4.93,76.4,Spike
-44,Tin Alley-Swanston St (West),2026-08-01,1863,1096.0,3.4,69.9,Spike
-49,QVM-Therry St (South),2026-02-11,2777,7495.0,-3.49,-62.9,Drop
-49,QVM-Therry St (South),2026-09-23,3684,10171.0,-3.96,-63.8,Drop
-49,QVM-Therry St (South),2026-12-09,12153,7634.0,3.6,59.2,Spike
-49,QVM-Therry St (South),2026-12-16,14484,8184.0,3.1,77.0,Spike
-51,QVM-Franklin St (North),2026-09-29,2490,1550.0,5.31,60.7,Spike
-54,Lincoln-Swanston (West),2025-08-17,6008,3230.0,3.17,86.0,Spike
-54,Lincoln-Swanston (West),2026-03-08,3724,2149.0,4.82,73.3,Spike
-54,Lincoln-Swanston (West),2026-08-16,4604,2569.0,3.55,79.2,Spike
-54,Lincoln-Swanston (West),2026-10-25,1139,3229.0,-6.96,-64.7,Drop
-58,Bourke St - Spencer St (North),2026-02-27,21077,13800.0,3.51,52.7,Spike
-62,La Trobe St (North),2026-03-06,11816,6748.0,3.85,75.1,Spike
-72,Flinders St- ACMI,2025-09-26,11702,7718.0,3.01,51.6,Spike
-72,Flinders St- ACMI,2025-10-24,13737,8360.0,3.14,64.3,Spike
-72,Flinders St- ACMI,2025-11-14,16184,9314.0,3.0,73.8,Spike
-72,Flinders St- ACMI,2026-09-11,13176,6399.0,6.76,105.9,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-07-04,23210,4009.0,15.19,479.0,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-10-17,9777,3799.0,10.05,157.4,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-02-27,9090,4710.0,5.78,93.0,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-07-03,12934,4391.0,18.67,194.6,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-10-16,10061,4570.0,8.13,120.2,Spike
-79,Flinders St (South),2026-03-07,24184,15569.0,5.6,55.3,Spike
-85,Macaulay Rd (North),2026-12-25,578,2813.0,-7.85,-79.5,Drop
-86,Queensberry St - Errol St (South),2025-12-26,659,1697.0,-7.79,-61.2,Drop
-86,Queensberry St - Errol St (South),2026-12-25,528,1537.0,-3.33,-65.6,Drop
-107,Royal Mint 280 William St,2025-04-25,1827,4635.0,-3.11,-60.6,Drop
-107,Royal Mint 280 William St,2025-12-26,2318,4837.0,-4.26,-52.1,Drop
-118,114 Flinders Street Car Park Crossing,2025-11-25,889,527.0,3.56,68.7,Spike
-118,114 Flinders Street Car Park Crossing,2026-01-20,1186,639.0,3.14,85.6,Spike
-118,114 Flinders Street Car Park Crossing,2026-11-03,200,567.0,-3.15,-64.7,Drop
-8,Webb Bridge,2025-03-16,1739,4089.0,-3.97,-57.5,Drop
-8,Webb Bridge,2025-07-13,12434,4187.0,8.78,197.0,Spike
-8,Webb Bridge,2026-07-19,15296,4286.0,17.2,256.9,Spike
-8,Webb Bridge,2026-10-25,772,4979.0,-9.51,-84.5,Drop
-10,Victoria Point,2025-12-30,1370,2745.0,-3.81,-50.1,Drop
-10,Victoria Point,2026-11-03,791,2496.0,-5.97,-68.3,Drop
-11,Docklands Waterfront City Building Side,2025-06-25,585,2169.0,-3.1,-73.0,Drop
-11,Docklands Waterfront City Building Side,2025-10-15,4198,2216.0,4.0,89.4,Spike
-11,Docklands Waterfront City Building Side,2025-12-31,25696,3212.0,45.85,700.1,Spike
-11,Docklands Waterfront City Building Side,2026-12-23,1036,3136.0,-3.1,-67.0,Drop
-11,Docklands Waterfront City Building Side,2025-05-17,1213,4329.0,-5.58,-72.0,Drop
-11,Docklands Waterfront City Building Side,2025-07-05,18599,3034.0,10.18,513.1,Spike
-11,Docklands Waterfront City Building Side,2025-10-18,17401,3410.0,14.36,410.3,Spike
-11,Docklands Waterfront City Building Side,2026-07-04,7777,3062.0,3.87,154.0,Spike
-11,Docklands Waterfront City Building Side,2026-09-26,1426,3854.0,-3.93,-63.0,Drop
-17,Collins Place (South),2026-03-08,5616,3713.0,3.84,51.2,Spike
-17,Collins Place (South),2026-07-05,5877,3632.0,3.28,61.8,Spike
-17,Collins Place (South),2026-10-25,1944,4068.0,-3.22,-52.2,Drop
-35,Southbank Promenade,2025-12-22,47400,25777.0,3.65,83.9,Spike
-36,Queen St (West),2026-10-25,1064,3534.0,-5.8,-69.9,Drop
-39,Alfred Place,2025-07-02,749,2240.0,-3.98,-66.6,Drop
-39,Alfred Place,2025-12-24,1275,3308.0,-9.81,-61.5,Drop
-39,Alfred Place,2025-11-08,626,1474.0,-4.16,-57.5,Drop
-39,Alfred Place,2026-07-25,1751,943.0,5.75,85.7,Spike
-42,Grattan St-Swanston St (West),2025-02-25,8815,3193.0,5.45,176.1,Spike
-42,Grattan St-Swanston St (West),2025-03-04,12251,4181.0,4.18,193.1,Spike
-42,Grattan St-Swanston St (West),2025-04-22,2425,11348.0,-6.41,-78.6,Drop
-42,Grattan St-Swanston St (West),2025-09-30,3691,7878.0,-3.87,-53.1,Drop
-42,Grattan St-Swanston St (West),2026-02-24,6499,2989.0,3.84,117.4,Spike
-42,Grattan St-Swanston St (West),2026-03-03,11648,3564.0,5.65,226.8,Spike
-42,Grattan St-Swanston St (West),2026-07-28,8022,3869.0,3.51,107.4,Spike
-42,Grattan St-Swanston St (West),2026-12-22,1204,3199.0,-3.72,-62.4,Drop
-43,Monash Rd-Swanston St (West),2025-02-23,1673,908.0,3.48,84.2,Spike
-43,Monash Rd-Swanston St (West),2025-03-02,2139,1023.0,3.31,109.2,Spike
-43,Monash Rd-Swanston St (West),2025-08-10,2149,1308.0,3.38,64.3,Spike
-43,Monash Rd-Swanston St (West),2025-08-17,7679,1392.0,16.19,451.6,Spike
-43,Monash Rd-Swanston St (West),2025-12-21,356,1380.0,-3.16,-74.2,Drop
-43,Monash Rd-Swanston St (West),2026-03-01,1968,968.0,3.53,103.3,Spike
-43,Monash Rd-Swanston St (West),2026-08-16,8236,1504.0,18.66,447.7,Spike
-43,Monash Rd-Swanston St (West),2026-10-25,614,1956.0,-8.6,-68.6,Drop
-45,Little Collins St-Swanston St (East),2026-12-05,45285,26274.0,5.27,72.4,Spike
-46,Pelham St (South),2025-02-23,945,551.0,4.29,71.6,Spike
-46,Pelham St (South),2025-08-17,2371,712.0,9.48,233.2,Spike
-46,Pelham St (South),2026-08-16,2768,919.0,11.2,201.2,Spike
-46,Pelham St (South),2026-10-25,299,1254.0,-5.06,-76.2,Drop
-56,Lonsdale St - Elizabeth St (North),2026-03-01,15259,10071.0,4.48,51.5,Spike
-56,Lonsdale St - Elizabeth St (North),2026-10-25,4852,11502.0,-10.59,-57.8,Drop
-42,Grattan St-Swanston St (West),2026-10-25,533,1944.0,-5.61,-72.6,Drop
-43,Monash Rd-Swanston St (West),2025-02-25,6892,2626.0,4.48,162.4,Spike
-43,Monash Rd-Swanston St (West),2025-04-22,1946,7660.0,-11.82,-74.6,Drop
-43,Monash Rd-Swanston St (West),2025-07-29,7443,3321.0,13.99,124.1,Spike
-43,Monash Rd-Swanston St (West),2025-09-30,3286,6679.0,-4.99,-50.8,Drop
-43,Monash Rd-Swanston St (West),2026-03-03,9073,2922.0,6.62,210.5,Spike
-43,Monash Rd-Swanston St (West),2026-07-28,6647,3111.0,4.76,113.6,Spike
-46,Pelham St (South),2025-03-04,3687,1611.0,5.47,128.9,Spike
-46,Pelham St (South),2025-04-22,1065,3184.0,-3.84,-66.5,Drop
-46,Pelham St (South),2025-12-30,603,1765.0,-3.08,-65.8,Drop
-46,Pelham St (South),2026-03-03,3382,1456.0,5.97,132.3,Spike
-46,Pelham St (South),2026-07-28,2609,1352.0,4.04,92.9,Spike
-46,Pelham St (South),2026-12-22,805,2325.0,-4.47,-65.4,Drop
-48,QVM-Queen St (East),2025-07-09,13231,6250.0,3.84,111.7,Spike
-48,QVM-Queen St (East),2026-07-08,11477,6244.0,3.52,83.8,Spike
-48,QVM-Queen St (East),2026-11-25,7285,4360.0,9.91,67.1,Spike
-48,QVM-Queen St (East),2026-12-09,10468,5058.0,3.58,106.9,Spike
-48,QVM-Queen St (East),2026-12-26,3704,7411.0,-5.2,-50.0,Drop
-50,Faraday St-Lygon St (West),2025-12-23,8078,4778.0,6.33,69.1,Spike
-69,Flinders Ln -Degraves St (Crossing),2025-11-08,1888,5677.0,-6.88,-66.7,Drop
-78,Sensor 78,2026-01-27,906,2023.0,-3.51,-55.2,Drop
-109,La Trobe St- William St (South),2025-04-25,2121,5483.0,-3.75,-61.3,Drop
-109,La Trobe St- William St (South),2025-12-26,2038,5057.0,-3.71,-59.7,Drop
-109,La Trobe St- William St (South),2026-12-25,1939,4769.0,-4.56,-59.3,Drop
-123,Birrarung Marr East - Batman Ave Bridge Entry,2025-08-22,1174,691.0,3.4,70.0,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2025-09-26,3081,878.0,9.98,251.0,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2025-11-28,3352,995.0,13.42,236.9,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-05-22,2139,674.0,12.03,217.2,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-09-11,1996,579.0,13.43,244.8,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-09-25,4146,802.0,6.71,416.9,Spike
-134,I-Hub Southern Cross Station - Bourke Street Entrance - North,2026-09-24,18961,11295.0,8.98,67.9,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-03-13,10251,3800.0,4.9,169.8,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-07-24,5067,2059.0,6.34,146.1,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-10-23,4895,2269.0,3.65,115.7,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-03-12,11260,3603.0,5.58,212.5,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-07-30,5695,968.0,16.34,488.3,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-28,885,559.0,3.4,58.3,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-03-29,2137,628.0,11.31,240.4,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-07-05,6161,701.0,22.11,779.5,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-10-11,1489,702.0,4.21,112.0,Spike
-140,COM Pole 2837 - Boyd Park,2026-10-25,697,2648.0,-5.82,-73.7,Drop
-143,"Mounted on Toilet - Spencer Street, Batman Park",2025-03-13,9280,5881.0,4.92,57.8,Spike
-162,iHub 489 Elizabeth Street,2026-10-25,5414,16160.0,-20.71,-66.5,Drop
-166,484 Spencer Street,2026-12-25,403,1235.0,-3.92,-67.4,Drop
-8,Webb Bridge,2025-11-03,2511,5191.0,-4.29,-51.6,Drop
-12,New Quay,2025-10-16,7881,3830.0,5.47,105.8,Spike
-12,New Quay,2026-01-01,9607,5339.0,5.05,79.9,Spike
-12,New Quay,2026-09-24,6664,3489.0,5.53,91.0,Spike
-17,Collins Place (South),2025-06-09,2462,9065.0,-3.06,-72.8,Drop
-17,Collins Place (South),2025-11-03,3988,9951.0,-8.2,-59.9,Drop
-17,Collins Place (South),2026-06-08,3615,11369.0,-8.66,-68.2,Drop
-17,Collins Place (South),2026-12-28,4096,12645.0,-15.9,-67.6,Drop
-20,Chinatown-Lt Bourke St (South),2026-01-27,3262,6981.0,-3.22,-53.3,Drop
-24,Spencer St-Collins St (North),2026-11-03,15066,30986.0,-20.08,-51.4,Drop
-27,QV Market-Peel St,2025-10-07,6875,3289.0,12.02,109.0,Spike
-27,QV Market-Peel St,2025-12-23,5039,3020.0,6.94,66.9,Spike
-30,Lonsdale St (South),2026-02-22,20765,11447.0,8.21,81.4,Spike
-30,Lonsdale St (South),2026-10-25,5790,11596.0,-9.72,-50.1,Drop
-31,Lygon St (West),2026-09-25,9354,5604.0,8.93,66.9,Spike
-35,Southbank Promenade,2025-12-07,47156,26399.0,3.34,78.6,Spike
-35,Southbank Promenade,2026-10-25,4930,29721.0,-7.04,-83.4,Drop
-36,Queen St (West),2026-06-08,2382,4827.0,-10.6,-50.7,Drop
-40,Lonsdale St-Spring St (West),2025-04-18,2927,6324.0,-4.8,-53.7,Drop
-40,Lonsdale St-Spring St (West),2025-09-26,2690,5593.0,-12.69,-51.9,Drop
-40,Lonsdale St-Spring St (West),2025-12-26,2460,5460.0,-5.15,-54.9,Drop
-40,Lonsdale St-Spring St (West),2026-04-03,2573,5643.0,-4.64,-54.4,Drop
-40,Lonsdale St-Spring St (West),2026-12-25,1458,5098.0,-5.15,-71.4,Drop
-41,Flinders La-Swanston St (West),2025-05-16,9594,46507.0,-5.08,-79.4,Drop
-41,Flinders La-Swanston St (West),2025-10-24,12338,48039.0,-7.48,-74.3,Drop
-43,Monash Rd-Swanston St (West),2025-03-03,8811,2614.0,4.59,237.1,Spike
-43,Monash Rd-Swanston St (West),2025-07-28,6323,2685.0,5.38,135.5,Spike
-43,Monash Rd-Swanston St (West),2025-09-29,2857,6073.0,-4.64,-53.0,Drop
-43,Monash Rd-Swanston St (West),2026-02-23,5390,2349.0,6.97,129.4,Spike
-43,Monash Rd-Swanston St (West),2026-03-02,6836,2716.0,3.54,151.7,Spike
-43,Monash Rd-Swanston St (West),2026-07-27,6364,2616.0,6.13,143.3,Spike
-46,Pelham St (South),2025-03-03,3732,1329.0,4.26,180.7,Spike
-46,Pelham St (South),2025-10-13,3738,2344.0,3.45,59.5,Spike
-46,Pelham St (South),2026-07-27,2574,1412.0,3.58,82.4,Spike
-47,Melbourne Central-Elizabeth St (East),2026-05-07,10662,21569.0,-3.04,-50.6,Drop
-50,Faraday St-Lygon St (West),2025-12-22,8305,4749.0,8.39,74.9,Spike
-51,QVM-Franklin St (North),2026-09-24,2885,1680.0,9.85,71.8,Spike
-54,Lincoln-Swanston (West),2025-02-21,4527,2774.0,5.08,63.2,Spike
-54,Lincoln-Swanston (West),2025-03-07,6722,3288.0,3.41,104.4,Spike
-54,Lincoln-Swanston (West),2025-08-01,6491,4053.0,4.38,60.2,Spike
-61,RMIT Building 14,2025-11-08,3346,9903.0,-5.42,-66.2,Drop
-61,RMIT Building 14,2026-02-28,11703,7719.0,3.3,51.6,Spike
-63,231 Bourke St,2026-10-17,6069,14401.0,-4.14,-57.9,Drop
-76,Macaulay Rd- Bellair St,2025-11-08,723,1570.0,-7.21,-53.9,Drop
-76,Macaulay Rd- Bellair St,2026-12-26,660,1581.0,-3.14,-58.2,Drop
-78,Sensor 78,2025-07-03,1790,1138.0,4.29,57.3,Spike
-78,Sensor 78,2025-10-16,2277,1456.0,3.94,56.3,Spike
-78,Sensor 78,2026-01-01,4000,1786.0,6.27,124.0,Spike
-87,Errol St (West),2025-12-25,698,3121.0,-11.15,-77.6,Drop
-108,William St - Little Lonsdale St (West),2025-12-24,5536,16267.0,-15.94,-66.0,Drop
-109,La Trobe St- William St (South),2026-03-08,3540,2019.0,5.78,75.4,Spike
-109,La Trobe St- William St (South),2026-10-25,897,2507.0,-9.52,-64.2,Drop
-123,Birrarung Marr East - Batman Ave Bridge Entry,2025-03-09,3510,1103.0,3.88,218.2,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-01-18,2193,623.0,6.58,252.2,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-03-08,6399,963.0,6.56,564.7,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-09-20,1001,630.0,3.2,58.9,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-10-11,6343,713.0,36.28,790.1,Spike
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-16,15430,10231.0,6.69,50.8,Spike
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-23,17964,10842.0,3.55,65.7,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-06-03,960,2375.0,-4.31,-59.6,Drop
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-10-28,4532,2304.0,4.71,96.7,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-01-13,7678,3235.0,3.66,137.3,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-06-16,1747,1151.0,4.38,51.8,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-06-30,371,1204.0,-3.3,-69.2,Drop
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-07-04,2146,985.0,6.33,117.8,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-09-26,327,981.0,-9.36,-66.7,Drop
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-10-10,1661,893.0,3.23,86.0,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-10-17,2172,994.0,3.28,118.4,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-26,530,2161.0,-5.67,-75.5,Drop
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-07-03,6082,1831.0,24.88,232.2,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-09-25,622,1798.0,-12.32,-65.4,Drop
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-12-25,395,2031.0,-3.79,-80.5,Drop
-3,Melbourne Central,2025-08-10,39760,26302.0,4.99,51.2,Spike
-3,Melbourne Central,2026-10-25,10544,29590.0,-10.5,-64.4,Drop
-12,New Quay,2025-04-06,10793,5938.0,3.02,81.8,Spike
-12,New Quay,2025-07-06,10458,4397.0,3.8,137.9,Spike
-12,New Quay,2025-10-19,15078,4353.0,7.7,246.4,Spike
-12,New Quay,2026-03-29,9303,4396.0,3.57,111.6,Spike
-12,New Quay,2026-07-05,8938,4492.0,4.15,99.0,Spike
-12,New Quay,2026-07-19,11235,5030.0,3.23,123.4,Spike
-12,New Quay,2026-10-18,13392,5173.0,8.08,158.9,Spike
-18,Collins Place (North),2025-12-24,2849,8484.0,-15.92,-66.4,Drop
-18,Collins Place (North),2026-12-23,3581,7583.0,-8.03,-52.8,Drop
-18,Collins Place (North),2025-09-13,3928,2161.0,7.8,81.8,Spike
-18,Collins Place (North),2026-02-14,3207,1985.0,3.94,61.6,Spike
-18,Collins Place (North),2026-09-19,2865,1904.0,3.08,50.4,Spike
-24,Spencer St-Collins St (North),2026-02-20,28503,17823.0,3.61,59.9,Spike
-24,Spencer St-Collins St (North),2026-12-25,11025,27687.0,-5.4,-60.2,Drop
-27,QV Market-Peel St,2025-10-10,5972,3783.0,10.23,57.8,Spike
-27,QV Market-Peel St,2026-12-25,1588,3434.0,-9.32,-53.8,Drop
-35,Southbank Promenade,2026-09-10,37541,24901.0,7.55,50.8,Spike
-37,Lygon St (East),2026-04-13,3501,2303.0,4.72,52.0,Spike
-40,Lonsdale St-Spring St (West),2025-11-04,1873,6216.0,-12.79,-69.9,Drop
-40,Lonsdale St-Spring St (West),2026-11-03,2215,5950.0,-11.92,-62.8,Drop
-41,Flinders La-Swanston St (West),2025-05-13,8363,42946.0,-4.36,-80.5,Drop
-41,Flinders La-Swanston St (West),2025-10-21,10201,40804.0,-7.19,-75.0,Drop
-47,Melbourne Central-Elizabeth St (East),2026-10-25,8104,21243.0,-14.63,-61.9,Drop
-51,QVM-Franklin St (North),2026-10-25,1218,2896.0,-8.27,-57.9,Drop
-54,Lincoln-Swanston (West),2025-02-18,3979,2487.0,3.68,60.0,Spike
-54,Lincoln-Swanston (West),2025-02-25,5557,2700.0,4.24,105.8,Spike
-54,Lincoln-Swanston (West),2025-03-04,7537,3057.0,3.77,146.5,Spike
-54,Lincoln-Swanston (West),2025-04-22,2930,6749.0,-6.08,-56.6,Drop
-54,Lincoln-Swanston (West),2025-07-29,7116,3764.0,8.46,89.1,Spike
-54,Lincoln-Swanston (West),2026-03-03,7487,2942.0,6.55,154.5,Spike
-54,Lincoln-Swanston (West),2026-06-30,1907,4248.0,-3.84,-55.1,Drop
-58,Bourke St - Spencer St (North),2025-12-25,8796,19749.0,-9.51,-55.5,Drop
-62,La Trobe St (North),2026-02-26,9781,6417.0,4.46,52.4,Spike
-62,La Trobe St (North),2026-03-05,11446,6887.0,3.3,66.2,Spike
-66,"QV2 Apartments, 300 Swanston Street",2025-11-08,14275,30854.0,-7.81,-53.7,Drop
-70,Errol Street (East),2025-08-24,4970,2979.0,7.66,66.8,Spike
-70,Errol Street (East),2026-02-15,4659,3068.0,6.19,51.9,Spike
-72,Flinders St- ACMI,2025-03-13,16586,9450.0,6.1,75.5,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-10-16,7524,4159.0,4.6,80.9,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-01-01,10685,5016.0,7.98,113.0,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-09-24,8351,4801.0,4.76,73.9,Spike
-85,Macaulay Rd (North),2025-12-25,402,2310.0,-19.63,-82.6,Drop
-107,Royal Mint 280 William St,2025-12-25,2052,4951.0,-7.59,-58.5,Drop
-107,Royal Mint 280 William St,2026-12-24,2406,4865.0,-7.35,-50.5,Drop
-109,La Trobe St- William St (South),2026-06-08,2133,5006.0,-6.12,-57.4,Drop
-109,La Trobe St- William St (South),2026-12-28,1810,4617.0,-3.45,-60.8,Drop
-118,114 Flinders Street Car Park Crossing,2026-01-18,1311,505.0,7.98,159.5,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2025-11-03,272,903.0,-3.76,-69.9,Drop
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-01-19,1674,882.0,3.78,89.7,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-01-26,2027,948.0,3.14,113.8,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-03-09,4485,963.0,5.76,365.7,Spike
-123,Birrarung Marr East - Batman Ave Bridge Entry,2026-09-28,1444,728.0,4.48,98.5,Spike
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-03-08,15968,9823.0,4.41,62.6,Spike
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-10-25,4463,9952.0,-4.51,-55.2,Drop
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-11-19,3882,2471.0,7.54,57.1,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2025-10-07,10475,6948.0,4.48,50.8,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2025-12-23,17581,9879.0,4.62,78.0,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-06-30,3496,7562.0,-3.47,-53.8,Drop
-165,475 Spencer Street,2026-08-30,1187,661.0,6.53,79.7,Spike
-76,Macaulay Rd- Bellair St,2025-12-26,722,1707.0,-5.51,-57.7,Drop
-76,Macaulay Rd- Bellair St,2026-12-25,539,1661.0,-3.7,-67.6,Drop
-108,William St - Little Lonsdale St (West),2025-04-18,4989,13553.0,-12.58,-63.2,Drop
-108,William St - Little Lonsdale St (West),2025-09-26,4512,12099.0,-17.31,-62.7,Drop
-108,William St - Little Lonsdale St (West),2025-12-26,3280,13184.0,-14.36,-75.1,Drop
-108,William St - Little Lonsdale St (West),2026-04-03,4888,13047.0,-13.31,-62.5,Drop
-130,I-Hub 892 Bourke Street,2025-11-04,720,1635.0,-6.86,-55.9,Drop
-130,I-Hub 892 Bourke Street,2026-06-30,731,1511.0,-5.34,-51.6,Drop
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-10-15,2499,1302.0,10.27,91.9,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-17,4126,2659.0,4.1,55.2,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-24,921,2928.0,-3.76,-68.5,Drop
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-31,10933,2734.0,9.24,299.9,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-12-23,914,2729.0,-3.98,-66.5,Drop
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-02-28,1563,787.0,4.83,98.6,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-07-04,5104,810.0,17.92,530.2,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-10-10,1426,719.0,3.47,98.2,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-10-17,2050,783.0,3.95,161.7,Spike
-140,COM Pole 2837 - Boyd Park,2025-11-08,882,2268.0,-4.94,-61.1,Drop
-161,Birrarung Marr - COM - Pole 1109,2025-10-28,6614,3712.0,3.87,78.2,Spike
-161,Birrarung Marr - COM - Pole 1109,2025-11-25,9423,4021.0,3.61,134.4,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-01-13,15326,4584.0,4.55,234.4,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-01-20,30394,5924.0,5.47,413.1,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-06-16,5452,2924.0,7.27,86.5,Spike
-162,iHub 489 Elizabeth Street,2026-12-16,17864,11100.0,3.18,60.9,Spike
-162,iHub 489 Elizabeth Street,2025-11-08,6220,16547.0,-3.79,-62.4,Drop
-187,RMIT Building 22 - 330 Swanston Street,2025-12-25,2727,6435.0,-4.67,-57.6,Drop
-187,RMIT Building 22 - 330 Swanston Street,2026-02-26,12627,5888.0,3.93,114.5,Spike
-187,RMIT Building 22 - 330 Swanston Street,2026-07-23,10807,5955.0,3.9,81.5,Spike
-187,RMIT Building 22 - 330 Swanston Street,2026-12-24,3030,7126.0,-7.84,-57.5,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-08-09,4005,623.0,38.58,542.6,Spike
-209,Flinders Underpass - Walkway,2025-12-23,29376,18086.0,4.17,62.4,Spike
-56,Lonsdale St - Elizabeth St (North),2025-11-08,6029,12312.0,-5.25,-51.0,Drop
-56,Lonsdale St - Elizabeth St (North),2026-02-28,21849,12185.0,7.0,79.3,Spike
-59,Building 80 RMIT,2025-02-27,18202,8719.0,12.57,108.8,Spike
-59,Building 80 RMIT,2025-03-06,28639,9959.0,5.48,187.6,Spike
-59,Building 80 RMIT,2025-04-24,8168,23992.0,-5.0,-66.0,Drop
-59,Building 80 RMIT,2025-07-24,35996,16561.0,8.13,117.4,Spike
-59,Building 80 RMIT,2025-12-25,7154,16729.0,-3.36,-57.2,Drop
-59,Building 80 RMIT,2026-02-05,20968,12230.0,3.03,71.5,Spike
-59,Building 80 RMIT,2026-03-05,44718,18762.0,4.08,138.3,Spike
-59,Building 80 RMIT,2026-07-23,37450,18539.0,3.45,102.0,Spike
-61,RMIT Building 14,2025-12-25,4471,10815.0,-3.41,-58.7,Drop
-68,Flinders Ln -Degraves St (North),2025-12-22,10954,7120.0,3.33,53.8,Spike
-71,Westwood Place,2025-12-29,263,639.0,-3.27,-58.8,Drop
-71,Westwood Place,2026-12-28,318,852.0,-4.29,-62.7,Drop
-75,Spring St- Flinders st (West),2025-08-24,3631,1174.0,7.96,209.4,Spike
-75,Spring St- Flinders st (West),2026-01-18,2030,1043.0,4.73,94.6,Spike
-75,Spring St- Flinders st (West),2026-10-11,3469,1096.0,10.78,216.6,Spike
-76,Macaulay Rd- Bellair St,2025-12-25,492,1672.0,-6.49,-70.6,Drop
-78,Sensor 78,2025-10-15,2537,1464.0,5.0,73.3,Spike
-78,Sensor 78,2025-12-31,10702,1902.0,21.27,462.8,Spike
-78,Sensor 78,2025-03-01,2818,1423.0,3.95,98.0,Spike
-78,Sensor 78,2025-07-05,12925,1401.0,31.0,822.6,Spike
-78,Sensor 78,2025-10-18,3259,1442.0,5.56,125.9,Spike
-87,Errol St (West),2025-10-18,5630,2993.0,11.73,88.1,Spike
-87,Errol St (West),2026-10-17,5972,2967.0,6.65,101.3,Spike
-87,Errol St (West),2026-12-26,1408,3100.0,-7.18,-54.6,Drop
-108,William St - Little Lonsdale St (West),2025-12-25,3715,16308.0,-17.81,-77.2,Drop
-117,114 Flinders Street Car Park Footpath,2025-08-22,8850,5664.0,5.45,56.3,Spike
-117,114 Flinders Street Car Park Footpath,2026-09-11,10874,5566.0,6.57,95.4,Spike
-130,I-Hub 892 Bourke Street,2025-02-23,1660,792.0,5.95,109.7,Spike
-130,I-Hub 892 Bourke Street,2025-05-18,1564,917.0,4.05,70.5,Spike
-130,I-Hub 892 Bourke Street,2025-07-06,4807,979.0,13.84,390.8,Spike
-130,I-Hub 892 Bourke Street,2026-10-25,296,1118.0,-8.7,-73.5,Drop
+5,Princes Bridge,2025-02-13,6543,31799.0,-5.92,-79.4,Drop
+5,Princes Bridge,2025-11-20,9008,26992.0,-10.67,-66.6,Drop
+5,Princes Bridge,2026-04-30,8840,26069.0,-3.06,-66.1,Drop
+9,Southern Cross Station,2025-12-25,1408,20182.0,-12.04,-93.0,Drop
+9,Southern Cross Station,2026-12-24,2252,18451.0,-7.1,-87.8,Drop
+14,Sandridge Bridge,2025-06-09,2467,7277.0,-3.54,-66.1,Drop
+14,Sandridge Bridge,2025-08-18,9480,5279.0,7.97,79.6,Spike
+14,Sandridge Bridge,2025-12-22,15901,7931.0,4.07,100.5,Spike
+14,Sandridge Bridge,2026-08-10,2572,5215.0,-4.9,-50.7,Drop
+18,Collins Place (North),2025-04-18,1418,6505.0,-18.54,-78.2,Drop
+18,Collins Place (North),2025-09-26,1809,5703.0,-12.79,-68.3,Drop
+18,Collins Place (North),2025-12-26,1401,6432.0,-12.16,-78.2,Drop
+18,Collins Place (North),2026-04-03,1415,6418.0,-23.46,-78.0,Drop
+18,Collins Place (North),2026-09-25,2119,5353.0,-8.59,-60.4,Drop
+18,Collins Place (North),2026-12-25,750,5773.0,-6.16,-87.0,Drop
+21,155-161 Russell Street,2025-12-22,12906,8076.0,5.28,59.8,Spike
+23,Spencer St-Collins St (South),2026-06-08,3301,8279.0,-4.23,-60.1,Drop
+24,Spencer St-Collins St (North),2025-03-15,25338,16785.0,3.57,51.0,Spike
+24,Spencer St-Collins St (North),2025-06-28,7790,17879.0,-4.93,-56.4,Drop
+24,Spencer St-Collins St (North),2026-02-21,22915,15149.0,7.06,51.3,Spike
+25,Melbourne Convention Exhibition Centre,2025-09-29,20726,13754.0,4.99,50.7,Spike
+25,Melbourne Convention Exhibition Centre,2025-12-22,23283,15348.0,3.37,51.7,Spike
+25,Melbourne Convention Exhibition Centre,2026-12-21,4953,12250.0,-3.87,-59.6,Drop
+27,QV Market-Peel St,2025-07-09,5644,3320.0,5.29,70.0,Spike
+27,QV Market-Peel St,2025-10-08,5609,3480.0,3.7,61.2,Spike
+27,QV Market-Peel St,2026-07-08,5026,3176.0,3.15,58.3,Spike
+27,QV Market-Peel St,2026-12-16,5157,3095.0,3.3,66.7,Spike
+27,QV Market-Peel St,2025-10-18,7911,5202.0,3.01,52.1,Spike
+27,QV Market-Peel St,2026-12-26,2123,4559.0,-5.49,-53.4,Drop
+29,St Kilda Rd-Alexandra Gardens,2025-03-09,64683,13184.0,4.83,390.6,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-05-11,24048,10401.0,5.27,131.2,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-10-12,16999,8347.0,3.76,103.7,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-12-07,30070,8402.0,5.64,257.9,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-01-18,41449,11743.0,3.78,253.0,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-03-08,70394,14122.0,4.84,398.5,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-05-10,23805,8828.0,6.98,169.7,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-08-02,12845,7261.0,3.24,76.9,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-10-11,13883,8588.0,3.01,61.7,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-10-25,785,9245.0,-3.22,-91.5,Drop
+44,Tin Alley-Swanston St (West),2025-02-27,3165,1253.0,5.02,152.5,Spike
+44,Tin Alley-Swanston St (West),2025-04-24,1446,3120.0,-4.83,-53.7,Drop
+44,Tin Alley-Swanston St (West),2025-07-31,2803,1707.0,4.08,64.2,Spike
+44,Tin Alley-Swanston St (West),2025-08-07,3368,1849.0,3.24,82.2,Spike
+44,Tin Alley-Swanston St (West),2026-02-26,3096,1428.0,3.15,116.7,Spike
+44,Tin Alley-Swanston St (West),2026-03-05,3878,1762.0,3.32,120.1,Spike
+44,Tin Alley-Swanston St (West),2026-07-30,3309,1803.0,3.48,83.5,Spike
+44,Tin Alley-Swanston St (West),2026-10-01,1056,3124.0,-6.74,-66.2,Drop
+44,Tin Alley-Swanston St (West),2026-12-24,371,1860.0,-3.45,-80.1,Drop
+70,Errol Street (East),2025-12-26,2051,4579.0,-6.65,-55.2,Drop
+70,Errol Street (East),2026-12-25,1881,4837.0,-7.62,-61.1,Drop
+77,Harbour Esplanade (West) - Pedestrian path,2025-11-04,7205,4416.0,3.47,63.2,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-01-27,2390,4808.0,-3.56,-50.3,Drop
+77,Harbour Esplanade (West) - Pedestrian path,2026-06-30,1779,4150.0,-6.13,-57.1,Drop
+77,Harbour Esplanade (West) - Pedestrian path,2026-12-22,2118,4806.0,-8.68,-55.9,Drop
+118,114 Flinders Street Car Park Crossing,2025-08-22,957,553.0,6.54,73.2,Spike
+118,114 Flinders Street Car Park Crossing,2025-10-31,1104,719.0,5.57,53.5,Spike
+133,I-Hub Southern Cross Station - Lonsdale Street Entrance - South,2026-12-25,8763,18523.0,-3.23,-52.7,Drop
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2025-10-31,22094,11792.0,8.1,87.4,Spike
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-20,20049,10981.0,6.25,82.6,Spike
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-11-27,19888,11984.0,5.01,66.0,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-04-21,228,1303.0,-5.62,-82.5,Drop
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-10-13,1731,1148.0,6.97,50.8,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-06-08,414,1994.0,-9.01,-79.2,Drop
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-12-28,497,1842.0,-4.21,-73.0,Drop
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-11-04,1020,2768.0,-3.93,-63.2,Drop
+142,Hamer Hall Entrance (COM Pole 1584),2025-07-24,10666,5602.0,10.95,90.4,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2025-12-25,18515,10176.0,5.08,81.9,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-01-01,24799,11285.0,4.04,119.8,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-09-10,14127,8908.0,5.5,58.6,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-12-24,19054,12665.0,4.78,50.5,Spike
+165,475 Spencer Street,2025-03-14,3081,1518.0,8.95,103.0,Spike
+165,475 Spencer Street,2025-10-10,1648,1020.0,6.01,61.6,Spike
+165,475 Spencer Street,2025-10-31,2668,1170.0,6.21,128.0,Spike
 134,I-Hub Southern Cross Station - Bourke Street Entrance - North,2026-03-08,14619,9616.0,5.2,52.0,Spike
 134,I-Hub Southern Cross Station - Bourke Street Entrance - North,2026-10-25,4464,10322.0,-5.64,-56.8,Drop
 134,I-Hub Southern Cross Station - Bourke Street Entrance - North,2026-12-27,1776,9624.0,-3.4,-81.5,Drop
@@ -662,65 +405,6 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 187,RMIT Building 22 - 330 Swanston Street,2026-02-25,9917,5269.0,3.63,88.2,Spike
 187,RMIT Building 22 - 330 Swanston Street,2026-03-04,14301,5991.0,4.18,138.7,Spike
 187,RMIT Building 22 - 330 Swanston Street,2026-12-23,2837,7409.0,-4.96,-61.7,Drop
-48,QVM-Queen St (East),2025-10-13,7091,3689.0,11.65,92.2,Spike
-53,Collins Street (North),2025-12-25,7308,16304.0,-9.27,-55.2,Drop
-66,"QV2 Apartments, 300 Swanston Street",2026-03-06,43088,27152.0,3.69,58.7,Spike
-69,Flinders Ln -Degraves St (Crossing),2025-12-22,7971,4831.0,3.24,65.0,Spike
-69,Flinders Ln -Degraves St (Crossing),2026-03-09,2348,4935.0,-4.43,-52.4,Drop
-71,Westwood Place,2025-11-04,211,533.0,-3.97,-60.4,Drop
-71,Westwood Place,2026-11-03,289,744.0,-3.82,-61.1,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2025-12-29,708,1596.0,-3.26,-55.6,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-02-09,4249,1286.0,5.89,230.4,Spike
-188,RMIT Building 51 - 80-92 Victoria Street,2026-06-08,631,3317.0,-4.01,-81.0,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-11-02,1599,3448.0,-4.01,-53.6,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-12-28,474,1689.0,-5.39,-71.9,Drop
-2,Bourke Street Mall (South),2025-08-10,20608,11499.0,5.66,79.2,Spike
-2,Bourke Street Mall (South),2025-12-07,29737,17043.0,3.86,74.5,Spike
-4,Town Hall (West),2025-12-23,59646,34756.0,5.15,71.6,Spike
-5,Princes Bridge,2025-03-09,47607,29045.0,3.13,63.9,Spike
-5,Princes Bridge,2025-10-12,38856,25761.0,3.38,50.8,Spike
-5,Princes Bridge,2025-12-07,47113,25176.0,3.16,87.1,Spike
-5,Princes Bridge,2026-03-08,56193,28224.0,3.43,99.1,Spike
-5,Princes Bridge,2026-10-11,50207,28546.0,9.24,75.9,Spike
-9,Southern Cross Station,2025-04-06,11413,1842.0,64.56,519.6,Spike
-9,Southern Cross Station,2025-07-06,4477,1660.0,15.74,169.7,Spike
-9,Southern Cross Station,2025-10-12,3212,1793.0,3.3,79.2,Spike
-9,Southern Cross Station,2026-03-08,2919,1825.0,4.34,59.9,Spike
-9,Southern Cross Station,2026-03-29,12917,2007.0,24.36,543.7,Spike
-9,Southern Cross Station,2026-07-05,7794,2104.0,20.09,270.5,Spike
-9,Southern Cross Station,2026-10-25,869,1995.0,-3.01,-56.4,Drop
-18,Collins Place (North),2025-11-04,1219,7821.0,-7.13,-84.4,Drop
-18,Collins Place (North),2026-11-03,1071,7590.0,-15.29,-85.9,Drop
-29,St Kilda Rd-Alexandra Gardens,2025-09-18,204,5530.0,-3.74,-96.3,Drop
-29,St Kilda Rd-Alexandra Gardens,2025-11-20,22324,6144.0,6.31,263.3,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-10-01,2258,5385.0,-3.04,-58.1,Drop
-29,St Kilda Rd-Alexandra Gardens,2026-12-24,12873,8047.0,4.83,60.0,Spike
-31,Lygon St (West),2026-02-14,11832,7690.0,3.56,53.9,Spike
-40,Lonsdale St-Spring St (West),2025-12-24,2590,6334.0,-4.37,-59.1,Drop
-40,Lonsdale St-Spring St (West),2026-02-14,7491,3699.0,4.17,102.5,Spike
-41,Flinders La-Swanston St (West),2025-05-14,8933,44846.0,-4.83,-80.1,Drop
-41,Flinders La-Swanston St (West),2025-10-22,11301,42764.0,-12.51,-73.6,Drop
-41,Flinders La-Swanston St (West),2025-05-17,9434,48705.0,-5.77,-80.6,Drop
-41,Flinders La-Swanston St (West),2025-10-25,16681,45903.0,-4.87,-63.7,Drop
-44,Tin Alley-Swanston St (West),2025-03-02,1343,613.0,3.53,119.2,Spike
-44,Tin Alley-Swanston St (West),2025-08-03,1158,770.0,3.96,50.5,Spike
-44,Tin Alley-Swanston St (West),2025-08-17,4253,859.0,14.56,395.0,Spike
-44,Tin Alley-Swanston St (West),2025-12-21,212,898.0,-3.36,-76.4,Drop
-44,Tin Alley-Swanston St (West),2026-03-01,1279,667.0,8.04,91.9,Spike
-44,Tin Alley-Swanston St (West),2026-03-29,1998,1010.0,3.24,97.9,Spike
-44,Tin Alley-Swanston St (West),2026-08-16,4465,1064.0,14.12,319.7,Spike
-44,Tin Alley-Swanston St (West),2026-10-25,490,1300.0,-6.1,-62.3,Drop
-49,QVM-Therry St (South),2026-10-25,3079,11711.0,-19.2,-73.7,Drop
-53,Collins Street (North),2026-10-25,4747,11740.0,-7.05,-59.6,Drop
-54,Lincoln-Swanston (West),2025-02-26,5163,2588.0,4.35,99.5,Spike
-54,Lincoln-Swanston (West),2025-03-05,7174,3035.0,4.3,136.4,Spike
-54,Lincoln-Swanston (West),2025-07-30,7497,3956.0,3.14,89.5,Spike
-54,Lincoln-Swanston (West),2026-02-18,4133,2428.0,3.12,70.2,Spike
-54,Lincoln-Swanston (West),2026-02-25,5377,2706.0,3.49,98.7,Spike
-54,Lincoln-Swanston (West),2026-03-04,6964,3147.0,3.37,121.3,Spike
-54,Lincoln-Swanston (West),2025-02-22,3644,2016.0,5.89,80.7,Spike
-54,Lincoln-Swanston (West),2025-11-08,1447,3986.0,-6.51,-63.7,Drop
-54,Lincoln-Swanston (West),2026-12-26,1180,2611.0,-3.04,-54.8,Drop
 6,Flinders Underpass - Myki Barriers,2025-12-07,10312,5169.0,4.16,99.5,Spike
 6,Flinders Underpass - Myki Barriers,2026-04-05,10022,5203.0,4.29,92.6,Spike
 6,Flinders Underpass - Myki Barriers,2026-10-11,8737,5416.0,7.26,61.3,Spike
@@ -794,6 +478,59 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 117,114 Flinders Street Car Park Footpath,2026-10-10,11136,5931.0,3.49,87.8,Spike
 123,Birrarung Marr East - Batman Ave Bridge Entry,2025-07-01,508,1097.0,-3.66,-53.7,Drop
 123,Birrarung Marr East - Batman Ave Bridge Entry,2026-09-08,1393,744.0,3.81,87.2,Spike
+76,Macaulay Rd- Bellair St,2025-12-26,722,1707.0,-5.51,-57.7,Drop
+76,Macaulay Rd- Bellair St,2026-12-25,539,1661.0,-3.7,-67.6,Drop
+108,William St - Little Lonsdale St (West),2025-04-18,4989,13553.0,-12.58,-63.2,Drop
+108,William St - Little Lonsdale St (West),2025-09-26,4512,12099.0,-17.31,-62.7,Drop
+108,William St - Little Lonsdale St (West),2025-12-26,3280,13184.0,-14.36,-75.1,Drop
+108,William St - Little Lonsdale St (West),2026-04-03,4888,13047.0,-13.31,-62.5,Drop
+130,I-Hub 892 Bourke Street,2025-11-04,720,1635.0,-6.86,-55.9,Drop
+130,I-Hub 892 Bourke Street,2026-06-30,731,1511.0,-5.34,-51.6,Drop
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-10-15,2499,1302.0,10.27,91.9,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-17,4126,2659.0,4.1,55.2,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-24,921,2928.0,-3.76,-68.5,Drop
+137,"COM Pole 2353 - Towards the city, NAB Building",2025-12-31,10933,2734.0,9.24,299.9,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-12-23,914,2729.0,-3.98,-66.5,Drop
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-02-28,1563,787.0,4.83,98.6,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-07-04,5104,810.0,17.92,530.2,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-10-10,1426,719.0,3.47,98.2,Spike
+137,"COM Pole 2353 - Towards the city, NAB Building",2026-10-17,2050,783.0,3.95,161.7,Spike
+140,COM Pole 2837 - Boyd Park,2025-11-08,882,2268.0,-4.94,-61.1,Drop
+161,Birrarung Marr - COM - Pole 1109,2025-10-28,6614,3712.0,3.87,78.2,Spike
+161,Birrarung Marr - COM - Pole 1109,2025-11-25,9423,4021.0,3.61,134.4,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-01-13,15326,4584.0,4.55,234.4,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-01-20,30394,5924.0,5.47,413.1,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-06-16,5452,2924.0,7.27,86.5,Spike
+162,iHub 489 Elizabeth Street,2026-12-16,17864,11100.0,3.18,60.9,Spike
+162,iHub 489 Elizabeth Street,2025-11-08,6220,16547.0,-3.79,-62.4,Drop
+187,RMIT Building 22 - 330 Swanston Street,2025-12-25,2727,6435.0,-4.67,-57.6,Drop
+187,RMIT Building 22 - 330 Swanston Street,2026-02-26,12627,5888.0,3.93,114.5,Spike
+187,RMIT Building 22 - 330 Swanston Street,2026-07-23,10807,5955.0,3.9,81.5,Spike
+187,RMIT Building 22 - 330 Swanston Street,2026-12-24,3030,7126.0,-7.84,-57.5,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-08-09,4005,623.0,38.58,542.6,Spike
+209,Flinders Underpass - Walkway,2025-12-23,29376,18086.0,4.17,62.4,Spike
+132,I-Hub Corner of King Street and Latrobe Street (317-335 King),2025-12-31,7499,4470.0,11.43,67.8,Spike
+132,I-Hub Corner of King Street and Latrobe Street (317-335 King),2025-11-08,2188,4638.0,-4.44,-52.8,Drop
+161,Birrarung Marr - COM - Pole 1109,2025-03-09,43594,10547.0,3.06,313.3,Spike
+161,Birrarung Marr - COM - Pole 1109,2025-10-12,26135,4259.0,16.22,513.7,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-01-18,31835,4233.0,10.56,652.0,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-03-08,55525,11060.0,3.77,402.0,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-06-07,16279,5529.0,4.0,194.4,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-10-11,20793,4291.0,13.17,384.5,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-12-13,9542,3191.0,5.43,199.1,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-12-20,12047,3997.0,3.19,201.4,Spike
+164,I-Hub 526 La Trobe Street (Footpath),2025-04-06,4437,2508.0,5.11,76.9,Spike
+164,I-Hub 526 La Trobe Street (Footpath),2026-03-08,3959,2141.0,9.84,84.9,Spike
+164,I-Hub 526 La Trobe Street (Footpath),2026-03-29,5054,2567.0,3.49,96.9,Spike
+164,I-Hub 526 La Trobe Street (Footpath),2026-10-25,866,3023.0,-8.22,-71.4,Drop
+180,"Pumping Station No.2, 330 Macaulay Road",2025-11-08,444,1077.0,-5.39,-58.8,Drop
+180,"Pumping Station No.2, 330 Macaulay Road",2026-08-29,2524,1342.0,4.3,88.1,Spike
+187,RMIT Building 22 - 330 Swanston Street,2026-03-06,10461,5597.0,4.02,86.9,Spike
+187,RMIT Building 22 - 330 Swanston Street,2026-12-25,2657,5939.0,-3.74,-55.3,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-02-10,4352,1368.0,6.55,218.2,Spike
+188,RMIT Building 51 - 80-92 Victoria Street,2026-04-07,900,5202.0,-4.06,-82.7,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-11-03,742,3679.0,-7.09,-79.8,Drop
+209,Flinders Underpass - Walkway,2026-10-25,7105,15411.0,-3.82,-53.9,Drop
 2,Bourke Street Mall (South),2025-12-24,30012,19551.0,3.97,53.5,Spike
 2,Bourke Street Mall (South),2025-08-09,24968,15477.0,6.42,61.3,Spike
 5,Princes Bridge,2025-02-12,6432,30404.0,-9.27,-78.8,Drop
@@ -835,6 +572,33 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 44,Tin Alley-Swanston St (West),2026-12-23,446,1817.0,-3.49,-75.5,Drop
 44,Tin Alley-Swanston St (West),2025-05-10,2241,1159.0,4.16,93.4,Spike
 44,Tin Alley-Swanston St (West),2026-05-09,2583,1500.0,4.04,72.2,Spike
+134,I-Hub Southern Cross Station - Bourke Street Entrance - North,2026-12-28,1515,11226.0,-9.28,-86.5,Drop
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2025-11-04,15563,9982.0,3.4,55.9,Spike
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-17,15627,10276.0,4.05,52.1,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-04-21,13118,2609.0,19.05,402.7,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-08-25,3434,1954.0,6.48,75.8,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-01-12,5558,2372.0,8.22,134.3,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-04-06,16793,1866.0,23.2,800.0,Spike
+136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-12-28,11461,1789.0,40.51,540.6,Spike
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-01-09,1132,2578.0,-4.17,-56.1,Drop
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-09-11,2864,1727.0,8.34,65.9,Spike
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-12-25,4045,2040.0,3.44,98.3,Spike
+141,Awning of Nationwide Parking 474 Flinders Street,2025-11-12,6289,3994.0,4.52,57.5,Spike
+141,Awning of Nationwide Parking 474 Flinders Street,2026-06-17,6122,4017.0,4.27,52.4,Spike
+141,Awning of Nationwide Parking 474 Flinders Street,2026-12-02,7401,4573.0,6.68,61.8,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2025-03-09,28258,12737.0,4.39,121.9,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2025-07-13,18074,9230.0,4.33,95.8,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2025-12-07,21492,10132.0,5.39,112.1,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-03-08,37700,14349.0,4.37,162.7,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-07-19,25316,12674.0,5.53,99.7,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-10-25,1517,15575.0,-10.06,-90.3,Drop
+165,475 Spencer Street,2025-11-04,1644,974.0,4.78,68.8,Spike
+165,475 Spencer Street,2026-01-20,1910,1071.0,4.18,78.3,Spike
+165,475 Spencer Street,2026-12-08,1643,993.0,6.5,65.4,Spike
+167,I-Hub 526 La Trobe Street (Crossing),2025-06-09,474,1369.0,-7.64,-65.4,Drop
+167,I-Hub 526 La Trobe Street (Crossing),2025-10-13,755,1511.0,-3.14,-50.0,Drop
+167,I-Hub 526 La Trobe Street (Crossing),2025-12-08,1667,1060.0,3.22,57.2,Spike
+167,I-Hub 526 La Trobe Street (Crossing),2026-09-14,1757,963.0,3.83,82.5,Spike
 63,231 Bourke St,2026-03-24,15341,10215.0,3.18,50.2,Spike
 69,Flinders Ln -Degraves St (Crossing),2025-12-25,1872,5851.0,-6.74,-68.0,Drop
 69,Flinders Ln -Degraves St (Crossing),2026-01-22,577,5471.0,-3.02,-89.5,Drop
@@ -886,112 +650,181 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 167,I-Hub 526 La Trobe Street (Crossing),2026-12-23,600,1536.0,-3.29,-60.9,Drop
 167,I-Hub 526 La Trobe Street (Crossing),2025-11-08,446,1498.0,-4.17,-70.2,Drop
 167,I-Hub 526 La Trobe Street (Crossing),2026-02-28,1865,1081.0,3.68,72.5,Spike
-1,Bourke Street Mall (North),2026-11-21,43503,25579.0,3.31,70.1,Spike
-8,Webb Bridge,2026-06-30,2108,4426.0,-4.81,-52.4,Drop
-10,Victoria Point,2025-04-06,8120,1143.0,33.19,610.3,Spike
-10,Victoria Point,2025-07-06,6449,1050.0,19.4,514.2,Spike
-10,Victoria Point,2026-03-29,6454,1023.0,26.43,530.7,Spike
-10,Victoria Point,2026-07-05,5682,1204.0,16.94,371.9,Spike
-14,Sandridge Bridge,2025-12-24,16226,9959.0,4.49,62.9,Spike
-14,Sandridge Bridge,2026-09-02,9024,5188.0,6.07,73.9,Spike
-14,Sandridge Bridge,2025-09-06,8546,5086.0,4.02,68.0,Spike
-14,Sandridge Bridge,2025-11-08,2595,8537.0,-5.35,-69.6,Drop
-14,Sandridge Bridge,2026-05-09,3766,7627.0,-3.76,-50.6,Drop
-14,Sandridge Bridge,2026-08-15,9533,4870.0,5.72,95.8,Spike
-14,Sandridge Bridge,2026-12-05,15386,7936.0,5.28,93.9,Spike
-17,Collins Place (South),2025-11-04,2861,12306.0,-7.05,-76.8,Drop
-23,Spencer St-Collins St (South),2025-12-24,4961,12299.0,-12.05,-59.7,Drop
-23,Spencer St-Collins St (South),2026-12-23,4802,11620.0,-5.51,-58.7,Drop
-23,Spencer St-Collins St (South),2025-03-15,7779,4706.0,4.41,65.3,Spike
-23,Spencer St-Collins St (South),2025-06-28,2410,5635.0,-6.11,-57.2,Drop
-23,Spencer St-Collins St (South),2025-11-01,8082,5180.0,6.62,56.0,Spike
-23,Spencer St-Collins St (South),2026-02-21,8353,5449.0,4.38,53.3,Spike
-23,Spencer St-Collins St (South),2026-03-07,10363,6075.0,3.63,70.6,Spike
-25,Melbourne Convention Exhibition Centre,2025-05-21,5197,13745.0,-15.23,-62.2,Drop
-25,Melbourne Convention Exhibition Centre,2025-10-15,24837,16443.0,3.3,51.0,Spike
-25,Melbourne Convention Exhibition Centre,2025-10-29,37290,18215.0,5.91,104.7,Spike
-25,Melbourne Convention Exhibition Centre,2025-12-31,35179,19066.0,4.38,84.5,Spike
-25,Melbourne Convention Exhibition Centre,2026-10-28,24051,13805.0,5.05,74.2,Spike
-25,Melbourne Convention Exhibition Centre,2025-08-23,35024,21530.0,3.26,62.7,Spike
-25,Melbourne Convention Exhibition Centre,2025-10-11,57897,26509.0,5.06,118.4,Spike
-25,Melbourne Convention Exhibition Centre,2026-10-10,52527,20408.0,6.18,157.4,Spike
-27,QV Market-Peel St,2025-10-13,5125,2699.0,13.04,89.9,Spike
-36,Queen St (West),2025-11-04,2713,5761.0,-6.62,-52.9,Drop
-36,Queen St (West),2026-11-03,2046,6329.0,-9.45,-67.7,Drop
-42,Grattan St-Swanston St (West),2025-02-23,1703,992.0,3.64,71.6,Spike
-42,Grattan St-Swanston St (West),2025-06-29,909,1896.0,-3.18,-52.1,Drop
-42,Grattan St-Swanston St (West),2025-08-17,9429,1522.0,15.29,519.7,Spike
-42,Grattan St-Swanston St (West),2026-03-01,1626,1076.0,4.1,51.1,Spike
-42,Grattan St-Swanston St (West),2026-03-08,1885,1142.0,3.14,65.1,Spike
-42,Grattan St-Swanston St (West),2026-08-16,9476,1595.0,19.56,494.2,Spike
-2,Bourke Street Mall (South),2025-12-23,39824,18135.0,6.51,119.6,Spike
-4,Town Hall (West),2026-10-25,17108,35177.0,-5.81,-51.4,Drop
-5,Princes Bridge,2025-02-11,6120,28427.0,-4.91,-78.5,Drop
-5,Princes Bridge,2025-11-18,8138,23141.0,-4.38,-64.8,Drop
-5,Princes Bridge,2025-12-23,45935,21898.0,3.59,109.8,Spike
-5,Princes Bridge,2026-02-24,5524,23875.0,-3.33,-76.9,Drop
-5,Princes Bridge,2026-04-28,7002,24006.0,-6.39,-70.8,Drop
-9,Southern Cross Station,2025-11-04,8420,19792.0,-8.47,-57.5,Drop
-9,Southern Cross Station,2025-12-23,5688,19044.0,-3.03,-70.1,Drop
-9,Southern Cross Station,2026-11-03,5797,20203.0,-11.36,-71.3,Drop
-12,New Quay,2025-05-28,1837,5466.0,-4.4,-66.4,Drop
-12,New Quay,2025-12-17,8439,4868.0,3.12,73.4,Spike
-12,New Quay,2025-12-31,17046,5576.0,9.62,205.7,Spike
-12,New Quay,2026-05-27,1838,3752.0,-3.13,-51.0,Drop
-12,New Quay,2026-11-11,7713,3858.0,8.46,99.9,Spike
-12,New Quay,2025-10-18,19609,5013.0,10.81,291.2,Spike
-12,New Quay,2026-02-28,11068,5689.0,4.12,94.6,Spike
-12,New Quay,2026-09-26,1642,5284.0,-3.86,-68.9,Drop
-12,New Quay,2026-10-17,15565,4524.0,5.97,244.1,Spike
-18,Collins Place (North),2025-08-10,2034,1292.0,3.15,57.4,Spike
-18,Collins Place (North),2025-08-31,3152,1521.0,4.85,107.3,Spike
-18,Collins Place (North),2026-07-05,1982,1201.0,3.22,65.0,Spike
-18,Collins Place (North),2026-10-11,2551,1402.0,11.71,81.9,Spike
-18,Collins Place (North),2026-10-25,364,1592.0,-3.02,-77.1,Drop
-29,St Kilda Rd-Alexandra Gardens,2025-03-07,25951,11832.0,3.65,119.3,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-07-04,15719,6897.0,4.04,127.9,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-11-14,16461,7062.0,3.51,133.1,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-03-06,27422,10479.0,5.54,161.7,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-09-25,10519,6320.0,3.69,66.4,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-12-04,12062,6866.0,3.55,75.7,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-12-25,16836,8454.0,3.43,99.1,Spike
-44,Tin Alley-Swanston St (West),2025-02-25,3674,1325.0,4.53,177.3,Spike
-44,Tin Alley-Swanston St (West),2025-04-22,1066,3209.0,-8.27,-66.8,Drop
-44,Tin Alley-Swanston St (West),2025-07-29,3274,1575.0,8.3,107.9,Spike
-44,Tin Alley-Swanston St (West),2026-03-03,4127,1429.0,4.96,188.7,Spike
-44,Tin Alley-Swanston St (West),2026-07-28,2952,1680.0,3.65,75.7,Spike
-44,Tin Alley-Swanston St (West),2026-11-03,1229,2606.0,-3.81,-52.8,Drop
-44,Tin Alley-Swanston St (West),2026-12-22,498,1740.0,-3.17,-71.4,Drop
-47,Melbourne Central-Elizabeth St (East),2026-01-14,4819,22945.0,-3.69,-79.0,Drop
-47,Melbourne Central-Elizabeth St (East),2025-11-08,12262,25881.0,-5.06,-52.6,Drop
-51,QVM-Franklin St (North),2026-09-23,2857,1901.0,7.44,50.3,Spike
-51,QVM-Franklin St (North),2026-12-16,3527,2227.0,3.67,58.4,Spike
-59,Building 80 RMIT,2025-03-03,32013,8429.0,11.55,279.8,Spike
-59,Building 80 RMIT,2025-07-21,33829,14290.0,5.09,136.7,Spike
-59,Building 80 RMIT,2025-11-03,10464,25064.0,-3.95,-58.3,Drop
-59,Building 80 RMIT,2026-02-09,18990,12182.0,4.85,55.9,Spike
-59,Building 80 RMIT,2026-02-23,25140,13464.0,3.71,86.7,Spike
-59,Building 80 RMIT,2026-03-02,37768,15426.0,4.69,144.8,Spike
-59,Building 80 RMIT,2026-07-20,34609,17045.0,3.34,103.0,Spike
-59,Building 80 RMIT,2026-11-02,12309,26366.0,-4.49,-53.3,Drop
-61,RMIT Building 14,2025-02-10,17962,8179.0,4.57,119.6,Spike
-61,RMIT Building 14,2025-06-09,5229,14769.0,-3.53,-64.6,Drop
-61,RMIT Building 14,2025-11-03,6604,13554.0,-6.32,-51.3,Drop
-61,RMIT Building 14,2026-02-09,12751,7632.0,5.42,67.1,Spike
-61,RMIT Building 14,2026-02-23,17544,8534.0,3.85,105.6,Spike
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-04-25,2561,1642.0,3.19,56.0,Spike
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-12-05,2962,1554.0,3.25,90.7,Spike
-141,Awning of Nationwide Parking 474 Flinders Street,2026-12-04,7392,4800.0,4.83,54.0,Spike
-161,Birrarung Marr - COM - Pole 1109,2025-08-25,5257,2749.0,6.56,91.3,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-01-12,10960,3118.0,11.07,251.5,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-01-19,27714,4053.0,8.23,583.8,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-03-09,40542,8584.0,3.28,372.3,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-06-08,17482,2502.0,24.98,598.7,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-09-21,4107,2349.0,3.8,74.8,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-09-28,6312,2546.0,4.84,147.9,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-12-14,5386,3110.0,3.54,73.2,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-12-28,8856,3596.0,4.15,146.3,Spike
-209,Flinders Underpass - Walkway,2025-12-22,27051,15545.0,4.92,74.0,Spike
+8,Webb Bridge,2025-03-16,1739,4089.0,-3.97,-57.5,Drop
+8,Webb Bridge,2025-07-13,12434,4187.0,8.78,197.0,Spike
+8,Webb Bridge,2026-07-19,15296,4286.0,17.2,256.9,Spike
+8,Webb Bridge,2026-10-25,772,4979.0,-9.51,-84.5,Drop
+10,Victoria Point,2025-12-30,1370,2745.0,-3.81,-50.1,Drop
+10,Victoria Point,2026-11-03,791,2496.0,-5.97,-68.3,Drop
+11,Docklands Waterfront City Building Side,2025-06-25,585,2169.0,-3.1,-73.0,Drop
+11,Docklands Waterfront City Building Side,2025-10-15,4198,2216.0,4.0,89.4,Spike
+11,Docklands Waterfront City Building Side,2025-12-31,25696,3212.0,45.85,700.1,Spike
+11,Docklands Waterfront City Building Side,2026-12-23,1036,3136.0,-3.1,-67.0,Drop
+11,Docklands Waterfront City Building Side,2025-05-17,1213,4329.0,-5.58,-72.0,Drop
+11,Docklands Waterfront City Building Side,2025-07-05,18599,3034.0,10.18,513.1,Spike
+11,Docklands Waterfront City Building Side,2025-10-18,17401,3410.0,14.36,410.3,Spike
+11,Docklands Waterfront City Building Side,2026-07-04,7777,3062.0,3.87,154.0,Spike
+11,Docklands Waterfront City Building Side,2026-09-26,1426,3854.0,-3.93,-63.0,Drop
+17,Collins Place (South),2026-03-08,5616,3713.0,3.84,51.2,Spike
+17,Collins Place (South),2026-07-05,5877,3632.0,3.28,61.8,Spike
+17,Collins Place (South),2026-10-25,1944,4068.0,-3.22,-52.2,Drop
+35,Southbank Promenade,2025-12-22,47400,25777.0,3.65,83.9,Spike
+36,Queen St (West),2026-10-25,1064,3534.0,-5.8,-69.9,Drop
+39,Alfred Place,2025-07-02,749,2240.0,-3.98,-66.6,Drop
+39,Alfred Place,2025-12-24,1275,3308.0,-9.81,-61.5,Drop
+39,Alfred Place,2025-11-08,626,1474.0,-4.16,-57.5,Drop
+39,Alfred Place,2026-07-25,1751,943.0,5.75,85.7,Spike
+42,Grattan St-Swanston St (West),2025-02-25,8815,3193.0,5.45,176.1,Spike
+42,Grattan St-Swanston St (West),2025-03-04,12251,4181.0,4.18,193.1,Spike
+42,Grattan St-Swanston St (West),2025-04-22,2425,11348.0,-6.41,-78.6,Drop
+42,Grattan St-Swanston St (West),2025-09-30,3691,7878.0,-3.87,-53.1,Drop
+42,Grattan St-Swanston St (West),2026-02-24,6499,2989.0,3.84,117.4,Spike
+42,Grattan St-Swanston St (West),2026-03-03,11648,3564.0,5.65,226.8,Spike
+42,Grattan St-Swanston St (West),2026-07-28,8022,3869.0,3.51,107.4,Spike
+42,Grattan St-Swanston St (West),2026-12-22,1204,3199.0,-3.72,-62.4,Drop
+43,Monash Rd-Swanston St (West),2025-02-23,1673,908.0,3.48,84.2,Spike
+43,Monash Rd-Swanston St (West),2025-03-02,2139,1023.0,3.31,109.2,Spike
+43,Monash Rd-Swanston St (West),2025-08-10,2149,1308.0,3.38,64.3,Spike
+43,Monash Rd-Swanston St (West),2025-08-17,7679,1392.0,16.19,451.6,Spike
+43,Monash Rd-Swanston St (West),2025-12-21,356,1380.0,-3.16,-74.2,Drop
+43,Monash Rd-Swanston St (West),2026-03-01,1968,968.0,3.53,103.3,Spike
+43,Monash Rd-Swanston St (West),2026-08-16,8236,1504.0,18.66,447.7,Spike
+43,Monash Rd-Swanston St (West),2026-10-25,614,1956.0,-8.6,-68.6,Drop
+45,Little Collins St-Swanston St (East),2026-12-05,45285,26274.0,5.27,72.4,Spike
+46,Pelham St (South),2025-02-23,945,551.0,4.29,71.6,Spike
+46,Pelham St (South),2025-08-17,2371,712.0,9.48,233.2,Spike
+46,Pelham St (South),2026-08-16,2768,919.0,11.2,201.2,Spike
+46,Pelham St (South),2026-10-25,299,1254.0,-5.06,-76.2,Drop
+56,Lonsdale St - Elizabeth St (North),2026-03-01,15259,10071.0,4.48,51.5,Spike
+56,Lonsdale St - Elizabeth St (North),2026-10-25,4852,11502.0,-10.59,-57.8,Drop
+2,Bourke Street Mall (South),2025-08-08,20541,13519.0,5.68,51.9,Spike
+2,Bourke Street Mall (South),2026-01-09,11181,26118.0,-4.04,-57.2,Drop
+5,Princes Bridge,2026-12-11,40473,25240.0,3.06,60.4,Spike
+9,Southern Cross Station,2025-04-18,2490,13968.0,-11.88,-82.2,Drop
+9,Southern Cross Station,2025-09-26,2230,12430.0,-19.13,-82.1,Drop
+9,Southern Cross Station,2025-12-26,2442,13318.0,-5.22,-81.7,Drop
+9,Southern Cross Station,2026-04-03,3272,13237.0,-5.74,-75.3,Drop
+9,Southern Cross Station,2026-09-25,2393,11919.0,-14.44,-79.9,Drop
+9,Southern Cross Station,2026-12-25,1197,12168.0,-8.88,-90.2,Drop
+11,Docklands Waterfront City Building Side,2026-03-02,1073,2924.0,-3.06,-63.3,Drop
+11,Docklands Waterfront City Building Side,2026-06-01,944,2658.0,-3.35,-64.5,Drop
+11,Docklands Waterfront City Building Side,2026-08-10,902,2168.0,-4.26,-58.4,Drop
+18,Collins Place (North),2025-12-25,1005,8650.0,-21.37,-88.4,Drop
+18,Collins Place (North),2026-12-24,2125,8034.0,-25.28,-73.5,Drop
+29,St Kilda Rd-Alexandra Gardens,2025-02-11,18116,9505.0,3.74,90.6,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-04-08,24278,8613.0,4.04,181.9,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-07-01,15513,6036.0,3.05,157.0,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-09-16,200,4402.0,-3.84,-95.5,Drop
+29,St Kilda Rd-Alexandra Gardens,2025-11-18,18978,5262.0,5.9,260.7,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-04-28,16537,6741.0,3.41,145.3,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-06-30,2241,4495.0,-3.18,-50.1,Drop
+29,St Kilda Rd-Alexandra Gardens,2026-11-17,11641,6105.0,5.9,90.7,Spike
+35,Southbank Promenade,2025-07-02,10343,23337.0,-3.07,-55.7,Drop
+35,Southbank Promenade,2025-12-31,57585,37070.0,3.99,55.3,Spike
+35,Southbank Promenade,2025-05-17,18594,42435.0,-3.99,-56.2,Drop
+35,Southbank Promenade,2025-11-08,10573,36745.0,-4.32,-71.2,Drop
+39,Alfred Place,2025-11-03,1128,2325.0,-5.68,-51.5,Drop
+39,Alfred Place,2026-06-08,577,2288.0,-5.08,-74.8,Drop
+44,Tin Alley-Swanston St (West),2025-02-28,2577,1223.0,3.55,110.8,Spike
+44,Tin Alley-Swanston St (West),2025-04-18,905,2701.0,-3.23,-66.5,Drop
+44,Tin Alley-Swanston St (West),2025-08-01,2862,1683.0,7.61,70.1,Spike
+44,Tin Alley-Swanston St (West),2025-09-26,1047,2592.0,-5.92,-59.6,Drop
+44,Tin Alley-Swanston St (West),2026-07-31,3076,1688.0,4.97,82.2,Spike
+44,Tin Alley-Swanston St (West),2026-09-25,1348,2932.0,-8.21,-54.0,Drop
+45,Little Collins St-Swanston St (East),2025-12-22,28470,15537.0,7.44,83.2,Spike
+53,Collins Street (North),2026-12-25,6762,16979.0,-3.84,-60.2,Drop
+58,Bourke St - Spencer St (North),2025-11-01,22616,13987.0,5.05,61.7,Spike
+58,Bourke St - Spencer St (North),2026-02-28,18444,11625.0,3.87,58.7,Spike
+62,La Trobe St (North),2026-02-25,9387,6131.0,3.33,53.1,Spike
+3,Melbourne Central,2025-08-10,39760,26302.0,4.99,51.2,Spike
+3,Melbourne Central,2026-10-25,10544,29590.0,-10.5,-64.4,Drop
+12,New Quay,2025-04-06,10793,5938.0,3.02,81.8,Spike
+12,New Quay,2025-07-06,10458,4397.0,3.8,137.9,Spike
+12,New Quay,2025-10-19,15078,4353.0,7.7,246.4,Spike
+12,New Quay,2026-03-29,9303,4396.0,3.57,111.6,Spike
+12,New Quay,2026-07-05,8938,4492.0,4.15,99.0,Spike
+12,New Quay,2026-07-19,11235,5030.0,3.23,123.4,Spike
+12,New Quay,2026-10-18,13392,5173.0,8.08,158.9,Spike
+18,Collins Place (North),2025-12-24,2849,8484.0,-15.92,-66.4,Drop
+18,Collins Place (North),2026-12-23,3581,7583.0,-8.03,-52.8,Drop
+18,Collins Place (North),2025-09-13,3928,2161.0,7.8,81.8,Spike
+18,Collins Place (North),2026-02-14,3207,1985.0,3.94,61.6,Spike
+18,Collins Place (North),2026-09-19,2865,1904.0,3.08,50.4,Spike
+24,Spencer St-Collins St (North),2026-02-20,28503,17823.0,3.61,59.9,Spike
+24,Spencer St-Collins St (North),2026-12-25,11025,27687.0,-5.4,-60.2,Drop
+27,QV Market-Peel St,2025-10-10,5972,3783.0,10.23,57.8,Spike
+27,QV Market-Peel St,2026-12-25,1588,3434.0,-9.32,-53.8,Drop
+35,Southbank Promenade,2026-09-10,37541,24901.0,7.55,50.8,Spike
+37,Lygon St (East),2026-04-13,3501,2303.0,4.72,52.0,Spike
+40,Lonsdale St-Spring St (West),2025-11-04,1873,6216.0,-12.79,-69.9,Drop
+40,Lonsdale St-Spring St (West),2026-11-03,2215,5950.0,-11.92,-62.8,Drop
+41,Flinders La-Swanston St (West),2025-05-13,8363,42946.0,-4.36,-80.5,Drop
+41,Flinders La-Swanston St (West),2025-10-21,10201,40804.0,-7.19,-75.0,Drop
+47,Melbourne Central-Elizabeth St (East),2026-10-25,8104,21243.0,-14.63,-61.9,Drop
+51,QVM-Franklin St (North),2026-10-25,1218,2896.0,-8.27,-57.9,Drop
+54,Lincoln-Swanston (West),2025-02-18,3979,2487.0,3.68,60.0,Spike
+54,Lincoln-Swanston (West),2025-02-25,5557,2700.0,4.24,105.8,Spike
+54,Lincoln-Swanston (West),2025-03-04,7537,3057.0,3.77,146.5,Spike
+54,Lincoln-Swanston (West),2025-04-22,2930,6749.0,-6.08,-56.6,Drop
+54,Lincoln-Swanston (West),2025-07-29,7116,3764.0,8.46,89.1,Spike
+54,Lincoln-Swanston (West),2026-03-03,7487,2942.0,6.55,154.5,Spike
+54,Lincoln-Swanston (West),2026-06-30,1907,4248.0,-3.84,-55.1,Drop
+58,Bourke St - Spencer St (North),2025-12-25,8796,19749.0,-9.51,-55.5,Drop
+48,QVM-Queen St (East),2025-10-13,7091,3689.0,11.65,92.2,Spike
+53,Collins Street (North),2025-12-25,7308,16304.0,-9.27,-55.2,Drop
+66,"QV2 Apartments, 300 Swanston Street",2026-03-06,43088,27152.0,3.69,58.7,Spike
+69,Flinders Ln -Degraves St (Crossing),2025-12-22,7971,4831.0,3.24,65.0,Spike
+69,Flinders Ln -Degraves St (Crossing),2026-03-09,2348,4935.0,-4.43,-52.4,Drop
+71,Westwood Place,2025-11-04,211,533.0,-3.97,-60.4,Drop
+71,Westwood Place,2026-11-03,289,744.0,-3.82,-61.1,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2025-12-29,708,1596.0,-3.26,-55.6,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-02-09,4249,1286.0,5.89,230.4,Spike
+188,RMIT Building 51 - 80-92 Victoria Street,2026-06-08,631,3317.0,-4.01,-81.0,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-11-02,1599,3448.0,-4.01,-53.6,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-12-28,474,1689.0,-5.39,-71.9,Drop
+10,Victoria Point,2026-06-08,847,2230.0,-10.42,-62.0,Drop
+10,Victoria Point,2026-12-28,952,2082.0,-3.45,-54.3,Drop
+12,New Quay,2025-07-04,7492,3845.0,3.32,94.9,Spike
+12,New Quay,2025-10-17,9942,3620.0,9.53,174.6,Spike
+12,New Quay,2026-07-03,4650,2987.0,3.35,55.7,Spike
+12,New Quay,2026-10-16,9454,3436.0,5.62,175.1,Spike
+19,Chinatown-Swanston St (North),2026-10-25,5054,12939.0,-7.42,-60.9,Drop
+20,Chinatown-Lt Bourke St (South),2026-02-22,15114,9550.0,5.17,58.3,Spike
+24,Spencer St-Collins St (North),2026-03-08,21742,13788.0,3.21,57.7,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-04-09,26781,8673.0,4.71,208.8,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-09-17,212,4977.0,-3.67,-95.7,Drop
+29,St Kilda Rd-Alexandra Gardens,2025-11-19,21931,6090.0,5.89,260.1,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-02-25,20527,9006.0,3.66,127.9,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-04-29,15917,6860.0,6.15,132.0,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-11-18,11415,6112.0,4.69,86.8,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-03-08,54350,12096.0,20.41,349.3,Spike
+29,St Kilda Rd-Alexandra Gardens,2025-05-17,4480,11499.0,-3.57,-61.0,Drop
+29,St Kilda Rd-Alexandra Gardens,2025-08-30,4690,9999.0,-4.29,-53.1,Drop
+29,St Kilda Rd-Alexandra Gardens,2025-11-08,2365,9897.0,-6.47,-76.1,Drop
+29,St Kilda Rd-Alexandra Gardens,2026-03-07,58664,13527.0,11.1,333.7,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-11-14,19289,8868.0,3.74,117.5,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-11-21,27889,9864.0,3.91,182.7,Spike
+31,Lygon St (West),2026-09-24,6599,4164.0,10.15,58.5,Spike
+35,Southbank Promenade,2025-12-23,52194,31912.0,3.56,63.6,Spike
+40,Lonsdale St-Spring St (West),2025-12-25,1531,6577.0,-8.74,-76.7,Drop
+40,Lonsdale St-Spring St (West),2026-12-24,2733,6842.0,-8.25,-60.1,Drop
+41,Flinders La-Swanston St (West),2025-05-15,8756,45677.0,-6.03,-80.8,Drop
+41,Flinders La-Swanston St (West),2025-10-23,11715,45403.0,-7.27,-74.2,Drop
+42,Grattan St-Swanston St (West),2025-02-24,9761,2447.0,6.67,298.9,Spike
+42,Grattan St-Swanston St (West),2025-03-03,13805,3547.0,3.84,289.2,Spike
+42,Grattan St-Swanston St (West),2025-09-29,3323,7241.0,-3.89,-54.1,Drop
+42,Grattan St-Swanston St (West),2026-01-26,920,2487.0,-5.19,-63.0,Drop
+42,Grattan St-Swanston St (West),2026-02-23,8155,2452.0,7.21,232.6,Spike
+42,Grattan St-Swanston St (West),2026-07-20,5608,3181.0,3.7,76.3,Spike
+42,Grattan St-Swanston St (West),2026-07-27,8693,3346.0,5.18,159.8,Spike
+54,Lincoln-Swanston (West),2025-02-20,4076,2649.0,5.43,53.9,Spike
+54,Lincoln-Swanston (West),2025-02-27,5662,2852.0,4.76,98.5,Spike
+54,Lincoln-Swanston (West),2025-03-06,7196,3204.0,3.52,124.6,Spike
+54,Lincoln-Swanston (West),2025-07-31,6696,4144.0,3.81,61.6,Spike
+54,Lincoln-Swanston (West),2026-03-05,7180,3559.0,3.55,101.7,Spike
+54,Lincoln-Swanston (West),2026-07-30,5838,3236.0,3.87,80.4,Spike
+54,Lincoln-Swanston (West),2026-10-01,1636,5459.0,-15.0,-70.0,Drop
+62,La Trobe St (North),2026-03-03,10730,6083.0,4.93,76.4,Spike
 71,Westwood Place,2025-04-18,291,601.0,-3.94,-51.6,Drop
 71,Westwood Place,2025-09-26,257,638.0,-3.68,-59.7,Drop
 71,Westwood Place,2025-12-26,227,671.0,-4.92,-66.2,Drop
@@ -1009,31 +842,6 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 185,197 Elizabeth Street,2026-10-25,7344,16801.0,-8.29,-56.3,Drop
 187,RMIT Building 22 - 330 Swanston Street,2026-02-09,6994,4609.0,3.59,51.8,Spike
 187,RMIT Building 22 - 330 Swanston Street,2026-02-23,12015,5051.0,6.35,137.9,Spike
-70,Errol Street (East),2025-12-26,2051,4579.0,-6.65,-55.2,Drop
-70,Errol Street (East),2026-12-25,1881,4837.0,-7.62,-61.1,Drop
-77,Harbour Esplanade (West) - Pedestrian path,2025-11-04,7205,4416.0,3.47,63.2,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-01-27,2390,4808.0,-3.56,-50.3,Drop
-77,Harbour Esplanade (West) - Pedestrian path,2026-06-30,1779,4150.0,-6.13,-57.1,Drop
-77,Harbour Esplanade (West) - Pedestrian path,2026-12-22,2118,4806.0,-8.68,-55.9,Drop
-118,114 Flinders Street Car Park Crossing,2025-08-22,957,553.0,6.54,73.2,Spike
-118,114 Flinders Street Car Park Crossing,2025-10-31,1104,719.0,5.57,53.5,Spike
-133,I-Hub Southern Cross Station - Lonsdale Street Entrance - South,2026-12-25,8763,18523.0,-3.23,-52.7,Drop
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2025-10-31,22094,11792.0,8.1,87.4,Spike
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-20,20049,10981.0,6.25,82.6,Spike
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-11-27,19888,11984.0,5.01,66.0,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-04-21,228,1303.0,-5.62,-82.5,Drop
-137,"COM Pole 2353 - Towards the city, NAB Building",2025-10-13,1731,1148.0,6.97,50.8,Spike
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-06-08,414,1994.0,-9.01,-79.2,Drop
-137,"COM Pole 2353 - Towards the city, NAB Building",2026-12-28,497,1842.0,-4.21,-73.0,Drop
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-11-04,1020,2768.0,-3.93,-63.2,Drop
-142,Hamer Hall Entrance (COM Pole 1584),2025-07-24,10666,5602.0,10.95,90.4,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2025-12-25,18515,10176.0,5.08,81.9,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-01-01,24799,11285.0,4.04,119.8,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-09-10,14127,8908.0,5.5,58.6,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-12-24,19054,12665.0,4.78,50.5,Spike
-165,475 Spencer Street,2025-03-14,3081,1518.0,8.95,103.0,Spike
-165,475 Spencer Street,2025-10-10,1648,1020.0,6.01,61.6,Spike
-165,475 Spencer Street,2025-10-31,2668,1170.0,6.21,128.0,Spike
 109,La Trobe St- William St (South),2025-12-24,2526,5638.0,-9.96,-55.2,Drop
 109,La Trobe St- William St (South),2026-12-23,2476,5985.0,-5.99,-58.6,Drop
 109,La Trobe St- William St (South),2025-03-01,4416,2574.0,3.8,71.6,Spike
@@ -1062,6 +870,45 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 187,RMIT Building 22 - 330 Swanston Street,2026-06-30,3541,7736.0,-3.86,-54.2,Drop
 188,RMIT Building 51 - 80-92 Victoria Street,2026-02-13,3650,1207.0,6.1,202.5,Spike
 188,RMIT Building 51 - 80-92 Victoria Street,2026-09-25,833,3596.0,-3.25,-76.8,Drop
+1,Bourke Street Mall (North),2026-11-21,43503,25579.0,3.31,70.1,Spike
+8,Webb Bridge,2026-06-30,2108,4426.0,-4.81,-52.4,Drop
+10,Victoria Point,2025-04-06,8120,1143.0,33.19,610.3,Spike
+10,Victoria Point,2025-07-06,6449,1050.0,19.4,514.2,Spike
+10,Victoria Point,2026-03-29,6454,1023.0,26.43,530.7,Spike
+10,Victoria Point,2026-07-05,5682,1204.0,16.94,371.9,Spike
+14,Sandridge Bridge,2025-12-24,16226,9959.0,4.49,62.9,Spike
+14,Sandridge Bridge,2026-09-02,9024,5188.0,6.07,73.9,Spike
+14,Sandridge Bridge,2025-09-06,8546,5086.0,4.02,68.0,Spike
+14,Sandridge Bridge,2025-11-08,2595,8537.0,-5.35,-69.6,Drop
+14,Sandridge Bridge,2026-05-09,3766,7627.0,-3.76,-50.6,Drop
+14,Sandridge Bridge,2026-08-15,9533,4870.0,5.72,95.8,Spike
+14,Sandridge Bridge,2026-12-05,15386,7936.0,5.28,93.9,Spike
+17,Collins Place (South),2025-11-04,2861,12306.0,-7.05,-76.8,Drop
+17,Collins Place (South),2026-12-29,5144,14068.0,-3.92,-63.4,Drop
+23,Spencer St-Collins St (South),2025-12-24,4961,12299.0,-12.05,-59.7,Drop
+23,Spencer St-Collins St (South),2026-12-23,4802,11620.0,-5.51,-58.7,Drop
+23,Spencer St-Collins St (South),2025-03-15,7779,4706.0,4.41,65.3,Spike
+23,Spencer St-Collins St (South),2025-06-28,2410,5635.0,-6.11,-57.2,Drop
+23,Spencer St-Collins St (South),2025-11-01,8082,5180.0,6.62,56.0,Spike
+23,Spencer St-Collins St (South),2026-02-21,8353,5449.0,4.38,53.3,Spike
+23,Spencer St-Collins St (South),2026-03-07,10363,6075.0,3.63,70.6,Spike
+25,Melbourne Convention Exhibition Centre,2025-05-21,5197,13745.0,-15.23,-62.2,Drop
+25,Melbourne Convention Exhibition Centre,2025-10-15,24837,16443.0,3.3,51.0,Spike
+25,Melbourne Convention Exhibition Centre,2025-10-29,37290,18215.0,5.91,104.7,Spike
+25,Melbourne Convention Exhibition Centre,2025-12-31,35179,19066.0,4.38,84.5,Spike
+25,Melbourne Convention Exhibition Centre,2026-10-28,24051,13805.0,5.05,74.2,Spike
+25,Melbourne Convention Exhibition Centre,2025-08-23,35024,21530.0,3.26,62.7,Spike
+25,Melbourne Convention Exhibition Centre,2025-10-11,57897,26509.0,5.06,118.4,Spike
+25,Melbourne Convention Exhibition Centre,2026-10-10,52527,20408.0,6.18,157.4,Spike
+27,QV Market-Peel St,2025-10-13,5125,2699.0,13.04,89.9,Spike
+36,Queen St (West),2025-11-04,2713,5761.0,-6.62,-52.9,Drop
+36,Queen St (West),2026-11-03,2046,6329.0,-9.45,-67.7,Drop
+42,Grattan St-Swanston St (West),2025-02-23,1703,992.0,3.64,71.6,Spike
+42,Grattan St-Swanston St (West),2025-06-29,909,1896.0,-3.18,-52.1,Drop
+42,Grattan St-Swanston St (West),2025-08-17,9429,1522.0,15.29,519.7,Spike
+42,Grattan St-Swanston St (West),2026-03-01,1626,1076.0,4.1,51.1,Spike
+42,Grattan St-Swanston St (West),2026-03-08,1885,1142.0,3.14,65.1,Spike
+42,Grattan St-Swanston St (West),2026-08-16,9476,1595.0,19.56,494.2,Spike
 2,Bourke Street Mall (South),2025-08-11,16511,10559.0,5.05,56.4,Spike
 2,Bourke Street Mall (South),2025-12-22,40850,16654.0,7.97,145.3,Spike
 2,Bourke Street Mall (South),2026-12-21,24423,16021.0,3.99,52.4,Spike
@@ -1111,38 +958,55 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 61,RMIT Building 14,2025-11-04,7110,14969.0,-5.11,-52.5,Drop
 61,RMIT Building 14,2026-02-10,12506,8116.0,3.81,54.1,Spike
 61,RMIT Building 14,2026-03-03,20831,9800.0,4.1,112.6,Spike
-134,I-Hub Southern Cross Station - Bourke Street Entrance - North,2026-12-28,1515,11226.0,-9.28,-86.5,Drop
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2025-11-04,15563,9982.0,3.4,55.9,Spike
-135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-17,15627,10276.0,4.05,52.1,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-04-21,13118,2609.0,19.05,402.7,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2025-08-25,3434,1954.0,6.48,75.8,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-01-12,5558,2372.0,8.22,134.3,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-04-06,16793,1866.0,23.2,800.0,Spike
-136,"COM Pole 1120 - Towards the City, Near Federation Square Bridge",2026-12-28,11461,1789.0,40.51,540.6,Spike
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-01-09,1132,2578.0,-4.17,-56.1,Drop
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-09-11,2864,1727.0,8.34,65.9,Spike
-139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-12-25,4045,2040.0,3.44,98.3,Spike
-141,Awning of Nationwide Parking 474 Flinders Street,2025-11-12,6289,3994.0,4.52,57.5,Spike
-141,Awning of Nationwide Parking 474 Flinders Street,2026-06-17,6122,4017.0,4.27,52.4,Spike
-141,Awning of Nationwide Parking 474 Flinders Street,2026-12-02,7401,4573.0,6.68,61.8,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2025-03-09,28258,12737.0,4.39,121.9,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2025-07-13,18074,9230.0,4.33,95.8,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2025-12-07,21492,10132.0,5.39,112.1,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-03-08,37700,14349.0,4.37,162.7,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-07-19,25316,12674.0,5.53,99.7,Spike
-142,Hamer Hall Entrance (COM Pole 1584),2026-10-25,1517,15575.0,-10.06,-90.3,Drop
-165,475 Spencer Street,2025-11-04,1644,974.0,4.78,68.8,Spike
-165,475 Spencer Street,2026-01-20,1910,1071.0,4.18,78.3,Spike
-165,475 Spencer Street,2026-12-08,1643,993.0,6.5,65.4,Spike
-167,I-Hub 526 La Trobe Street (Crossing),2025-06-09,474,1369.0,-7.64,-65.4,Drop
-167,I-Hub 526 La Trobe Street (Crossing),2025-10-13,755,1511.0,-3.14,-50.0,Drop
-167,I-Hub 526 La Trobe Street (Crossing),2025-12-08,1667,1060.0,3.22,57.2,Spike
-167,I-Hub 526 La Trobe Street (Crossing),2026-09-14,1757,963.0,3.83,82.5,Spike
-181,368 Elizabeth Street,2026-10-25,11235,24897.0,-16.62,-54.9,Drop
-187,RMIT Building 22 - 330 Swanston Street,2026-08-09,14550,3639.0,27.65,299.8,Spike
-187,RMIT Building 22 - 330 Swanston Street,2026-10-25,1072,4491.0,-5.98,-76.1,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-02-05,6563,1223.0,9.69,436.6,Spike
-188,RMIT Building 51 - 80-92 Victoria Street,2026-04-09,1195,4759.0,-4.87,-74.9,Drop
+166,484 Spencer Street,2026-12-25,403,1235.0,-3.92,-67.4,Drop
+167,I-Hub 526 La Trobe Street (Crossing),2026-03-26,535,1092.0,-3.02,-51.0,Drop
+167,I-Hub 526 La Trobe Street (Crossing),2026-09-24,2123,1175.0,4.64,80.6,Spike
+184,124 Elizabeth Street,2025-12-23,36750,23512.0,3.87,56.3,Spike
+188,RMIT Building 51 - 80-92 Victoria Street,2026-02-11,4015,1311.0,5.82,206.3,Spike
+188,RMIT Building 51 - 80-92 Victoria Street,2026-04-08,1262,4889.0,-3.94,-74.2,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-09-02,1764,4269.0,-4.12,-58.7,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-12-23,711,2066.0,-3.38,-65.6,Drop
+188,RMIT Building 51 - 80-92 Victoria Street,2026-09-26,375,789.0,-7.02,-52.5,Drop
+8,Webb Bridge,2025-11-03,2511,5191.0,-4.29,-51.6,Drop
+12,New Quay,2025-10-16,7881,3830.0,5.47,105.8,Spike
+12,New Quay,2026-01-01,9607,5339.0,5.05,79.9,Spike
+12,New Quay,2026-09-24,6664,3489.0,5.53,91.0,Spike
+17,Collins Place (South),2025-06-09,2462,9065.0,-3.06,-72.8,Drop
+17,Collins Place (South),2025-11-03,3988,9951.0,-8.2,-59.9,Drop
+17,Collins Place (South),2026-06-08,3615,11369.0,-8.66,-68.2,Drop
+17,Collins Place (South),2026-12-28,4096,12645.0,-15.9,-67.6,Drop
+20,Chinatown-Lt Bourke St (South),2026-01-27,3262,6981.0,-3.22,-53.3,Drop
+24,Spencer St-Collins St (North),2026-11-03,15066,30986.0,-20.08,-51.4,Drop
+27,QV Market-Peel St,2025-10-07,6875,3289.0,12.02,109.0,Spike
+27,QV Market-Peel St,2025-12-23,5039,3020.0,6.94,66.9,Spike
+30,Lonsdale St (South),2026-02-22,20765,11447.0,8.21,81.4,Spike
+30,Lonsdale St (South),2026-10-25,5790,11596.0,-9.72,-50.1,Drop
+31,Lygon St (West),2026-09-25,9354,5604.0,8.93,66.9,Spike
+35,Southbank Promenade,2025-12-07,47156,26399.0,3.34,78.6,Spike
+35,Southbank Promenade,2026-10-25,4930,29721.0,-7.04,-83.4,Drop
+36,Queen St (West),2026-06-08,2382,4827.0,-10.6,-50.7,Drop
+40,Lonsdale St-Spring St (West),2025-04-18,2927,6324.0,-4.8,-53.7,Drop
+40,Lonsdale St-Spring St (West),2025-09-26,2690,5593.0,-12.69,-51.9,Drop
+40,Lonsdale St-Spring St (West),2025-12-26,2460,5460.0,-5.15,-54.9,Drop
+40,Lonsdale St-Spring St (West),2026-04-03,2573,5643.0,-4.64,-54.4,Drop
+40,Lonsdale St-Spring St (West),2026-12-25,1458,5098.0,-5.15,-71.4,Drop
+41,Flinders La-Swanston St (West),2025-05-16,9594,46507.0,-5.08,-79.4,Drop
+41,Flinders La-Swanston St (West),2025-10-24,12338,48039.0,-7.48,-74.3,Drop
+43,Monash Rd-Swanston St (West),2025-03-03,8811,2614.0,4.59,237.1,Spike
+43,Monash Rd-Swanston St (West),2025-07-28,6323,2685.0,5.38,135.5,Spike
+43,Monash Rd-Swanston St (West),2025-09-29,2857,6073.0,-4.64,-53.0,Drop
+43,Monash Rd-Swanston St (West),2026-02-23,5390,2349.0,6.97,129.4,Spike
+43,Monash Rd-Swanston St (West),2026-03-02,6836,2716.0,3.54,151.7,Spike
+43,Monash Rd-Swanston St (West),2026-07-27,6364,2616.0,6.13,143.3,Spike
+46,Pelham St (South),2025-03-03,3732,1329.0,4.26,180.7,Spike
+46,Pelham St (South),2025-10-13,3738,2344.0,3.45,59.5,Spike
+46,Pelham St (South),2026-07-27,2574,1412.0,3.58,82.4,Spike
+47,Melbourne Central-Elizabeth St (East),2026-05-07,10662,21569.0,-3.04,-50.6,Drop
+50,Faraday St-Lygon St (West),2025-12-22,8305,4749.0,8.39,74.9,Spike
+51,QVM-Franklin St (North),2026-09-24,2885,1680.0,9.85,71.8,Spike
+54,Lincoln-Swanston (West),2025-02-21,4527,2774.0,5.08,63.2,Spike
+54,Lincoln-Swanston (West),2025-03-07,6722,3288.0,3.41,104.4,Spike
+54,Lincoln-Swanston (West),2025-08-01,6491,4053.0,4.38,60.2,Spike
 63,231 Bourke St,2026-12-21,16203,10540.0,4.89,53.7,Spike
 66,"QV2 Apartments, 300 Swanston Street",2026-03-08,41059,27052.0,6.03,51.8,Spike
 66,"QV2 Apartments, 300 Swanston Street",2026-10-25,10562,30767.0,-11.77,-65.7,Drop
@@ -1171,37 +1035,139 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 165,475 Spencer Street,2025-09-24,1482,944.0,11.13,57.1,Spike
 165,475 Spencer Street,2025-12-03,1965,1188.0,3.49,65.4,Spike
 165,475 Spencer Street,2026-04-01,1938,1101.0,10.19,76.0,Spike
-54,Lincoln-Swanston (West),2026-03-06,7502,3307.0,5.5,126.9,Spike
-54,Lincoln-Swanston (West),2026-08-07,6023,3641.0,5.03,65.4,Spike
-58,Bourke St - Spencer St (North),2026-10-25,5519,11320.0,-6.06,-51.2,Drop
-62,La Trobe St (North),2025-08-10,10559,6177.0,6.26,71.0,Spike
-62,La Trobe St (North),2026-03-08,10170,6576.0,4.52,54.7,Spike
-68,Flinders Ln -Degraves St (North),2026-01-07,4066,8553.0,-5.42,-52.5,Drop
-68,Flinders Ln -Degraves St (North),2025-11-08,3561,7820.0,-4.66,-54.5,Drop
-68,Flinders Ln -Degraves St (North),2026-12-05,13219,8414.0,4.4,57.1,Spike
-70,Errol Street (East),2025-12-25,781,4144.0,-14.26,-81.2,Drop
-71,Westwood Place,2025-07-23,1039,577.0,5.35,80.0,Spike
-71,Westwood Place,2025-12-31,269,748.0,-4.7,-64.0,Drop
-72,Flinders St- ACMI,2025-03-09,12251,6382.0,3.38,92.0,Spike
-72,Flinders St- ACMI,2025-11-16,9009,5387.0,3.4,67.2,Spike
-72,Flinders St- ACMI,2026-03-08,15220,5689.0,5.34,167.5,Spike
-72,Flinders St- ACMI,2026-10-25,1218,5167.0,-3.29,-76.4,Drop
-77,Harbour Esplanade (West) - Pedestrian path,2025-04-06,10822,4035.0,5.73,168.2,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-07-06,27578,3893.0,22.02,608.4,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2025-10-19,14192,4096.0,6.64,246.5,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-02-22,2128,4568.0,-3.8,-53.4,Drop
-77,Harbour Esplanade (West) - Pedestrian path,2026-03-29,12297,4265.0,6.27,188.3,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-06-21,10117,5032.0,4.98,101.1,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-07-05,19560,5954.0,6.96,228.5,Spike
-77,Harbour Esplanade (West) - Pedestrian path,2026-10-18,12733,5834.0,4.03,118.3,Spike
-78,Sensor 78,2025-07-07,1900,988.0,4.17,92.3,Spike
-78,Sensor 78,2025-11-03,619,1392.0,-4.11,-55.5,Drop
-86,Queensberry St - Errol St (South),2026-10-25,384,1180.0,-19.32,-67.5,Drop
-107,Royal Mint 280 William St,2025-03-23,5324,2553.0,6.23,108.5,Spike
-107,Royal Mint 280 William St,2026-10-25,818,2953.0,-9.59,-72.3,Drop
-166,484 Spencer Street,2026-10-25,430,1342.0,-10.89,-68.0,Drop
-180,"Pumping Station No.2, 330 Macaulay Road",2025-12-25,471,1275.0,-9.1,-63.1,Drop
-182,163 King Street,2026-10-25,3372,6990.0,-6.77,-51.8,Drop
+131,I-Hub Corner of King Street and Flinders Street (2-6 King),2025-12-31,6277,3910.0,3.59,60.5,Spike
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-02-19,20122,11066.0,4.67,81.8,Spike
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-09-24,21169,11016.0,10.96,92.2,Spike
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-10-12,1529,1011.0,3.5,51.2,Spike
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-12-28,2831,1259.0,4.6,124.8,Spike
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-10-25,301,1486.0,-5.67,-79.7,Drop
+142,Hamer Hall Entrance (COM Pole 1584),2025-07-18,8925,5592.0,3.75,59.6,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2025-07-25,10417,6176.0,3.22,68.7,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-01-02,22072,11877.0,4.15,85.8,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-09-11,16834,11104.0,7.23,51.6,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-09-25,20130,11978.0,3.9,68.1,Spike
+165,475 Spencer Street,2025-05-22,1997,1279.0,5.77,56.2,Spike
+165,475 Spencer Street,2025-11-20,2033,1190.0,7.5,70.8,Spike
+184,124 Elizabeth Street,2025-12-22,36329,21367.0,5.84,70.0,Spike
+143,"Mounted on Toilet - Spencer Street, Batman Park",2026-10-09,16445,7842.0,5.97,109.7,Spike
+143,"Mounted on Toilet - Spencer Street, Batman Park",2026-12-11,13710,7380.0,3.62,85.8,Spike
+161,Birrarung Marr - COM - Pole 1109,2025-08-20,4625,2752.0,5.27,68.1,Spike
+161,Birrarung Marr - COM - Pole 1109,2025-10-15,7184,3643.0,6.13,97.2,Spike
+161,Birrarung Marr - COM - Pole 1109,2025-11-12,19399,4427.0,10.19,338.2,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-01-21,29630,6176.0,5.62,379.7,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-05-13,6006,3225.0,3.61,86.2,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-06-17,22924,3381.0,17.58,578.0,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-09-23,4868,2601.0,4.69,87.2,Spike
+161,Birrarung Marr - COM - Pole 1109,2025-09-27,36982,7416.0,8.49,398.7,Spike
+161,Birrarung Marr - COM - Pole 1109,2025-12-27,20454,4996.0,9.59,309.4,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-03-07,42775,8140.0,5.82,425.5,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-09-26,33262,9949.0,4.22,234.3,Spike
+161,Birrarung Marr - COM - Pole 1109,2026-12-19,14025,5094.0,3.52,175.3,Spike
+162,iHub 489 Elizabeth Street,2025-10-07,18279,10650.0,6.39,71.6,Spike
+164,I-Hub 526 La Trobe Street (Footpath),2025-12-31,6192,3140.0,6.12,97.2,Spike
+164,I-Hub 526 La Trobe Street (Footpath),2025-03-01,4476,2516.0,4.24,77.9,Spike
+164,I-Hub 526 La Trobe Street (Footpath),2025-07-05,4260,2600.0,3.22,63.8,Spike
+164,I-Hub 526 La Trobe Street (Footpath),2025-11-01,4224,2761.0,3.81,53.0,Spike
+164,I-Hub 526 La Trobe Street (Footpath),2026-10-17,5159,2931.0,4.86,76.0,Spike
+166,484 Spencer Street,2025-12-25,527,1398.0,-8.05,-62.3,Drop
+167,I-Hub 526 La Trobe Street (Crossing),2025-10-17,2837,1806.0,3.75,57.1,Spike
+167,I-Hub 526 La Trobe Street (Crossing),2026-07-17,1061,552.0,3.82,92.3,Spike
+180,"Pumping Station No.2, 330 Macaulay Road",2026-08-30,1871,1135.0,3.33,64.8,Spike
+180,"Pumping Station No.2, 330 Macaulay Road",2026-10-25,464,1594.0,-4.39,-70.9,Drop
+182,163 King Street,2026-01-01,12069,8040.0,6.48,50.1,Spike
+184,124 Elizabeth Street,2026-10-25,9857,20036.0,-6.7,-50.8,Drop
+209,Flinders Underpass - Walkway,2026-12-05,28295,17892.0,3.91,58.1,Spike
+6,Flinders Underpass - Myki Barriers,2025-11-04,5683,12070.0,-10.1,-52.9,Drop
+6,Flinders Underpass - Myki Barriers,2026-11-03,5682,11651.0,-15.01,-51.2,Drop
+8,Webb Bridge,2025-12-25,2517,6654.0,-6.91,-62.2,Drop
+10,Victoria Point,2025-04-25,908,2562.0,-3.48,-64.6,Drop
+10,Victoria Point,2025-07-04,5140,2304.0,7.35,123.1,Spike
+10,Victoria Point,2025-10-31,4730,2269.0,5.73,108.5,Spike
+10,Victoria Point,2026-02-27,4118,2024.0,4.73,103.5,Spike
+10,Victoria Point,2026-07-03,4523,2238.0,13.3,102.1,Spike
+10,Victoria Point,2026-11-27,3760,2213.0,4.99,69.9,Spike
+10,Victoria Point,2026-12-04,5001,2460.0,4.34,103.3,Spike
+12,New Quay,2026-03-02,1667,4826.0,-4.92,-65.5,Drop
+12,New Quay,2026-06-01,1188,2961.0,-3.21,-59.9,Drop
+12,New Quay,2026-08-10,1027,2659.0,-5.35,-61.4,Drop
+17,Collins Place (South),2025-12-25,2516,13594.0,-15.49,-81.5,Drop
+17,Collins Place (South),2026-12-24,4387,14812.0,-15.76,-70.4,Drop
+28,Sensor 28,2025-04-17,31494,19977.0,6.49,57.7,Spike
+36,Queen St (West),2025-12-25,2954,6983.0,-8.56,-57.7,Drop
+36,Queen St (West),2026-12-24,3213,7602.0,-7.21,-57.7,Drop
+42,Grattan St-Swanston St (West),2025-02-28,7492,2989.0,5.16,150.7,Spike
+42,Grattan St-Swanston St (West),2025-03-07,9590,3728.0,3.53,157.3,Spike
+42,Grattan St-Swanston St (West),2025-04-18,1784,8974.0,-3.32,-80.1,Drop
+42,Grattan St-Swanston St (West),2025-09-26,1750,6965.0,-6.13,-74.9,Drop
+42,Grattan St-Swanston St (West),2026-03-06,8840,3061.0,5.11,188.8,Spike
+42,Grattan St-Swanston St (West),2026-07-31,7281,3623.0,4.66,101.0,Spike
+42,Grattan St-Swanston St (West),2026-09-25,1987,6483.0,-6.22,-69.3,Drop
+43,Monash Rd-Swanston St (West),2025-02-27,6272,2511.0,5.36,149.8,Spike
+43,Monash Rd-Swanston St (West),2025-03-06,8107,3161.0,3.76,156.4,Spike
+43,Monash Rd-Swanston St (West),2025-04-24,2772,7258.0,-5.72,-61.8,Drop
+43,Monash Rd-Swanston St (West),2025-07-31,6987,3628.0,5.46,92.6,Spike
+43,Monash Rd-Swanston St (West),2025-08-07,8257,4029.0,3.15,105.0,Spike
+43,Monash Rd-Swanston St (West),2025-10-02,2596,7210.0,-6.86,-64.0,Drop
+43,Monash Rd-Swanston St (West),2026-02-26,5790,2600.0,3.21,122.7,Spike
+43,Monash Rd-Swanston St (West),2026-03-05,8442,2970.0,3.63,184.2,Spike
+43,Monash Rd-Swanston St (West),2026-07-30,6983,3150.0,4.87,121.7,Spike
+43,Monash Rd-Swanston St (West),2026-10-01,1822,6974.0,-11.27,-73.9,Drop
+46,Pelham St (South),2025-03-06,3297,1615.0,5.54,104.2,Spike
+46,Pelham St (South),2025-04-17,813,2977.0,-3.14,-72.7,Drop
+46,Pelham St (South),2025-12-25,480,2156.0,-3.34,-77.7,Drop
+46,Pelham St (South),2026-03-05,3676,1647.0,6.69,123.2,Spike
+46,Pelham St (South),2026-10-01,1140,3182.0,-14.32,-64.2,Drop
+46,Pelham St (South),2026-12-24,700,2341.0,-3.53,-70.1,Drop
+50,Faraday St-Lygon St (West),2025-12-25,838,5289.0,-6.94,-84.2,Drop
+59,Building 80 RMIT,2025-02-26,12962,8385.0,7.33,54.6,Spike
+59,Building 80 RMIT,2025-03-05,30082,9013.0,12.36,233.8,Spike
+59,Building 80 RMIT,2025-04-23,7212,25035.0,-3.35,-71.2,Drop
+59,Building 80 RMIT,2025-06-25,9990,20875.0,-3.4,-52.1,Drop
+59,Building 80 RMIT,2025-07-23,33969,15477.0,3.96,119.5,Spike
+59,Building 80 RMIT,2026-02-25,28712,13677.0,4.27,109.9,Spike
+59,Building 80 RMIT,2026-03-04,44321,15914.0,4.62,178.5,Spike
+59,Building 80 RMIT,2026-07-22,34048,19824.0,3.66,71.7,Spike
+59,Building 80 RMIT,2026-12-23,9025,18449.0,-3.51,-51.1,Drop
+59,Building 80 RMIT,2025-11-08,5689,14883.0,-5.86,-61.8,Drop
+61,RMIT Building 14,2025-04-23,11631,23931.0,-3.46,-51.4,Drop
+61,RMIT Building 14,2026-02-18,13213,8369.0,3.1,57.9,Spike
+61,RMIT Building 14,2026-02-25,16545,9093.0,3.31,82.0,Spike
+61,RMIT Building 14,2026-03-04,20372,10248.0,3.05,98.8,Spike
+61,RMIT Building 14,2025-06-07,5029,10892.0,-4.1,-53.8,Drop
+67,Flinders Ln -Degraves St (South),2025-10-26,1703,8773.0,-5.45,-80.6,Drop
+67,Flinders Ln -Degraves St (South),2026-10-25,3360,9698.0,-6.25,-65.4,Drop
+68,Flinders Ln -Degraves St (North),2025-10-26,1105,5797.0,-7.42,-80.9,Drop
+68,Flinders Ln -Degraves St (North),2026-10-25,2023,6829.0,-6.66,-70.4,Drop
+72,Flinders St- ACMI,2025-11-12,14445,7452.0,6.79,93.8,Spike
+72,Flinders St- ACMI,2026-10-28,9990,6321.0,3.09,58.1,Spike
+72,Flinders St- ACMI,2026-03-07,13292,7906.0,3.13,68.1,Spike
+72,Flinders St- ACMI,2026-04-25,15764,8736.0,3.68,80.4,Spike
+72,Flinders St- ACMI,2026-11-21,12544,8057.0,4.45,55.7,Spike
+75,Spring St- Flinders st (West),2025-07-07,1803,1151.0,4.48,56.7,Spike
+75,Spring St- Flinders st (West),2025-11-03,603,1361.0,-6.23,-55.7,Drop
+75,Spring St- Flinders st (West),2026-01-26,2418,1352.0,4.18,78.9,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-06-25,1715,3917.0,-3.14,-56.2,Drop
+77,Harbour Esplanade (West) - Pedestrian path,2025-12-17,8763,4894.0,3.32,79.1,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-12-31,21379,5530.0,10.76,286.6,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-11-11,9464,4582.0,6.47,106.6,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-05-24,9151,5598.0,3.16,63.5,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-07-05,33609,5414.0,10.92,520.7,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-10-18,19325,4483.0,12.44,331.0,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-02-28,11496,5076.0,4.76,126.5,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-07-04,19604,5090.0,7.12,285.2,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-10-17,14632,4851.0,6.46,201.6,Spike
+86,Queensberry St - Errol St (South),2025-10-18,3512,1624.0,7.55,116.2,Spike
+86,Queensberry St - Errol St (South),2026-09-26,785,1604.0,-6.78,-51.1,Drop
+86,Queensberry St - Errol St (South),2026-10-17,3379,1439.0,5.83,134.9,Spike
+86,Queensberry St - Errol St (South),2026-12-26,618,1474.0,-5.95,-58.1,Drop
+107,Royal Mint 280 William St,2026-02-18,6326,3768.0,3.16,67.9,Spike
+107,Royal Mint 280 William St,2026-12-23,2294,4599.0,-4.31,-50.1,Drop
+107,Royal Mint 280 William St,2025-11-08,1468,3898.0,-4.41,-62.3,Drop
+130,I-Hub 892 Bourke Street,2025-11-03,662,1345.0,-6.51,-50.8,Drop
+131,I-Hub Corner of King Street and Flinders Street (2-6 King),2025-12-28,5526,3678.0,3.53,50.2,Spike
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-11-05,4010,2455.0,3.39,63.4,Spike
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-12-23,1108,2442.0,-4.66,-54.6,Drop
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2025-11-08,424,1559.0,-3.33,-72.8,Drop
 1,Bourke Street Mall (North),2026-10-25,7505,22180.0,-12.93,-66.2,Drop
 10,Victoria Point,2025-12-17,5285,2747.0,7.9,92.4,Spike
 10,Victoria Point,2025-12-31,8733,2962.0,5.28,194.9,Spike
@@ -1265,76 +1231,113 @@ location_id,sensor_description,sensing_date,daily_footfall,baseline_mean,z_score
 69,Flinders Ln -Degraves St (Crossing),2026-10-25,1768,5293.0,-4.7,-66.6,Drop
 75,Spring St- Flinders st (West),2025-11-04,691,1606.0,-3.39,-57.0,Drop
 75,Spring St- Flinders st (West),2026-11-03,673,1668.0,-8.96,-59.7,Drop
-132,I-Hub Corner of King Street and Latrobe Street (317-335 King),2025-12-31,7499,4470.0,11.43,67.8,Spike
-132,I-Hub Corner of King Street and Latrobe Street (317-335 King),2025-11-08,2188,4638.0,-4.44,-52.8,Drop
-161,Birrarung Marr - COM - Pole 1109,2025-03-09,43594,10547.0,3.06,313.3,Spike
-161,Birrarung Marr - COM - Pole 1109,2025-10-12,26135,4259.0,16.22,513.7,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-01-18,31835,4233.0,10.56,652.0,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-03-08,55525,11060.0,3.77,402.0,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-06-07,16279,5529.0,4.0,194.4,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-10-11,20793,4291.0,13.17,384.5,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-12-13,9542,3191.0,5.43,199.1,Spike
-161,Birrarung Marr - COM - Pole 1109,2026-12-20,12047,3997.0,3.19,201.4,Spike
-164,I-Hub 526 La Trobe Street (Footpath),2025-04-06,4437,2508.0,5.11,76.9,Spike
-164,I-Hub 526 La Trobe Street (Footpath),2026-03-08,3959,2141.0,9.84,84.9,Spike
-164,I-Hub 526 La Trobe Street (Footpath),2026-03-29,5054,2567.0,3.49,96.9,Spike
-164,I-Hub 526 La Trobe Street (Footpath),2026-10-25,866,3023.0,-8.22,-71.4,Drop
-180,"Pumping Station No.2, 330 Macaulay Road",2025-11-08,444,1077.0,-5.39,-58.8,Drop
-180,"Pumping Station No.2, 330 Macaulay Road",2026-08-29,2524,1342.0,4.3,88.1,Spike
-187,RMIT Building 22 - 330 Swanston Street,2026-03-06,10461,5597.0,4.02,86.9,Spike
-187,RMIT Building 22 - 330 Swanston Street,2026-12-25,2657,5939.0,-3.74,-55.3,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-02-10,4352,1368.0,6.55,218.2,Spike
-188,RMIT Building 51 - 80-92 Victoria Street,2026-04-07,900,5202.0,-4.06,-82.7,Drop
-188,RMIT Building 51 - 80-92 Victoria Street,2026-11-03,742,3679.0,-7.09,-79.8,Drop
-209,Flinders Underpass - Walkway,2026-10-25,7105,15411.0,-3.82,-53.9,Drop
-5,Princes Bridge,2025-02-13,6543,31799.0,-5.92,-79.4,Drop
-5,Princes Bridge,2025-11-20,9008,26992.0,-10.67,-66.6,Drop
-5,Princes Bridge,2026-04-30,8840,26069.0,-3.06,-66.1,Drop
-9,Southern Cross Station,2025-12-25,1408,20182.0,-12.04,-93.0,Drop
-9,Southern Cross Station,2026-12-24,2252,18451.0,-7.1,-87.8,Drop
-14,Sandridge Bridge,2025-06-09,2467,7277.0,-3.54,-66.1,Drop
-14,Sandridge Bridge,2025-08-18,9480,5279.0,7.97,79.6,Spike
-14,Sandridge Bridge,2025-12-22,15901,7931.0,4.07,100.5,Spike
-14,Sandridge Bridge,2026-08-10,2572,5215.0,-4.9,-50.7,Drop
-18,Collins Place (North),2025-04-18,1418,6505.0,-18.54,-78.2,Drop
-18,Collins Place (North),2025-09-26,1809,5703.0,-12.79,-68.3,Drop
-18,Collins Place (North),2025-12-26,1401,6432.0,-12.16,-78.2,Drop
-18,Collins Place (North),2026-04-03,1415,6418.0,-23.46,-78.0,Drop
-18,Collins Place (North),2026-09-25,2119,5353.0,-8.59,-60.4,Drop
-18,Collins Place (North),2026-12-25,750,5773.0,-6.16,-87.0,Drop
-21,155-161 Russell Street,2025-12-22,12906,8076.0,5.28,59.8,Spike
-23,Spencer St-Collins St (South),2026-06-08,3301,8279.0,-4.23,-60.1,Drop
-24,Spencer St-Collins St (North),2025-03-15,25338,16785.0,3.57,51.0,Spike
-24,Spencer St-Collins St (North),2025-06-28,7790,17879.0,-4.93,-56.4,Drop
-24,Spencer St-Collins St (North),2026-02-21,22915,15149.0,7.06,51.3,Spike
-25,Melbourne Convention Exhibition Centre,2025-09-29,20726,13754.0,4.99,50.7,Spike
-25,Melbourne Convention Exhibition Centre,2025-12-22,23283,15348.0,3.37,51.7,Spike
-25,Melbourne Convention Exhibition Centre,2026-12-21,4953,12250.0,-3.87,-59.6,Drop
-27,QV Market-Peel St,2025-07-09,5644,3320.0,5.29,70.0,Spike
-27,QV Market-Peel St,2025-10-08,5609,3480.0,3.7,61.2,Spike
-27,QV Market-Peel St,2026-07-08,5026,3176.0,3.15,58.3,Spike
-27,QV Market-Peel St,2026-12-16,5157,3095.0,3.3,66.7,Spike
-27,QV Market-Peel St,2025-10-18,7911,5202.0,3.01,52.1,Spike
-27,QV Market-Peel St,2026-12-26,2123,4559.0,-5.49,-53.4,Drop
-29,St Kilda Rd-Alexandra Gardens,2025-03-09,64683,13184.0,4.83,390.6,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-05-11,24048,10401.0,5.27,131.2,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-10-12,16999,8347.0,3.76,103.7,Spike
-29,St Kilda Rd-Alexandra Gardens,2025-12-07,30070,8402.0,5.64,257.9,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-01-18,41449,11743.0,3.78,253.0,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-03-08,70394,14122.0,4.84,398.5,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-05-10,23805,8828.0,6.98,169.7,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-08-02,12845,7261.0,3.24,76.9,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-10-11,13883,8588.0,3.01,61.7,Spike
-29,St Kilda Rd-Alexandra Gardens,2026-10-25,785,9245.0,-3.22,-91.5,Drop
-44,Tin Alley-Swanston St (West),2025-02-27,3165,1253.0,5.02,152.5,Spike
-44,Tin Alley-Swanston St (West),2025-04-24,1446,3120.0,-4.83,-53.7,Drop
-44,Tin Alley-Swanston St (West),2025-07-31,2803,1707.0,4.08,64.2,Spike
-44,Tin Alley-Swanston St (West),2025-08-07,3368,1849.0,3.24,82.2,Spike
-44,Tin Alley-Swanston St (West),2026-02-26,3096,1428.0,3.15,116.7,Spike
-44,Tin Alley-Swanston St (West),2026-03-05,3878,1762.0,3.32,120.1,Spike
-44,Tin Alley-Swanston St (West),2026-07-30,3309,1803.0,3.48,83.5,Spike
-44,Tin Alley-Swanston St (West),2026-10-01,1056,3124.0,-6.74,-66.2,Drop
-44,Tin Alley-Swanston St (West),2026-12-24,371,1860.0,-3.45,-80.1,Drop
+56,Lonsdale St - Elizabeth St (North),2025-11-08,6029,12312.0,-5.25,-51.0,Drop
+56,Lonsdale St - Elizabeth St (North),2026-02-28,21849,12185.0,7.0,79.3,Spike
+59,Building 80 RMIT,2025-02-27,18202,8719.0,12.57,108.8,Spike
+59,Building 80 RMIT,2025-03-06,28639,9959.0,5.48,187.6,Spike
+59,Building 80 RMIT,2025-04-24,8168,23992.0,-5.0,-66.0,Drop
+59,Building 80 RMIT,2025-07-24,35996,16561.0,8.13,117.4,Spike
+59,Building 80 RMIT,2025-12-25,7154,16729.0,-3.36,-57.2,Drop
+59,Building 80 RMIT,2026-02-05,20968,12230.0,3.03,71.5,Spike
+59,Building 80 RMIT,2026-03-05,44718,18762.0,4.08,138.3,Spike
+59,Building 80 RMIT,2026-07-23,37450,18539.0,3.45,102.0,Spike
+61,RMIT Building 14,2025-12-25,4471,10815.0,-3.41,-58.7,Drop
+68,Flinders Ln -Degraves St (North),2025-12-22,10954,7120.0,3.33,53.8,Spike
+71,Westwood Place,2025-12-29,263,639.0,-3.27,-58.8,Drop
+71,Westwood Place,2026-12-28,318,852.0,-4.29,-62.7,Drop
+75,Spring St- Flinders st (West),2025-08-24,3631,1174.0,7.96,209.4,Spike
+75,Spring St- Flinders st (West),2026-01-18,2030,1043.0,4.73,94.6,Spike
+75,Spring St- Flinders st (West),2026-10-11,3469,1096.0,10.78,216.6,Spike
+76,Macaulay Rd- Bellair St,2025-12-25,492,1672.0,-6.49,-70.6,Drop
+78,Sensor 78,2025-10-15,2537,1464.0,5.0,73.3,Spike
+78,Sensor 78,2025-12-31,10702,1902.0,21.27,462.8,Spike
+78,Sensor 78,2025-03-01,2818,1423.0,3.95,98.0,Spike
+78,Sensor 78,2025-07-05,12925,1401.0,31.0,822.6,Spike
+78,Sensor 78,2025-10-18,3259,1442.0,5.56,125.9,Spike
+87,Errol St (West),2025-10-18,5630,2993.0,11.73,88.1,Spike
+87,Errol St (West),2026-10-17,5972,2967.0,6.65,101.3,Spike
+87,Errol St (West),2026-12-26,1408,3100.0,-7.18,-54.6,Drop
+108,William St - Little Lonsdale St (West),2025-12-25,3715,16308.0,-17.81,-77.2,Drop
+117,114 Flinders Street Car Park Footpath,2025-08-22,8850,5664.0,5.45,56.3,Spike
+117,114 Flinders Street Car Park Footpath,2026-09-11,10874,5566.0,6.57,95.4,Spike
+130,I-Hub 892 Bourke Street,2025-02-23,1660,792.0,5.95,109.7,Spike
+130,I-Hub 892 Bourke Street,2025-05-18,1564,917.0,4.05,70.5,Spike
+130,I-Hub 892 Bourke Street,2025-07-06,4807,979.0,13.84,390.8,Spike
+130,I-Hub 892 Bourke Street,2026-10-25,296,1118.0,-8.7,-73.5,Drop
+62,La Trobe St (North),2026-02-26,9781,6417.0,4.46,52.4,Spike
+62,La Trobe St (North),2026-03-05,11446,6887.0,3.3,66.2,Spike
+66,"QV2 Apartments, 300 Swanston Street",2025-11-08,14275,30854.0,-7.81,-53.7,Drop
+70,Errol Street (East),2025-08-24,4970,2979.0,7.66,66.8,Spike
+70,Errol Street (East),2026-02-15,4659,3068.0,6.19,51.9,Spike
+72,Flinders St- ACMI,2025-03-13,16586,9450.0,6.1,75.5,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2025-10-16,7524,4159.0,4.6,80.9,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-01-01,10685,5016.0,7.98,113.0,Spike
+77,Harbour Esplanade (West) - Pedestrian path,2026-09-24,8351,4801.0,4.76,73.9,Spike
+85,Macaulay Rd (North),2025-12-25,402,2310.0,-19.63,-82.6,Drop
+107,Royal Mint 280 William St,2025-12-25,2052,4951.0,-7.59,-58.5,Drop
+107,Royal Mint 280 William St,2026-12-24,2406,4865.0,-7.35,-50.5,Drop
+109,La Trobe St- William St (South),2026-06-08,2133,5006.0,-6.12,-57.4,Drop
+109,La Trobe St- William St (South),2026-12-28,1810,4617.0,-3.45,-60.8,Drop
+118,114 Flinders Street Car Park Crossing,2026-01-18,1311,505.0,7.98,159.5,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2025-11-03,272,903.0,-3.76,-69.9,Drop
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-01-19,1674,882.0,3.78,89.7,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-01-26,2027,948.0,3.14,113.8,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-03-09,4485,963.0,5.76,365.7,Spike
+123,Birrarung Marr East - Batman Ave Bridge Entry,2026-09-28,1444,728.0,4.48,98.5,Spike
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-03-08,15968,9823.0,4.41,62.6,Spike
+135,I-Hub Southern Cross Station - Bourke Street Entrance - South,2026-10-25,4463,9952.0,-4.51,-55.2,Drop
+139,COM Pole 1647 - Sandridge Bridge Signal Box,2026-11-19,3882,2471.0,7.54,57.1,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2025-10-07,10475,6948.0,4.48,50.8,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2025-12-23,17581,9879.0,4.62,78.0,Spike
+142,Hamer Hall Entrance (COM Pole 1584),2026-06-30,3496,7562.0,-3.47,-53.8,Drop
+165,475 Spencer Street,2026-08-30,1187,661.0,6.53,79.7,Spike
+2,Bourke Street Mall (South),2025-08-10,20608,11499.0,5.66,79.2,Spike
+2,Bourke Street Mall (South),2025-12-07,29737,17043.0,3.86,74.5,Spike
+4,Town Hall (West),2025-12-23,59646,34756.0,5.15,71.6,Spike
+5,Princes Bridge,2025-03-09,47607,29045.0,3.13,63.9,Spike
+5,Princes Bridge,2025-10-12,38856,25761.0,3.38,50.8,Spike
+5,Princes Bridge,2025-12-07,47113,25176.0,3.16,87.1,Spike
+5,Princes Bridge,2026-03-08,56193,28224.0,3.43,99.1,Spike
+5,Princes Bridge,2026-10-11,50207,28546.0,9.24,75.9,Spike
+9,Southern Cross Station,2025-04-06,11413,1842.0,64.56,519.6,Spike
+9,Southern Cross Station,2025-07-06,4477,1660.0,15.74,169.7,Spike
+9,Southern Cross Station,2025-10-12,3212,1793.0,3.3,79.2,Spike
+9,Southern Cross Station,2026-03-08,2919,1825.0,4.34,59.9,Spike
+9,Southern Cross Station,2026-03-29,12917,2007.0,24.36,543.7,Spike
+9,Southern Cross Station,2026-07-05,7794,2104.0,20.09,270.5,Spike
+9,Southern Cross Station,2026-10-25,869,1995.0,-3.01,-56.4,Drop
+18,Collins Place (North),2025-11-04,1219,7821.0,-7.13,-84.4,Drop
+18,Collins Place (North),2026-11-03,1071,7590.0,-15.29,-85.9,Drop
+29,St Kilda Rd-Alexandra Gardens,2025-09-18,204,5530.0,-3.74,-96.3,Drop
+29,St Kilda Rd-Alexandra Gardens,2025-11-20,22324,6144.0,6.31,263.3,Spike
+29,St Kilda Rd-Alexandra Gardens,2026-10-01,2258,5385.0,-3.04,-58.1,Drop
+29,St Kilda Rd-Alexandra Gardens,2026-12-24,12873,8047.0,4.83,60.0,Spike
+31,Lygon St (West),2026-02-14,11832,7690.0,3.56,53.9,Spike
+40,Lonsdale St-Spring St (West),2025-12-24,2590,6334.0,-4.37,-59.1,Drop
+40,Lonsdale St-Spring St (West),2026-02-14,7491,3699.0,4.17,102.5,Spike
+41,Flinders La-Swanston St (West),2025-05-14,8933,44846.0,-4.83,-80.1,Drop
+41,Flinders La-Swanston St (West),2025-10-22,11301,42764.0,-12.51,-73.6,Drop
+41,Flinders La-Swanston St (West),2025-05-17,9434,48705.0,-5.77,-80.6,Drop
+41,Flinders La-Swanston St (West),2025-10-25,16681,45903.0,-4.87,-63.7,Drop
+44,Tin Alley-Swanston St (West),2025-03-02,1343,613.0,3.53,119.2,Spike
+44,Tin Alley-Swanston St (West),2025-08-03,1158,770.0,3.96,50.5,Spike
+44,Tin Alley-Swanston St (West),2025-08-17,4253,859.0,14.56,395.0,Spike
+44,Tin Alley-Swanston St (West),2025-12-21,212,898.0,-3.36,-76.4,Drop
+44,Tin Alley-Swanston St (West),2026-03-01,1279,667.0,8.04,91.9,Spike
+44,Tin Alley-Swanston St (West),2026-03-29,1998,1010.0,3.24,97.9,Spike
+44,Tin Alley-Swanston St (West),2026-08-16,4465,1064.0,14.12,319.7,Spike
+44,Tin Alley-Swanston St (West),2026-10-25,490,1300.0,-6.1,-62.3,Drop
+49,QVM-Therry St (South),2026-10-25,3079,11711.0,-19.2,-73.7,Drop
+53,Collins Street (North),2026-10-25,4747,11740.0,-7.05,-59.6,Drop
+54,Lincoln-Swanston (West),2025-02-26,5163,2588.0,4.35,99.5,Spike
+54,Lincoln-Swanston (West),2025-03-05,7174,3035.0,4.3,136.4,Spike
+54,Lincoln-Swanston (West),2025-07-30,7497,3956.0,3.14,89.5,Spike
+54,Lincoln-Swanston (West),2026-02-18,4133,2428.0,3.12,70.2,Spike
+54,Lincoln-Swanston (West),2026-02-25,5377,2706.0,3.49,98.7,Spike
+54,Lincoln-Swanston (West),2026-03-04,6964,3147.0,3.37,121.3,Spike
+54,Lincoln-Swanston (West),2025-02-22,3644,2016.0,5.89,80.7,Spike
+54,Lincoln-Swanston (West),2025-11-08,1447,3986.0,-6.51,-63.7,Drop
+54,Lincoln-Swanston (West),2026-12-26,1180,2611.0,-3.04,-54.8,Drop
 4,Town Hall (West),2025-12-22,57485,33102.0,5.36,73.7,Spike
 11,Docklands Waterfront City Building Side,2025-10-16,6357,2358.0,6.68,169.6,Spike
 11,Docklands Waterfront City Building Side,2026-01-01,9947,3161.0,18.23,214.6,Spike
